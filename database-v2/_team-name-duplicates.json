@@ -2421,6 +2421,11 @@
         "name": "Apollo Jr. High"
       },
       {
+        "tournament_id": 6,
+        "division": "senior",
+        "name": "Apollo"
+      },
+      {
         "tournament_id": 8,
         "division": "senior",
         "name": "Apollo Jr. High"
@@ -11740,6 +11745,11 @@
     "url_path_slug": "carbondale",
     "duplicates": [
       {
+        "tournament_id": 6,
+        "division": "senior",
+        "name": "Carbondale"
+      },
+      {
         "tournament_id": 8,
         "division": "senior",
         "name": "Carbondale"
@@ -17626,6 +17636,11 @@
     "url_path_slug": "wizards",
     "duplicates": [
       {
+        "tournament_id": 6,
+        "division": "senior",
+        "name": "Crystal Lake"
+      },
+      {
         "tournament_id": 8,
         "division": "senior",
         "name": "Crystal Lake North"
@@ -19326,6 +19341,11 @@
     "name_normalized": "Darien Park District",
     "url_path_slug": "darien",
     "duplicates": [
+      {
+        "tournament_id": 6,
+        "division": "senior",
+        "name": "Darien"
+      },
       {
         "tournament_id": 11,
         "division": "senior",
@@ -25598,6 +25618,17 @@
     ]
   },
   {
+    "name_normalized": "Evergreen Park",
+    "url_path_slug": "evergreen-park",
+    "duplicates": [
+      {
+        "tournament_id": 5,
+        "division": "senior",
+        "name": "Evergreen Park"
+      }
+    ]
+  },
+  {
     "name_normalized": "Evolution Wrestling Institute",
     "url_path_slug": "evolution",
     "duplicates": [
@@ -28580,6 +28611,11 @@
         "tournament_id": 4,
         "division": "senior",
         "name": "Frost"
+      },
+      {
+        "tournament_id": 5,
+        "division": "senior",
+        "name": "Frost (Schaumburg)"
       },
       {
         "tournament_id": 21,
@@ -35782,6 +35818,11 @@
         "name": "Holmes"
       },
       {
+        "tournament_id": 5,
+        "division": "senior",
+        "name": "Holmes"
+      },
+      {
         "tournament_id": 6,
         "division": "senior",
         "name": "Holmes"
@@ -36277,6 +36318,11 @@
     "duplicates": [
       {
         "tournament_id": 4,
+        "division": "senior",
+        "name": "Hoopeston"
+      },
+      {
+        "tournament_id": 5,
         "division": "senior",
         "name": "Hoopeston"
       },
@@ -45544,6 +45590,11 @@
         "name": "Mahomet-Seymour"
       },
       {
+        "tournament_id": 6,
+        "division": "senior",
+        "name": "Mahomet"
+      },
+      {
         "tournament_id": 7,
         "division": "senior",
         "name": "Mahomet"
@@ -51062,6 +51113,11 @@
     "url_path_slug": "mustang",
     "duplicates": [
       {
+        "tournament_id": 6,
+        "division": "senior",
+        "name": "Mount Greenwood"
+      },
+      {
         "tournament_id": 8,
         "division": "senior",
         "name": "Mt. Greenwood"
@@ -52244,6 +52300,11 @@
       },
       {
         "tournament_id": 4,
+        "division": "senior",
+        "name": "Murphysboro"
+      },
+      {
+        "tournament_id": 5,
         "division": "senior",
         "name": "Murphysboro"
       },
@@ -61995,6 +62056,11 @@
         "name": "Raiders"
       },
       {
+        "tournament_id": 5,
+        "division": "senior",
+        "name": "Raiders"
+      },
+      {
         "tournament_id": 8,
         "division": "senior",
         "name": "Raiders"
@@ -65006,6 +65072,11 @@
       },
       {
         "tournament_id": 4,
+        "division": "senior",
+        "name": "Rock Falls"
+      },
+      {
+        "tournament_id": 6,
         "division": "senior",
         "name": "Rock Falls"
       },
@@ -68929,6 +69000,11 @@
         "name": "Savanna"
       },
       {
+        "tournament_id": 6,
+        "division": "senior",
+        "name": "Savanna"
+      },
+      {
         "tournament_id": 7,
         "division": "senior",
         "name": "Savanna"
@@ -69004,6 +69080,11 @@
         "tournament_id": 2,
         "division": "senior",
         "name": "Schaumberg"
+      },
+      {
+        "tournament_id": 6,
+        "division": "senior",
+        "name": "Schaumburg WC"
       },
       {
         "tournament_id": 10028,
@@ -70263,6 +70344,17 @@
         "tournament_id": 12,
         "division": "senior",
         "name": "Simmons"
+      }
+    ]
+  },
+  {
+    "name_normalized": "Simons (Aurora)",
+    "url_path_slug": "simons",
+    "duplicates": [
+      {
+        "tournament_id": 5,
+        "division": "senior",
+        "name": "Simons (Aurora)"
       }
     ]
   },
@@ -79399,6 +79491,16 @@
         "name": "Troy"
       },
       {
+        "tournament_id": 5,
+        "division": "senior",
+        "name": "Troy"
+      },
+      {
+        "tournament_id": 6,
+        "division": "senior",
+        "name": "Troy"
+      },
+      {
         "tournament_id": 8,
         "division": "senior",
         "name": "Troy"
@@ -79971,6 +80073,11 @@
         "tournament_id": 4,
         "division": "senior",
         "name": "Urbana Jr. High"
+      },
+      {
+        "tournament_id": 6,
+        "division": "senior",
+        "name": "Urbana JH"
       },
       {
         "tournament_id": 8,
@@ -85546,6 +85653,16 @@
         "tournament_id": 47,
         "division": "senior",
         "name": "Will County Warriors"
+      },
+      {
+        "tournament_id": 49,
+        "division": "novice",
+        "name": "Joliet Area WC"
+      },
+      {
+        "tournament_id": 49,
+        "division": "senior",
+        "name": "Joliet Area WC"
       },
       {
         "tournament_id": 10050,

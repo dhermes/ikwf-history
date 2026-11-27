@@ -18,6 +18,7 @@ _EDGE_CASES: dict[str, str | None] = {
     "OT Ref. Dec.": None,
     "Ref. Dec.": None,
     "Ref. Dec. 2-2": "2-2",
+    "Refs dec 2-2": "2-2",
 }
 
 

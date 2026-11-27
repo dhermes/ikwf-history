@@ -669,7 +669,7 @@ def _determine_result_type(result: str) -> ResultType:
     if result == "Walkover":
         return "walkover"
 
-    if result in ("Ref. Dec.", "OT Ref. Dec.", "Ref. Dec. 2-2"):
+    if result in ("Ref. Dec.", "OT Ref. Dec.", "Ref. Dec. 2-2", "Refs dec 2-2"):
         return "decision"
 
     if result == "Dec" or result.startswith("Dec "):

@@ -490,18 +490,403 @@
       "weight": 85,
       "matches": [
         {
-          "match_slot": "championship_first_place",
+          "match_slot": "championship_r16_01",
+          "top_competitor": {
+            "full_name": "Ron Cline",
+            "first_name": "Ron",
+            "last_name": "Cline",
+            "team_full": "Granite City"
+          },
+          "bottom_competitor": {
+            "full_name": "Lee Swank",
+            "first_name": "Lee",
+            "last_name": "Swank",
+            "team_full": "Hufford"
+          },
+          "result": "Dec 8-2",
+          "result_type": "decision",
+          "bout_number": null,
+          "top_win": false
+        },
+        {
+          "match_slot": "championship_r16_02",
+          "top_competitor": {
+            "full_name": "Perry Edinger",
+            "first_name": "Perry",
+            "last_name": "Edinger",
+            "team_full": "Mattoon"
+          },
+          "bottom_competitor": {
+            "full_name": "Kirk McMahon",
+            "first_name": "Kirk",
+            "last_name": "McMahon",
+            "team_full": "Tinley Park Bulldogs"
+          },
+          "result": "Fall 3:44",
+          "result_type": "fall",
+          "bout_number": null,
+          "top_win": true
+        },
+        {
+          "match_slot": "championship_r16_03",
+          "top_competitor": {
+            "full_name": "Brian Rathje",
+            "first_name": "Brian",
+            "last_name": "Rathje",
+            "team_full": "Holmes"
+          },
+          "bottom_competitor": {
+            "full_name": "Rick Hastings",
+            "first_name": "Rick",
+            "last_name": "Hastings",
+            "team_full": "Savanna"
+          },
+          "result": "Dec 4-2",
+          "result_type": "decision",
+          "bout_number": null,
+          "top_win": true
+        },
+        {
+          "match_slot": "championship_r16_04",
+          "top_competitor": {
+            "full_name": "Dan Helminski",
+            "first_name": "Dan",
+            "last_name": "Helminski",
+            "team_full": "Dundee Highlanders"
+          },
+          "bottom_competitor": {
+            "full_name": "Randy McCue",
+            "first_name": "Randy",
+            "last_name": "McCue",
+            "team_full": "Simons (Aurora)"
+          },
+          "result": "Dec 11-4",
+          "result_type": "decision",
+          "bout_number": null,
+          "top_win": true
+        },
+        {
+          "match_slot": "championship_r16_05",
+          "top_competitor": {
+            "full_name": "Mitch Hodge",
+            "first_name": "Mitch",
+            "last_name": "Hodge",
+            "team_full": "Troy"
+          },
+          "bottom_competitor": {
+            "full_name": "Steve Shields",
+            "first_name": "Steve",
+            "last_name": "Shields",
+            "team_full": "Murphysboro"
+          },
+          "result": "Fall 3:00",
+          "result_type": "fall",
+          "bout_number": null,
+          "top_win": true
+        },
+        {
+          "match_slot": "championship_r16_06",
+          "top_competitor": {
+            "full_name": "Jim Annal",
+            "first_name": "Jim",
+            "last_name": "Annal",
+            "team_full": "Evergreen Park"
+          },
+          "bottom_competitor": {
+            "full_name": "Bob Pierce",
+            "first_name": "Bob",
+            "last_name": "Pierce",
+            "team_full": "Hoopeston"
+          },
+          "result": "Refs dec 2-2",
+          "result_type": "decision",
+          "bout_number": null,
+          "top_win": true
+        },
+        {
+          "match_slot": "championship_r16_07",
+          "top_competitor": {
+            "full_name": "Jim Waters",
+            "first_name": "Jim",
+            "last_name": "Waters",
+            "team_full": "DeKalb Huntley"
+          },
+          "bottom_competitor": {
+            "full_name": "Dave Vohaska",
+            "first_name": "Dave",
+            "last_name": "Vohaska",
+            "team_full": "Raiders"
+          },
+          "result": "MD 12-2",
+          "result_type": "major",
+          "bout_number": null,
+          "top_win": true
+        },
+        {
+          "match_slot": "championship_r16_08",
           "top_competitor": {
             "full_name": "Al Skiniotes",
             "first_name": "Al",
             "last_name": "Skiniotes",
             "team_full": "New Lenox Oakview"
           },
-          "bottom_competitor": null,
-          "result": "",
-          "result_type": "unknown",
+          "bottom_competitor": {
+            "full_name": "Wayne Grove",
+            "first_name": "Wayne",
+            "last_name": "Grove",
+            "team_full": "Frost (Schaumburg)"
+          },
+          "result": "MD 9-1",
+          "result_type": "major",
           "bout_number": null,
           "top_win": true
+        },
+        {
+          "match_slot": "championship_quarter_01",
+          "top_competitor": {
+            "full_name": "Lee Swank",
+            "first_name": "Lee",
+            "last_name": "Swank",
+            "team_full": "Hufford"
+          },
+          "bottom_competitor": {
+            "full_name": "Perry Edinger",
+            "first_name": "Perry",
+            "last_name": "Edinger",
+            "team_full": "Mattoon"
+          },
+          "result": "Dec 4-0",
+          "result_type": "decision",
+          "bout_number": null,
+          "top_win": true
+        },
+        {
+          "match_slot": "championship_quarter_02",
+          "top_competitor": {
+            "full_name": "Brian Rathje",
+            "first_name": "Brian",
+            "last_name": "Rathje",
+            "team_full": "Holmes"
+          },
+          "bottom_competitor": {
+            "full_name": "Dan Helminski",
+            "first_name": "Dan",
+            "last_name": "Helminski",
+            "team_full": "Dundee Highlanders"
+          },
+          "result": "Dec 5-4",
+          "result_type": "decision",
+          "bout_number": null,
+          "top_win": true
+        },
+        {
+          "match_slot": "championship_quarter_03",
+          "top_competitor": {
+            "full_name": "Mitch Hodge",
+            "first_name": "Mitch",
+            "last_name": "Hodge",
+            "team_full": "Troy"
+          },
+          "bottom_competitor": {
+            "full_name": "Jim Annal",
+            "first_name": "Jim",
+            "last_name": "Annal",
+            "team_full": "Evergreen Park"
+          },
+          "result": "Dec 6-0",
+          "result_type": "decision",
+          "bout_number": null,
+          "top_win": true
+        },
+        {
+          "match_slot": "championship_quarter_04",
+          "top_competitor": {
+            "full_name": "Jim Waters",
+            "first_name": "Jim",
+            "last_name": "Waters",
+            "team_full": "DeKalb Huntley"
+          },
+          "bottom_competitor": {
+            "full_name": "Al Skiniotes",
+            "first_name": "Al",
+            "last_name": "Skiniotes",
+            "team_full": "New Lenox Oakview"
+          },
+          "result": "Dec 2-1",
+          "result_type": "decision",
+          "bout_number": null,
+          "top_win": false
+        },
+        {
+          "match_slot": "championship_semi_01",
+          "top_competitor": {
+            "full_name": "Lee Swank",
+            "first_name": "Lee",
+            "last_name": "Swank",
+            "team_full": "Hufford"
+          },
+          "bottom_competitor": {
+            "full_name": "Brian Rathje",
+            "first_name": "Brian",
+            "last_name": "Rathje",
+            "team_full": "Holmes"
+          },
+          "result": "Dec 5-0",
+          "result_type": "decision",
+          "bout_number": null,
+          "top_win": true
+        },
+        {
+          "match_slot": "championship_semi_02",
+          "top_competitor": {
+            "full_name": "Mitch Hodge",
+            "first_name": "Mitch",
+            "last_name": "Hodge",
+            "team_full": "Troy"
+          },
+          "bottom_competitor": {
+            "full_name": "Al Skiniotes",
+            "first_name": "Al",
+            "last_name": "Skiniotes",
+            "team_full": "New Lenox Oakview"
+          },
+          "result": "Dec 2-0",
+          "result_type": "decision",
+          "bout_number": null,
+          "top_win": false
+        },
+        {
+          "match_slot": "consolation_round5_01",
+          "top_competitor": {
+            "full_name": "Perry Edinger",
+            "first_name": "Perry",
+            "last_name": "Edinger",
+            "team_full": "Mattoon"
+          },
+          "bottom_competitor": {
+            "full_name": "Ron Cline",
+            "first_name": "Ron",
+            "last_name": "Cline",
+            "team_full": "Granite City"
+          },
+          "result": "Dec 5-0",
+          "result_type": "decision",
+          "bout_number": null,
+          "top_win": false
+        },
+        {
+          "match_slot": "consolation_round5_02",
+          "top_competitor": {
+            "full_name": "Jim Waters",
+            "first_name": "Jim",
+            "last_name": "Waters",
+            "team_full": "DeKalb Huntley"
+          },
+          "bottom_competitor": {
+            "full_name": "Wayne Grove",
+            "first_name": "Wayne",
+            "last_name": "Grove",
+            "team_full": "Frost (Schaumburg)"
+          },
+          "result": "Dec 1-0",
+          "result_type": "decision",
+          "bout_number": null,
+          "top_win": true
+        },
+        {
+          "match_slot": "consolation_round6_semi_01",
+          "top_competitor": {
+            "full_name": "Ron Cline",
+            "first_name": "Ron",
+            "last_name": "Cline",
+            "team_full": "Granite City"
+          },
+          "bottom_competitor": {
+            "full_name": "Brian Rathje",
+            "first_name": "Brian",
+            "last_name": "Rathje",
+            "team_full": "Holmes"
+          },
+          "result": "Dec 2-0",
+          "result_type": "decision",
+          "bout_number": null,
+          "top_win": false
+        },
+        {
+          "match_slot": "consolation_round6_semi_02",
+          "top_competitor": {
+            "full_name": "Jim Waters",
+            "first_name": "Jim",
+            "last_name": "Waters",
+            "team_full": "DeKalb Huntley"
+          },
+          "bottom_competitor": {
+            "full_name": "Mitch Hodge",
+            "first_name": "Mitch",
+            "last_name": "Hodge",
+            "team_full": "Troy"
+          },
+          "result": "Dec 3-2",
+          "result_type": "decision",
+          "bout_number": null,
+          "top_win": false
+        },
+        {
+          "match_slot": "consolation_fifth_place",
+          "top_competitor": {
+            "full_name": "Ron Cline",
+            "first_name": "Ron",
+            "last_name": "Cline",
+            "team_full": "Granite City"
+          },
+          "bottom_competitor": {
+            "full_name": "Jim Waters",
+            "first_name": "Jim",
+            "last_name": "Waters",
+            "team_full": "DeKalb Huntley"
+          },
+          "result": "MD 12-0",
+          "result_type": "major",
+          "bout_number": null,
+          "top_win": false
+        },
+        {
+          "match_slot": "consolation_third_place",
+          "top_competitor": {
+            "full_name": "Brian Rathje",
+            "first_name": "Brian",
+            "last_name": "Rathje",
+            "team_full": "Holmes"
+          },
+          "bottom_competitor": {
+            "full_name": "Mitch Hodge",
+            "first_name": "Mitch",
+            "last_name": "Hodge",
+            "team_full": "Troy"
+          },
+          "result": "Dec 6-2",
+          "result_type": "decision",
+          "bout_number": null,
+          "top_win": false
+        },
+        {
+          "match_slot": "championship_first_place",
+          "top_competitor": {
+            "full_name": "Lee Swank",
+            "first_name": "Lee",
+            "last_name": "Swank",
+            "team_full": "Hufford"
+          },
+          "bottom_competitor": {
+            "full_name": "Al Skiniotes",
+            "first_name": "Al",
+            "last_name": "Skiniotes",
+            "team_full": "New Lenox Oakview"
+          },
+          "result": "Dec 4-2",
+          "result_type": "decision",
+          "bout_number": null,
+          "top_win": false
         }
       ]
     },

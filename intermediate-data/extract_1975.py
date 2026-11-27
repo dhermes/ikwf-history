@@ -12,7 +12,6 @@ _SENIOR_CHAMPS: dict[int, bracket_utils.Placer] = {
     70: bracket_utils.Placer(name="Bob Whitley", team="Joliet Boy's Club"),
     75: bracket_utils.Placer(name="Gary Gerdes", team="Oak Forest"),
     80: bracket_utils.Placer(name="Dane Nasenbenny", team="Joliet Boy's Club"),
-    85: bracket_utils.Placer(name="Al Skiniotes", team="New Lenox Oakview"),
     90: bracket_utils.Placer(name="Pat McMahon", team="Tinley Park Bulldogs"),
     97: bracket_utils.Placer(name="John Polz", team="Franklin Park"),
     105: bracket_utils.Placer(name="John McGrath", team="Mundelein"),

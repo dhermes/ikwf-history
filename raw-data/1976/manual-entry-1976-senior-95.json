@@ -11,11 +11,7 @@
       "name": "Bazan",
       "team": "Darien"
     },
-    {
-      "id": 2,
-      "name": "BYE",
-      "team": "BYE"
-    },
+    null,
     {
       "id": 3,
       "name": "Knewitz",
@@ -26,11 +22,7 @@
       "name": "Grogen",
       "team": "Mount Greenwood"
     },
-    {
-      "id": 5,
-      "name": "BYE",
-      "team": "BYE"
-    },
+    null,
     {
       "id": 6,
       "name": "Wittkamp",
@@ -39,13 +31,9 @@
     {
       "id": 7,
       "name": "Mondrella",
-      "team": "Joliet Boys Club"
+      "team": "Joliet Boy's Club"
     },
-    {
-      "id": 8,
-      "name": "BYE",
-      "team": "BYE"
-    },
+    null,
     {
       "id": 9,
       "name": "Fiorini",
@@ -56,11 +44,7 @@
       "name": "Rodriguez",
       "team": "Schaumburg WC"
     },
-    {
-      "id": 11,
-      "name": "BYE",
-      "team": "BYE"
-    },
+    null,
     {
       "id": 12,
       "name": "Skoog",
@@ -71,11 +55,7 @@
       "name": "Mann",
       "team": "Jefferson"
     },
-    {
-      "id": 14,
-      "name": "BYE",
-      "team": "BYE"
-    },
+    null,
     {
       "id": 15,
       "name": "Clough",
@@ -84,13 +64,9 @@
     {
       "id": 16,
       "name": "Al Skiniotes",
-      "team": "New Lenox"
+      "team": "New Lenox Oakview"
     },
-    {
-      "id": 17,
-      "name": "BYE",
-      "team": "BYE"
-    },
+    null,
     {
       "id": 18,
       "name": "Rathje",
@@ -101,11 +77,7 @@
       "name": "Hodge",
       "team": "Troy"
     },
-    {
-      "id": 20,
-      "name": "BYE",
-      "team": "BYE"
-    },
+    null,
     {
       "id": 21,
       "name": "Lindeman",
@@ -116,269 +88,9 @@
       "name": "Layer",
       "team": "Crystal Lake"
     },
-    {
-      "id": 23,
-      "name": "BYE",
-      "team": "BYE"
-    }
+    null
   ],
   "matches": {
-    "1": {
-      "top": {
-        "choice": 0,
-        "choices": [
-          0
-        ]
-      },
-      "bottom": {
-        "choice": null,
-        "choices": []
-      },
-      "winner": "top",
-      "boutNumber": null,
-      "result": "Bye"
-    },
-    "2": {
-      "top": {
-        "choice": 1,
-        "choices": [
-          1
-        ]
-      },
-      "bottom": {
-        "choice": 2,
-        "choices": [
-          2
-        ]
-      },
-      "winner": "top",
-      "boutNumber": null,
-      "result": ""
-    },
-    "3": {
-      "top": {
-        "choice": 3,
-        "choices": [
-          3
-        ]
-      },
-      "bottom": {
-        "choice": null,
-        "choices": []
-      },
-      "winner": "top",
-      "boutNumber": null,
-      "result": "Bye"
-    },
-    "4": {
-      "top": {
-        "choice": 4,
-        "choices": [
-          4
-        ]
-      },
-      "bottom": {
-        "choice": 5,
-        "choices": [
-          5
-        ]
-      },
-      "winner": "top",
-      "boutNumber": null,
-      "result": ""
-    },
-    "5": {
-      "top": {
-        "choice": 6,
-        "choices": [
-          6
-        ]
-      },
-      "bottom": {
-        "choice": null,
-        "choices": []
-      },
-      "winner": "top",
-      "boutNumber": null,
-      "result": "Bye"
-    },
-    "6": {
-      "top": {
-        "choice": 7,
-        "choices": [
-          7
-        ]
-      },
-      "bottom": {
-        "choice": 8,
-        "choices": [
-          8
-        ]
-      },
-      "winner": "top",
-      "boutNumber": null,
-      "result": ""
-    },
-    "7": {
-      "top": {
-        "choice": 9,
-        "choices": [
-          9
-        ]
-      },
-      "bottom": {
-        "choice": null,
-        "choices": []
-      },
-      "winner": "top",
-      "boutNumber": null,
-      "result": "Bye"
-    },
-    "8": {
-      "top": {
-        "choice": 10,
-        "choices": [
-          10
-        ]
-      },
-      "bottom": {
-        "choice": 11,
-        "choices": [
-          11
-        ]
-      },
-      "winner": "top",
-      "boutNumber": null,
-      "result": ""
-    },
-    "9": {
-      "top": {
-        "choice": 12,
-        "choices": [
-          12
-        ]
-      },
-      "bottom": {
-        "choice": null,
-        "choices": []
-      },
-      "winner": "top",
-      "boutNumber": null,
-      "result": "Bye"
-    },
-    "10": {
-      "top": {
-        "choice": 13,
-        "choices": [
-          13
-        ]
-      },
-      "bottom": {
-        "choice": 14,
-        "choices": [
-          14
-        ]
-      },
-      "winner": "top",
-      "boutNumber": null,
-      "result": ""
-    },
-    "11": {
-      "top": {
-        "choice": 15,
-        "choices": [
-          15
-        ]
-      },
-      "bottom": {
-        "choice": null,
-        "choices": []
-      },
-      "winner": "top",
-      "boutNumber": null,
-      "result": "Bye"
-    },
-    "12": {
-      "top": {
-        "choice": 16,
-        "choices": [
-          16
-        ]
-      },
-      "bottom": {
-        "choice": 17,
-        "choices": [
-          17
-        ]
-      },
-      "winner": "top",
-      "boutNumber": null,
-      "result": ""
-    },
-    "13": {
-      "top": {
-        "choice": 18,
-        "choices": [
-          18
-        ]
-      },
-      "bottom": {
-        "choice": null,
-        "choices": []
-      },
-      "winner": "top",
-      "boutNumber": null,
-      "result": "Bye"
-    },
-    "14": {
-      "top": {
-        "choice": 19,
-        "choices": [
-          19
-        ]
-      },
-      "bottom": {
-        "choice": 20,
-        "choices": [
-          20
-        ]
-      },
-      "winner": "top",
-      "boutNumber": null,
-      "result": ""
-    },
-    "15": {
-      "top": {
-        "choice": 21,
-        "choices": [
-          21
-        ]
-      },
-      "bottom": {
-        "choice": null,
-        "choices": []
-      },
-      "winner": "top",
-      "boutNumber": null,
-      "result": "Bye"
-    },
-    "16": {
-      "top": {
-        "choice": 22,
-        "choices": [
-          22
-        ]
-      },
-      "bottom": {
-        "choice": 23,
-        "choices": [
-          23
-        ]
-      },
-      "winner": "top",
-      "boutNumber": null,
-      "result": ""
-    },
     "17": {
       "top": {
         "choice": 0,
@@ -599,140 +311,6 @@
       "boutNumber": null,
       "result": "Dec 6-2"
     },
-    "37": {
-      "top": {
-        "choice": null,
-        "choices": []
-      },
-      "bottom": {
-        "choice": 4,
-        "choices": [
-          4
-        ]
-      },
-      "winner": "bottom",
-      "boutNumber": null,
-      "result": "Bye"
-    },
-    "38": {
-      "top": {
-        "choice": 10,
-        "choices": [
-          10
-        ]
-      },
-      "bottom": {
-        "choice": null,
-        "choices": []
-      },
-      "winner": "top",
-      "boutNumber": null,
-      "result": "Bye"
-    },
-    "39": {
-      "top": {
-        "choice": 17,
-        "choices": [
-          17
-        ]
-      },
-      "bottom": {
-        "choice": 15,
-        "choices": [
-          15
-        ]
-      },
-      "winner": "bottom",
-      "boutNumber": null,
-      "result": ""
-    },
-    "40": {
-      "top": {
-        "choice": 21,
-        "choices": [
-          21
-        ]
-      },
-      "bottom": {
-        "choice": 23,
-        "choices": [
-          23
-        ]
-      },
-      "winner": "top",
-      "boutNumber": null,
-      "result": ""
-    },
-    "41": {
-      "top": {
-        "choice": 0,
-        "choices": [
-          0
-        ]
-      },
-      "bottom": {
-        "choice": 4,
-        "choices": [
-          4
-        ]
-      },
-      "winner": "top",
-      "boutNumber": null,
-      "result": ""
-    },
-    "42": {
-      "top": {
-        "choice": 10,
-        "choices": [
-          10
-        ]
-      },
-      "bottom": {
-        "choice": 6,
-        "choices": [
-          6
-        ]
-      },
-      "winner": "bottom",
-      "boutNumber": null,
-      "result": "Fall 2:52"
-    },
-    "43": {
-      "top": {
-        "choice": 13,
-        "choices": [
-          13
-        ]
-      },
-      "bottom": {
-        "choice": 15,
-        "choices": [
-          15,
-          17
-        ]
-      },
-      "winner": "top",
-      "boutNumber": null,
-      "result": "Dec 6-2"
-    },
-    "44": {
-      "top": {
-        "choice": 21,
-        "choices": [
-          21,
-          23
-        ]
-      },
-      "bottom": {
-        "choice": 19,
-        "choices": [
-          19
-        ]
-      },
-      "winner": "bottom",
-      "boutNumber": null,
-      "result": ""
-    },
     "45": {
       "top": {
         "choice": 3,
@@ -773,57 +351,53 @@
     },
     "47": {
       "top": {
-        "choice": 0,
+        "choice": 10,
         "choices": [
-          0,
-          4
+          10
         ]
       },
       "bottom": {
         "choice": 6,
         "choices": [
-          6,
-          10
+          6
         ]
       },
       "winner": "bottom",
       "boutNumber": null,
-      "result": ""
+      "result": "Fall 2:52"
     },
     "48": {
       "top": {
-        "choice": 13,
+        "choice": 15,
         "choices": [
-          13,
           15
         ]
       },
       "bottom": {
-        "choice": 19,
+        "choice": 13,
         "choices": [
-          19,
-          21
+          13
         ]
       },
-      "winner": "top",
+      "winner": "bottom",
       "boutNumber": null,
-      "result": ""
+      "result": "Dec 6-2"
     },
     "49": {
       "top": {
-        "choice": 3,
-        "choices": [
-          3
-        ]
-      },
-      "bottom": {
         "choice": 6,
         "choices": [
           0,
           6
         ]
       },
-      "winner": "bottom",
+      "bottom": {
+        "choice": 3,
+        "choices": [
+          3
+        ]
+      },
+      "winner": "top",
       "boutNumber": null,
       "result": "Dec 9-3"
     },

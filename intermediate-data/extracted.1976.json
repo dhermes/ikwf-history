@@ -530,18 +530,403 @@
       "weight": 95,
       "matches": [
         {
-          "match_slot": "championship_first_place",
+          "match_slot": "championship_r16_01",
+          "top_competitor": {
+            "full_name": "Carey",
+            "first_name": "",
+            "last_name": "Carey",
+            "team_full": "Urbana JH"
+          },
+          "bottom_competitor": {
+            "full_name": "Bazan",
+            "first_name": "",
+            "last_name": "Bazan",
+            "team_full": "Darien"
+          },
+          "result": "Fall 0:52",
+          "result_type": "fall",
+          "bout_number": null,
+          "top_win": true
+        },
+        {
+          "match_slot": "championship_r16_02",
+          "top_competitor": {
+            "full_name": "Knewitz",
+            "first_name": "",
+            "last_name": "Knewitz",
+            "team_full": "Carbondale"
+          },
+          "bottom_competitor": {
+            "full_name": "Grogen",
+            "first_name": "",
+            "last_name": "Grogen",
+            "team_full": "Mount Greenwood"
+          },
+          "result": "Dec 7-0",
+          "result_type": "decision",
+          "bout_number": null,
+          "top_win": true
+        },
+        {
+          "match_slot": "championship_r16_03",
+          "top_competitor": {
+            "full_name": "Wittkamp",
+            "first_name": "",
+            "last_name": "Wittkamp",
+            "team_full": "Apollo"
+          },
+          "bottom_competitor": {
+            "full_name": "Mondrella",
+            "first_name": "",
+            "last_name": "Mondrella",
+            "team_full": "Joliet Boy's Club"
+          },
+          "result": "Dec 6-1",
+          "result_type": "decision",
+          "bout_number": null,
+          "top_win": true
+        },
+        {
+          "match_slot": "championship_r16_04",
+          "top_competitor": {
+            "full_name": "Fiorini",
+            "first_name": "",
+            "last_name": "Fiorini",
+            "team_full": "Rock Falls"
+          },
+          "bottom_competitor": {
+            "full_name": "Rodriguez",
+            "first_name": "",
+            "last_name": "Rodriguez",
+            "team_full": "Schaumburg WC"
+          },
+          "result": "Dec 4-0",
+          "result_type": "decision",
+          "bout_number": null,
+          "top_win": true
+        },
+        {
+          "match_slot": "championship_r16_05",
+          "top_competitor": {
+            "full_name": "Skoog",
+            "first_name": "",
+            "last_name": "Skoog",
+            "team_full": "Mahomet"
+          },
+          "bottom_competitor": {
+            "full_name": "Mann",
+            "first_name": "",
+            "last_name": "Mann",
+            "team_full": "Jefferson"
+          },
+          "result": "Dec 8-4",
+          "result_type": "decision",
+          "bout_number": null,
+          "top_win": false
+        },
+        {
+          "match_slot": "championship_r16_06",
+          "top_competitor": {
+            "full_name": "Clough",
+            "first_name": "",
+            "last_name": "Clough",
+            "team_full": "Murphysboro"
+          },
+          "bottom_competitor": {
+            "full_name": "Al Skiniotes",
+            "first_name": "Al",
+            "last_name": "Skiniotes",
+            "team_full": "New Lenox Oakview"
+          },
+          "result": "Fall 3:45",
+          "result_type": "fall",
+          "bout_number": null,
+          "top_win": false
+        },
+        {
+          "match_slot": "championship_r16_07",
+          "top_competitor": {
+            "full_name": "Rathje",
+            "first_name": "",
+            "last_name": "Rathje",
+            "team_full": "Holmes"
+          },
+          "bottom_competitor": {
+            "full_name": "Hodge",
+            "first_name": "",
+            "last_name": "Hodge",
+            "team_full": "Troy"
+          },
+          "result": "Dec 6-4",
+          "result_type": "decision",
+          "bout_number": null,
+          "top_win": false
+        },
+        {
+          "match_slot": "championship_r16_08",
+          "top_competitor": {
+            "full_name": "Lindeman",
+            "first_name": "",
+            "last_name": "Lindeman",
+            "team_full": "Savanna"
+          },
+          "bottom_competitor": {
+            "full_name": "Layer",
+            "first_name": "",
+            "last_name": "Layer",
+            "team_full": "Crystal Lake"
+          },
+          "result": "MD 16-5",
+          "result_type": "major",
+          "bout_number": null,
+          "top_win": false
+        },
+        {
+          "match_slot": "championship_quarter_01",
+          "top_competitor": {
+            "full_name": "Carey",
+            "first_name": "",
+            "last_name": "Carey",
+            "team_full": "Urbana JH"
+          },
+          "bottom_competitor": {
+            "full_name": "Knewitz",
+            "first_name": "",
+            "last_name": "Knewitz",
+            "team_full": "Carbondale"
+          },
+          "result": "Dec 6-4",
+          "result_type": "decision",
+          "bout_number": null,
+          "top_win": false
+        },
+        {
+          "match_slot": "championship_quarter_02",
+          "top_competitor": {
+            "full_name": "Wittkamp",
+            "first_name": "",
+            "last_name": "Wittkamp",
+            "team_full": "Apollo"
+          },
+          "bottom_competitor": {
+            "full_name": "Fiorini",
+            "first_name": "",
+            "last_name": "Fiorini",
+            "team_full": "Rock Falls"
+          },
+          "result": "Dec 9-2",
+          "result_type": "decision",
+          "bout_number": null,
+          "top_win": false
+        },
+        {
+          "match_slot": "championship_quarter_03",
+          "top_competitor": {
+            "full_name": "Mann",
+            "first_name": "",
+            "last_name": "Mann",
+            "team_full": "Jefferson"
+          },
+          "bottom_competitor": {
+            "full_name": "Al Skiniotes",
+            "first_name": "Al",
+            "last_name": "Skiniotes",
+            "team_full": "New Lenox Oakview"
+          },
+          "result": "Dec 2-0",
+          "result_type": "decision",
+          "bout_number": null,
+          "top_win": false
+        },
+        {
+          "match_slot": "championship_quarter_04",
+          "top_competitor": {
+            "full_name": "Hodge",
+            "first_name": "",
+            "last_name": "Hodge",
+            "team_full": "Troy"
+          },
+          "bottom_competitor": {
+            "full_name": "Layer",
+            "first_name": "",
+            "last_name": "Layer",
+            "team_full": "Crystal Lake"
+          },
+          "result": "Dec 6-2",
+          "result_type": "decision",
+          "bout_number": null,
+          "top_win": false
+        },
+        {
+          "match_slot": "championship_semi_01",
+          "top_competitor": {
+            "full_name": "Knewitz",
+            "first_name": "",
+            "last_name": "Knewitz",
+            "team_full": "Carbondale"
+          },
+          "bottom_competitor": {
+            "full_name": "Fiorini",
+            "first_name": "",
+            "last_name": "Fiorini",
+            "team_full": "Rock Falls"
+          },
+          "result": "Dec 4-2",
+          "result_type": "decision",
+          "bout_number": null,
+          "top_win": false
+        },
+        {
+          "match_slot": "championship_semi_02",
           "top_competitor": {
             "full_name": "Al Skiniotes",
             "first_name": "Al",
             "last_name": "Skiniotes",
             "team_full": "New Lenox Oakview"
           },
-          "bottom_competitor": null,
-          "result": "",
-          "result_type": "unknown",
+          "bottom_competitor": {
+            "full_name": "Layer",
+            "first_name": "",
+            "last_name": "Layer",
+            "team_full": "Crystal Lake"
+          },
+          "result": "Dec 2-1",
+          "result_type": "decision",
           "bout_number": null,
           "top_win": true
+        },
+        {
+          "match_slot": "consolation_round5_01",
+          "top_competitor": {
+            "full_name": "Rodriguez",
+            "first_name": "",
+            "last_name": "Rodriguez",
+            "team_full": "Schaumburg WC"
+          },
+          "bottom_competitor": {
+            "full_name": "Wittkamp",
+            "first_name": "",
+            "last_name": "Wittkamp",
+            "team_full": "Apollo"
+          },
+          "result": "Fall 2:52",
+          "result_type": "fall",
+          "bout_number": null,
+          "top_win": false
+        },
+        {
+          "match_slot": "consolation_round5_02",
+          "top_competitor": {
+            "full_name": "Clough",
+            "first_name": "",
+            "last_name": "Clough",
+            "team_full": "Murphysboro"
+          },
+          "bottom_competitor": {
+            "full_name": "Mann",
+            "first_name": "",
+            "last_name": "Mann",
+            "team_full": "Jefferson"
+          },
+          "result": "Dec 6-2",
+          "result_type": "decision",
+          "bout_number": null,
+          "top_win": false
+        },
+        {
+          "match_slot": "consolation_round6_semi_01",
+          "top_competitor": {
+            "full_name": "Wittkamp",
+            "first_name": "",
+            "last_name": "Wittkamp",
+            "team_full": "Apollo"
+          },
+          "bottom_competitor": {
+            "full_name": "Knewitz",
+            "first_name": "",
+            "last_name": "Knewitz",
+            "team_full": "Carbondale"
+          },
+          "result": "Dec 9-3",
+          "result_type": "decision",
+          "bout_number": null,
+          "top_win": true
+        },
+        {
+          "match_slot": "consolation_round6_semi_02",
+          "top_competitor": {
+            "full_name": "Mann",
+            "first_name": "",
+            "last_name": "Mann",
+            "team_full": "Jefferson"
+          },
+          "bottom_competitor": {
+            "full_name": "Layer",
+            "first_name": "",
+            "last_name": "Layer",
+            "team_full": "Crystal Lake"
+          },
+          "result": "Dec 4-2",
+          "result_type": "decision",
+          "bout_number": null,
+          "top_win": false
+        },
+        {
+          "match_slot": "consolation_fifth_place",
+          "top_competitor": {
+            "full_name": "Knewitz",
+            "first_name": "",
+            "last_name": "Knewitz",
+            "team_full": "Carbondale"
+          },
+          "bottom_competitor": {
+            "full_name": "Mann",
+            "first_name": "",
+            "last_name": "Mann",
+            "team_full": "Jefferson"
+          },
+          "result": "Dec 4-1",
+          "result_type": "decision",
+          "bout_number": null,
+          "top_win": false
+        },
+        {
+          "match_slot": "consolation_third_place",
+          "top_competitor": {
+            "full_name": "Wittkamp",
+            "first_name": "",
+            "last_name": "Wittkamp",
+            "team_full": "Apollo"
+          },
+          "bottom_competitor": {
+            "full_name": "Layer",
+            "first_name": "",
+            "last_name": "Layer",
+            "team_full": "Crystal Lake"
+          },
+          "result": "Dec 4-2",
+          "result_type": "decision",
+          "bout_number": null,
+          "top_win": true
+        },
+        {
+          "match_slot": "championship_first_place",
+          "top_competitor": {
+            "full_name": "Fiorini",
+            "first_name": "",
+            "last_name": "Fiorini",
+            "team_full": "Rock Falls"
+          },
+          "bottom_competitor": {
+            "full_name": "Al Skiniotes",
+            "first_name": "Al",
+            "last_name": "Skiniotes",
+            "team_full": "New Lenox Oakview"
+          },
+          "result": "Dec 2-0",
+          "result_type": "decision",
+          "bout_number": null,
+          "top_win": false
         }
       ]
     },
