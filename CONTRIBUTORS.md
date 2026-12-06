@@ -38,5 +38,6 @@ historical data for the IKWF history archive.
   - Bracket scan: 1978 Senior 85
   - Bracket scan: 1978 Senior 100
 - Al Skiniotis
+  - Program cover scan: 1976-1977
   - Bracket scan: 1975 Senior 85
   - Bracket scan: 1976 Senior 95
