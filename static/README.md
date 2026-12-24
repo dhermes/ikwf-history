@@ -18,6 +18,12 @@ gcloud storage rsync \
   gs://ikwf-history-website/
 ```
 
+## Development
+
+```
+$ hugo serve --bind '0.0.0.0'
+```
+
 ## Bracket JS / CSS / HTML
 
 The bracket template is intended to be fully static, but benefits greatly
