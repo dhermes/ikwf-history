@@ -137,7 +137,7 @@
     resultCount.textContent =
       totalRows === 0
         ? "No athletes found"
-        : `Showing ${start + 1}–${end} of ${totalRows} athletes`;
+        : `Showing ${start + 1}-${end} of ${totalRows} athletes`;
 
     pageStatus.textContent = `Page ${page} of ${totalPages}`;
 
