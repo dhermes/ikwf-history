@@ -14,16 +14,6 @@
   const DEFAULT_PAGE = 1;
   const DEFAULT_PAGE_SIZE = 20;
   const VALID_PAGE_SIZES = [10, 20, 50, 100, 200];
-  const DIVISION_ORDER = [
-    "Girls Bantam",
-    "Bantam",
-    "Girls Intermediate",
-    "Intermediate",
-    "Girls Novice",
-    "Novice",
-    "Girls Senior",
-    "Senior",
-  ];
 
   // Build the sectional options from the complete dataset.
   const sectionals = [
@@ -42,19 +32,11 @@
       return null;
     }
 
-    let parsed;
     try {
-      parsed = JSON.parse(tooltipJSON);
+      return JSON.parse(tooltipJSON);
     } catch {
       return null;
     }
-
-    return DIVISION_ORDER.filter(
-      (division) => parsed[division] !== undefined,
-    ).map((division) => ({
-      division,
-      record: parsed[division],
-    }));
   }
 
   function renderTooltip(items) {
@@ -90,8 +72,13 @@
     const tooltip = renderTooltip(tooltipItems);
 
     if (tooltip !== null) {
-      row.append(tooltip);
-      row.tabIndex = 0;
+      const winCell = row.cells[3];
+      const lossCell = row.cells[4];
+
+      for (const cell of [winCell, lossCell]) {
+        cell.classList.add("has-tooltip");
+        cell.append(tooltip.cloneNode(true));
+      }
     }
   }
 

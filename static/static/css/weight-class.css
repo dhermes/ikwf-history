@@ -196,6 +196,7 @@ select {
 /* Table */
 
 .table-wrap {
+  padding-top: 3rem;
   overflow-x: auto;
   background: var(--surface);
   border: 1px solid var(--border);
@@ -314,13 +315,17 @@ select {
   font-weight: 600;
 }
 
-.athlete-tooltip {
+.athlete-table td.has-tooltip {
+  position: relative;
+}
+
+.athlete-table .athlete-tooltip {
   display: none;
   position: absolute;
   z-index: 20;
-  right: 0.5rem;
-  top: 50%;
-  transform: translateY(-50%);
+  bottom: calc(100% + 0.5rem);
+  left: 50%;
+  transform: translateX(-50%);
   min-width: 210px;
   padding: 0.65rem 0.8rem;
   color: #17212b;
@@ -332,8 +337,7 @@ select {
   pointer-events: none;
 }
 
-.athlete-table tbody tr:hover .athlete-tooltip,
-.athlete-table tbody tr:focus .athlete-tooltip {
+.athlete-table td.has-tooltip:hover .athlete-tooltip {
   display: block;
 }
 
