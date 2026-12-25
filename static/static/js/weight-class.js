@@ -14,6 +14,16 @@
   const DEFAULT_PAGE = 1;
   const DEFAULT_PAGE_SIZE = 20;
   const VALID_PAGE_SIZES = [10, 20, 50, 100, 200];
+  const DIVISION_ORDER = [
+    "Girls Bantam",
+    "Bantam",
+    "Girls Intermediate",
+    "Intermediate",
+    "Girls Novice",
+    "Novice",
+    "Girls Senior",
+    "Senior",
+  ];
 
   // Build the sectional options from the complete dataset.
   const sectionals = [
@@ -27,12 +37,60 @@
     sectionalFilter.appendChild(option);
   }
 
+  function parseTooltip(tooltipJSON) {
+    if (!tooltipJSON) {
+      return null;
+    }
+
+    let parsed;
+    try {
+      parsed = JSON.parse(tooltipJSON);
+    } catch {
+      return null;
+    }
+
+    return DIVISION_ORDER.filter(
+      (division) => parsed[division] !== undefined,
+    ).map((division) => ({
+      division,
+      record: parsed[division],
+    }));
+  }
+
+  function renderTooltip(items) {
+    if (items === null || items.length === 0) {
+      return null;
+    }
+
+    const tooltip = document.createElement("div");
+    tooltip.className = "athlete-tooltip";
+
+    for (const item of items) {
+      const entry = document.createElement("div");
+      entry.className = "athlete-tooltip-entry";
+
+      const division = document.createElement("span");
+      division.className = "athlete-tooltip-division";
+      division.textContent = item.division;
+
+      const record = document.createElement("span");
+      record.className = "athlete-tooltip-record";
+      record.textContent = item.record;
+
+      entry.append(division, record);
+      tooltip.append(entry);
+    }
+
+    return tooltip;
+  }
+
   // Attach the raw division record data as a native browser tooltip.
   for (const row of rows) {
-    const tooltip = row.dataset.winLossByDivision;
+    const tooltipItems = parseTooltip(row.dataset.winLossByDivision);
+    const tooltip = renderTooltip(tooltipItems);
 
-    if (tooltip) {
-      row.title = tooltip;
+    if (tooltip !== null) {
+      row.append(tooltip);
       row.tabIndex = 0;
     }
   }
