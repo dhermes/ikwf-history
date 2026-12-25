@@ -14,18 +14,16 @@
   const DEFAULT_PAGE = 1;
   const DEFAULT_PAGE_SIZE = 20;
   const VALID_PAGE_SIZES = [10, 20, 50, 100, 200];
-
-  // Build the sectional options from the complete dataset.
-  const sectionals = [
-    ...new Set(rows.map((row) => row.dataset.sectional).filter(Boolean)),
-  ].sort((a, b) => a.localeCompare(b));
-
-  for (const sectional of sectionals) {
-    const option = document.createElement("option");
-    option.value = sectional;
-    option.textContent = sectional;
-    sectionalFilter.appendChild(option);
-  }
+  const SECTIONALS = [
+    "Central",
+    "Central Chicago",
+    "North",
+    "North Chicago",
+    "South",
+    "South Chicago",
+    "West",
+    "West Chicago",
+  ];
 
   function parseTooltip(tooltipJSON) {
     if (!tooltipJSON) {
@@ -100,7 +98,7 @@
         ? requestedPageSize
         : DEFAULT_PAGE_SIZE,
 
-      sectional: sectionals.includes(requestedSectional)
+      sectional: SECTIONALS.includes(requestedSectional)
         ? requestedSectional
         : "all",
 
