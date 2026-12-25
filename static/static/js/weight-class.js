@@ -29,12 +29,11 @@
 
   // Attach the raw division record data as a native browser tooltip.
   for (const row of rows) {
-    const nameCell = row.cells[0];
     const tooltip = row.dataset.winLossByDivision;
 
     if (tooltip) {
-      nameCell.title = tooltip;
-      nameCell.tabIndex = 0;
+      row.title = tooltip;
+      row.tabIndex = 0;
     }
   }
 
