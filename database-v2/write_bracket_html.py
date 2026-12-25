@@ -104,28 +104,6 @@ def _get_match_data(
     return rows
 
 
-class JSONBrackets(pydantic.RootModel[list[MatchData]]):
-    pass
-
-
-def _render_bracket_json(
-    api_root: pathlib.Path,
-    year: int,
-    division: bracket_utils.Division,
-    weight: int,
-    match_data_rows: list[MatchData],
-):
-    division_path = bracket_utils.get_division_path(division)
-    destination = api_root / "brackets" / str(year) / division_path
-    destination.mkdir(parents=True, exist_ok=True)
-    json_path = destination / f"{weight}.json"
-
-    to_serialize = JSONBrackets(root=match_data_rows)
-    with open(json_path, "w") as file_obj:
-        file_obj.write(to_serialize.model_dump_json(indent=2))
-        file_obj.write("\n")
-
-
 def _get_match_map(match_data_rows: list[MatchData]) -> dict[int, MatchData]:
     result: dict[int, MatchData] = {}
     for row in match_data_rows:
@@ -1631,7 +1609,6 @@ def _check_missing_brackets(
 
 def main() -> None:
     static_root = _HERE.parent / "static" / "static"
-    api_root = static_root / "api" / "v20250408"
 
     weights_by_year: dict[int, dict[bracket_utils.Division, list[int]]] = {}
     with sqlite3.connect(_HERE / "ikwf.sqlite") as connection:
@@ -1653,9 +1630,6 @@ def main() -> None:
                     weights_by_year.setdefault(year, {})
                     weights_by_year[year].setdefault(division, []).append(weight)
 
-                    _render_bracket_json(
-                        api_root, year, division, weight, match_data_rows
-                    )
                     _render_bracket_html(
                         static_root, config, division, weight, match_data_rows
                     )
