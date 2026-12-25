@@ -1,0 +1,171 @@
+(() => {
+  const tableBody = document.getElementById("athlete-rows");
+  const rows = Array.from(tableBody.querySelectorAll("tr"));
+
+  const sectionalFilter = document.getElementById("sectional-filter");
+  const primaryFilter = document.getElementById("primary-filter");
+  const pageSizeFilter = document.getElementById("page-size-filter");
+
+  const resultCount = document.getElementById("result-count");
+  const pageStatus = document.getElementById("page-status");
+  const previousButton = document.getElementById("previous-page");
+  const nextButton = document.getElementById("next-page");
+
+  const DEFAULT_PAGE = 1;
+  const DEFAULT_PAGE_SIZE = 20;
+  const VALID_PAGE_SIZES = [20, 50, 100, 200];
+
+  // Build the sectional options from the complete dataset.
+  const sectionals = [
+    ...new Set(rows.map((row) => row.dataset.sectional).filter(Boolean)),
+  ].sort((a, b) => a.localeCompare(b));
+
+  for (const sectional of sectionals) {
+    const option = document.createElement("option");
+    option.value = sectional;
+    option.textContent = sectional;
+    sectionalFilter.appendChild(option);
+  }
+
+  // Attach the raw division record data as a native browser tooltip.
+  for (const row of rows) {
+    const nameCell = row.cells[0];
+    const tooltip = row.dataset.winLossByDivision;
+
+    if (tooltip) {
+      nameCell.title = tooltip;
+      nameCell.tabIndex = 0;
+    }
+  }
+
+  function readState() {
+    const params = new URLSearchParams(window.location.search);
+
+    const requestedPage = Number.parseInt(params.get("page"), 10);
+    const requestedPageSize = Number.parseInt(params.get("page_size"), 10);
+    const requestedSectional = params.get("sectional") || "all";
+    const requestedPrimary = params.get("primary");
+
+    return {
+      page:
+        Number.isInteger(requestedPage) && requestedPage > 0
+          ? requestedPage
+          : DEFAULT_PAGE,
+
+      pageSize: VALID_PAGE_SIZES.includes(requestedPageSize)
+        ? requestedPageSize
+        : DEFAULT_PAGE_SIZE,
+
+      sectional: sectionals.includes(requestedSectional)
+        ? requestedSectional
+        : "all",
+
+      primary: requestedPrimary !== "false",
+    };
+  }
+
+  function writeState(state, replace = false) {
+    const url = new URL(window.location.href);
+
+    // Preserve unrelated query parameters, if any.
+    url.searchParams.set("page", String(state.page));
+    url.searchParams.set("page_size", String(state.pageSize));
+    url.searchParams.set("sectional", state.sectional);
+    url.searchParams.set("primary", String(state.primary));
+
+    const method = replace ? "replaceState" : "pushState";
+    window.history[method](null, "", url);
+
+    render();
+  }
+
+  function render() {
+    const state = readState();
+
+    // Keep controls synchronized with the URL.
+    sectionalFilter.value = state.sectional;
+    primaryFilter.checked = state.primary;
+    pageSizeFilter.value = String(state.pageSize);
+
+    // Apply filters without changing the original row order.
+    const matchingRows = rows.filter((row) => {
+      const matchesPrimary = !state.primary || row.dataset.primary === "true";
+
+      const matchesSectional =
+        state.sectional === "all" || row.dataset.sectional === state.sectional;
+
+      return matchesPrimary && matchesSectional;
+    });
+
+    const totalRows = matchingRows.length;
+    const totalPages = Math.max(1, Math.ceil(totalRows / state.pageSize));
+
+    // Clamp the page if filters have reduced the result count.
+    const page = Math.min(state.page, totalPages);
+
+    if (page !== state.page) {
+      writeState({ ...state, page }, true);
+      return;
+    }
+
+    const start = (page - 1) * state.pageSize;
+    const end = Math.min(start + state.pageSize, totalRows);
+    const visibleRows = new Set(matchingRows.slice(start, end));
+
+    // Hide every row except the current page.
+    for (const row of rows) {
+      row.hidden = !visibleRows.has(row);
+    }
+
+    // Update counts and pagination.
+    resultCount.textContent =
+      totalRows === 0
+        ? "No athletes found"
+        : `Showing ${start + 1}–${end} of ${totalRows} athletes`;
+
+    pageStatus.textContent = `Page ${page} of ${totalPages}`;
+
+    previousButton.disabled = page <= 1;
+    nextButton.disabled = page >= totalPages;
+  }
+
+  function updateFilters() {
+    const state = readState();
+
+    writeState({
+      ...state,
+      page: DEFAULT_PAGE,
+      sectional: sectionalFilter.value,
+      primary: primaryFilter.checked,
+      pageSize: Number(pageSizeFilter.value),
+    });
+  }
+
+  sectionalFilter.addEventListener("change", updateFilters);
+  primaryFilter.addEventListener("change", updateFilters);
+  pageSizeFilter.addEventListener("change", updateFilters);
+
+  previousButton.addEventListener("click", () => {
+    const state = readState();
+
+    writeState({
+      ...state,
+      page: Math.max(DEFAULT_PAGE, state.page - 1),
+    });
+  });
+
+  nextButton.addEventListener("click", () => {
+    const state = readState();
+
+    writeState({
+      ...state,
+      page: state.page + 1,
+    });
+  });
+
+  // Restore the view when navigating with browser Back / Forward.
+  window.addEventListener("popstate", render);
+
+  // Normalize the initial URL, including all four query parameters.
+  writeState(readState(), true);
+})();
