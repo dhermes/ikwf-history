@@ -13,7 +13,7 @@
 
   const DEFAULT_PAGE = 1;
   const DEFAULT_PAGE_SIZE = 20;
-  const VALID_PAGE_SIZES = [20, 50, 100, 200];
+  const VALID_PAGE_SIZES = [10, 20, 50, 100, 200];
 
   // Build the sectional options from the complete dataset.
   const sectionals = [
@@ -67,11 +67,27 @@
   function writeState(state, replace = false) {
     const url = new URL(window.location.href);
 
-    // Preserve unrelated query parameters, if any.
-    url.searchParams.set("page", String(state.page));
-    url.searchParams.set("page_size", String(state.pageSize));
-    url.searchParams.set("sectional", state.sectional);
-    url.searchParams.set("primary", String(state.primary));
+    const defaults = {
+      page: DEFAULT_PAGE,
+      page_size: DEFAULT_PAGE_SIZE,
+      sectional: "all",
+      primary: true,
+    };
+
+    const values = {
+      page: state.page,
+      page_size: state.pageSize,
+      sectional: state.sectional,
+      primary: state.primary,
+    };
+
+    for (const [key, value] of Object.entries(values)) {
+      if (value === defaults[key]) {
+        url.searchParams.delete(key);
+      } else {
+        url.searchParams.set(key, String(value));
+      }
+    }
 
     const method = replace ? "replaceState" : "pushState";
     window.history[method](null, "", url);
