@@ -59,5 +59,17 @@ a few other assumptions that the `brackets-*` make that we need to relax:
 - bracket slots are teams (instead we have an athlete name **AND** a team name)
 - there are no bout numbers
 
+## Current season
+
+To generate the `/2027/{DIVISION}/` summary pages and the
+`/2027/{DIVISION}/{WEIGHT}/` detail pages, run the following scripts from the
+root of the repository. (Note these rely on the data from
+`raw-data/2027/classes-for-site.json` which will be updated weekly.)
+
+```
+uv run python -m entrypoints.current_year_summaries
+uv run python -m entrypoints.current_year_weight_classes
+```
+
 [1]: https://github.com/Drarig29/brackets-manager.js
 [2]: https://github.com/Drarig29/brackets-viewer.js
