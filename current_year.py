@@ -26,6 +26,8 @@ class WeightClassEntry(_ForbidExtra):
     primary: bool
     win: int
     loss: int
+    age_below_division: bool
+    weight_threshold: int
     winloss_by_division: list[DivisionWinLoss]
     record_weighted_score: decimal.Decimal
     previous_year_result: str | None

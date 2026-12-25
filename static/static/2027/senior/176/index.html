@@ -1,1431 +1,2545 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-
-    <title>Senior 176 &mdash; 2026-27 IKWF Season</title>
-
-    <link rel="stylesheet" href="/css/weight-class-current.cdb9f0b6.min.css" />
-    <link rel="stylesheet" href="/css/footer.cb84bd19.min.css" />
-    <script src="/js/weight-class-current.576473d4.min.js" defer></script>
-  </head>
-  <body>
-    <main class="weight-page">
-      <header class="weight-header">
-        <a class="back-link" href="/2027/senior/"> &larr; Senior</a>
-
-        <div class="header-main">
-          <div>
-            <span class="eyebrow">2026-27 SEASON</span>
-            <h1>176 lbs</h1>
-            <p class="header-description">
-              Explore athletes, records, and state results at Senior 176.
-            </p>
-          </div>
-
-          <img
-            class="header-logo"
-            src="/images/ikwf-logo-300x300.png"
-            alt="Illinois Kids Wrestling Federation"
-          />
-        </div>
-      </header>
-
-      <section class="athlete-section">
-        <div class="section-heading">
-          <div>
-            <span class="eyebrow">ATHLETE TRACKER</span>
-            <h2>Senior 176</h2>
-          </div>
-          <p id="result-count" aria-live="polite"></p>
-        </div>
-
-        <div class="filters" aria-label="Athlete filters">
-          <label class="filter-control">
-            <span>Sectional</span>
-            <select id="sectional-filter">
-              <option value="all">All sectionals</option>
-              <option value="Central">Central</option>
-              <option value="Central Chicago">Central Chicago</option>
-              <option value="North">North</option>
-              <option value="North Chicago">North Chicago</option>
-              <option value="South">South</option>
-              <option value="South Chicago">South Chicago</option>
-              <option value="West">West</option>
-              <option value="West Chicago">West Chicago</option>
-            </select>
-          </label>
-
-          <label class="primary-filter">
-            <input id="primary-filter" type="checkbox" checked />
-            <span>Primary weight only</span>
-          </label>
-
-          <label class="filter-control page-size-control">
-            <span>Rows per page</span>
-            <select id="page-size-filter">
-              <option value="10">10</option>
-              <option value="20">20</option>
-              <option value="50">50</option>
-              <option value="100">100</option>
-              <option value="200">200</option>
-            </select>
-          </label>
-        </div>
-
-        <div class="table-wrap">
-          <table class="athlete-table">
-            <thead>
-              <tr>
-                <th scope="col">Name</th>
-                <th scope="col">Club</th>
-                <th scope="col">Sectional</th>
-                <th scope="col">W</th>
-                <th scope="col">L</th>
-                <th scope="col">IKWF age</th>
-                <th scope="col">Projected weight</th>
-                <th scope="col">State result (2026)</th>
-              </tr>
-            </thead>
-            <tbody id="athlete-rows">
-              <tr
-                data-primary="false"
-                data-sectional="West Chicago"
-                data-win-loss-by-division='[{"division":"Overall","record":"11-0"},{"division":"Senior","record":"11-0"}]'
-              >
-                <td>Andrew Phillips</td>
-                <td>St. Charles WC</td>
-                <td>West Chicago</td>
-                <td>11</td>
-                <td>0</td>
-                <td>13</td>
-                <td class="above-weight">181.21</td>
-                <td>State Placer (3rd), Novice 178</td>
-              </tr>
-              <tr
-                data-primary="true"
-                data-sectional="North"
-                data-win-loss-by-division='[{"division":"Overall","record":"5-0"},{"division":"Senior","record":"5-0"}]'
-              >
-                <td>Nicholas Anfeldt, Jr</td>
-                <td>Wolves Wrestling Club</td>
-                <td>North</td>
-                <td>5</td>
-                <td>0</td>
-                <td>13</td>
-                <td>175.10</td>
-                <td>State Qualifier, Novice 154</td>
-              </tr>
-              <tr
-                data-primary="true"
-                data-sectional="South"
-                data-win-loss-by-division='[{"division":"Overall","record":"5-0"},{"division":"Senior","record":"5-0"}]'
-              >
-                <td>Sal Di Maggio</td>
-                <td>Highland Bulldog Jr. Wrestling Club</td>
-                <td>South</td>
-                <td>5</td>
-                <td>0</td>
-                <td>14</td>
-                <td>171.28</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="true"
-                data-sectional="West"
-                data-win-loss-by-division='[{"division":"Overall","record":"5-0"},{"division":"Senior","record":"5-0"}]'
-              >
-                <td>Weston Guerra</td>
-                <td>Little Giants WC</td>
-                <td>West</td>
-                <td>5</td>
-                <td>0</td>
-                <td>13</td>
-                <td>172.41</td>
-                <td>State Finalist (2nd), Novice 178</td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="Central Chicago"
-                data-win-loss-by-division='[{"division":"Overall","record":"7-0"},{"division":"Novice","record":"7-0"}]'
-              >
-                <td>Julian Jacobson</td>
-                <td>Oak Forest Park District Warriors Wrestling</td>
-                <td>Central Chicago</td>
-                <td>7</td>
-                <td>0</td>
-                <td class="below-division">12</td>
-                <td class="above-weight">181.05</td>
-                <td>State Qualifier, Novice 178</td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="North"
-                data-win-loss-by-division='[{"division":"Overall","record":"6-1"},{"division":"Senior","record":"6-1"}]'
-              >
-                <td>Cayden Williams</td>
-                <td>Harvard Wrestling Club</td>
-                <td>North</td>
-                <td>6</td>
-                <td>1</td>
-                <td>13</td>
-                <td class="above-weight">179.89</td>
-                <td>State Finalist (2nd), Novice 215</td>
-              </tr>
-              <tr
-                data-primary="true"
-                data-sectional="South Chicago"
-                data-win-loss-by-division='[{"division":"Overall","record":"6-1"},{"division":"Senior","record":"6-1"}]'
-              >
-                <td>Michael Hammer</td>
-                <td>Minooka Wrestling Club</td>
-                <td>South Chicago</td>
-                <td>6</td>
-                <td>1</td>
-                <td>13</td>
-                <td>164.03</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="West"
-                data-win-loss-by-division='[{"division":"Overall","record":"4-0"},{"division":"Senior","record":"4-0"}]'
-              >
-                <td>Bentley Gibson</td>
-                <td>East Peoria River Bandits Wrestling</td>
-                <td>West</td>
-                <td>4</td>
-                <td>0</td>
-                <td>14</td>
-                <td class="above-weight">184.60</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="true"
-                data-sectional="Central"
-                data-win-loss-by-division='[{"division":"Overall","record":"4-0"},{"division":"Senior","record":"4-0"}]'
-              >
-                <td>Nathan Simons</td>
-                <td>Saber Wrestling Club</td>
-                <td>Central</td>
-                <td>4</td>
-                <td>0</td>
-                <td>14</td>
-                <td>175.80</td>
-                <td>Sectional Champion, Senior 144</td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="Central Chicago"
-                data-win-loss-by-division='[{"division":"Overall","record":"5-1"},{"division":"Senior","record":"5-1"}]'
-              >
-                <td>Liam Gill</td>
-                <td>Dinamo Wrestling</td>
-                <td>Central Chicago</td>
-                <td>5</td>
-                <td>1</td>
-                <td>13</td>
-                <td class="above-weight">181.86</td>
-                <td>State Placer (4th), Novice 178</td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="South"
-                data-win-loss-by-division='[{"division":"Overall","record":"5-1"},{"division":"Senior","record":"5-1"}]'
-              >
-                <td>Sam Lamport</td>
-                <td>Murphysboro Wrestling</td>
-                <td>South</td>
-                <td>5</td>
-                <td>1</td>
-                <td>13</td>
-                <td class="above-weight">179.00</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="true"
-                data-sectional="Central Chicago"
-                data-win-loss-by-division='[{"division":"Overall","record":"3-0"},{"division":"Senior","record":"3-0"}]'
-              >
-                <td>Rico Silvestre</td>
-                <td>Harvey Twisters WC</td>
-                <td>Central Chicago</td>
-                <td>3</td>
-                <td>0</td>
-                <td>14</td>
-                <td>172.20</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="South"
-                data-win-loss-by-division='[{"division":"Overall","record":"8-1"},{"division":"Novice","record":"8-1"}]'
-              >
-                <td>Henry Warner</td>
-                <td>Alton Little Redbirds Wrestling Club</td>
-                <td>South</td>
-                <td>8</td>
-                <td>1</td>
-                <td class="below-division">12</td>
-                <td class="above-weight">179.35</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="true"
-                data-sectional="South"
-                data-win-loss-by-division='[{"division":"Overall","record":"4-1"},{"division":"Senior","record":"4-1"}]'
-              >
-                <td>Drayden Chaison</td>
-                <td>East St. Louis Wrestling Club</td>
-                <td>South</td>
-                <td>4</td>
-                <td>1</td>
-                <td>14</td>
-                <td>170.20</td>
-                <td>State Qualifier, Senior 154</td>
-              </tr>
-              <tr
-                data-primary="true"
-                data-sectional="North"
-                data-win-loss-by-division='[{"division":"Overall","record":"4-1"},{"division":"Senior","record":"4-1"}]'
-              >
-                <td>Ian Young</td>
-                <td>Vanguard Legacy Wrestling Academy</td>
-                <td>North</td>
-                <td>4</td>
-                <td>1</td>
-                <td>14</td>
-                <td>173.29</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="true"
-                data-sectional="North Chicago"
-                data-win-loss-by-division='[{"division":"Overall","record":"4-1"},{"division":"Senior","record":"4-1"}]'
-              >
-                <td>Thomas Irmen</td>
-                <td>Barrington Broncos Wrestling Club</td>
-                <td>North Chicago</td>
-                <td>4</td>
-                <td>1</td>
-                <td>13</td>
-                <td>165.68</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="South"
-                data-win-loss-by-division='[{"division":"Overall","record":"7-1"},{"division":"Novice","record":"7-1"}]'
-              >
-                <td>Jaxson Hemphill</td>
-                <td>O&#x27;Fallon Little Panthers WC</td>
-                <td>South</td>
-                <td>7</td>
-                <td>1</td>
-                <td class="below-division">12</td>
-                <td class="above-weight">182.50</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="true"
-                data-sectional="South"
-                data-win-loss-by-division='[{"division":"Overall","record":"8-4"},{"division":"Senior","record":"8-4"}]'
-              >
-                <td>Hayden Smith</td>
-                <td>Trico Wrestling Club</td>
-                <td>South</td>
-                <td>8</td>
-                <td>4</td>
-                <td>14</td>
-                <td>164.54</td>
-                <td>State Qualifier, Senior 154</td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="Central"
-                data-win-loss-by-division='[{"division":"Overall","record":"5-2"},{"division":"Senior","record":"5-2"}]'
-              >
-                <td>Jackson Weddle</td>
-                <td>Westville Youth Wrestling</td>
-                <td>Central</td>
-                <td>5</td>
-                <td>2</td>
-                <td>13</td>
-                <td class="above-weight">180.76</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="true"
-                data-sectional="North"
-                data-win-loss-by-division='[{"division":"Overall","record":"5-2"},{"division":"Senior","record":"5-2"}]'
-              >
-                <td>Jacob Hernandez</td>
-                <td>Harvard Wrestling Club</td>
-                <td>North</td>
-                <td>5</td>
-                <td>2</td>
-                <td>13</td>
-                <td>168.77</td>
-                <td>State Qualifier, Novice 154</td>
-              </tr>
-              <tr
-                data-primary="true"
-                data-sectional="Central"
-                data-win-loss-by-division='[{"division":"Overall","record":"5-2"},{"division":"Senior","record":"5-2"}]'
-              >
-                <td>Mason Tarrant</td>
-                <td>Taylorville Wrestling Club</td>
-                <td>Central</td>
-                <td>5</td>
-                <td>2</td>
-                <td>13</td>
-                <td>170.52</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="West Chicago"
-                data-win-loss-by-division='[{"division":"Overall","record":"3-0"},{"division":"Novice","record":"3-0"}]'
-              >
-                <td>Cooper Wilson</td>
-                <td>St. Charles WC</td>
-                <td>West Chicago</td>
-                <td>3</td>
-                <td>0</td>
-                <td class="below-division">12</td>
-                <td>172.90</td>
-                <td>State Qualifier, Novice 154</td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="Central"
-                data-win-loss-by-division='[{"division":"Overall","record":"2-0"},{"division":"Senior","record":"2-0"}]'
-              >
-                <td>Jayden Perkins</td>
-                <td>Doom Wrestling</td>
-                <td>Central</td>
-                <td>2</td>
-                <td>0</td>
-                <td class="below-division">12</td>
-                <td class="above-weight">180.40</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="North"
-                data-win-loss-by-division='[{"division":"Overall","record":"2-0"},{"division":"Senior","record":"2-0"}]'
-              >
-                <td>Jhovany Moore</td>
-                <td>Belvidere Bandits Wrestling Club</td>
-                <td>North</td>
-                <td>2</td>
-                <td>0</td>
-                <td>14</td>
-                <td class="above-weight">179.60</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="true"
-                data-sectional="North Chicago"
-                data-win-loss-by-division='[{"division":"Overall","record":"2-0"},{"division":"Senior","record":"2-0"}]'
-              >
-                <td>Jose Abel Martinez</td>
-                <td>Bulldog Elite Wrestling Club</td>
-                <td>North Chicago</td>
-                <td>2</td>
-                <td>0</td>
-                <td>14</td>
-                <td>170.00</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="West"
-                data-win-loss-by-division='[{"division":"Overall","record":"3-0"},{"division":"Novice","record":"3-0"}]'
-              >
-                <td>Sawyer Funderberg</td>
-                <td>Sauk Valley Wrestling Club</td>
-                <td>West</td>
-                <td>3</td>
-                <td>0</td>
-                <td class="below-division">12</td>
-                <td class="above-weight">179.13</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="West"
-                data-win-loss-by-division='[{"division":"Overall","record":"3-1"},{"division":"Senior","record":"3-1"}]'
-              >
-                <td>Ethan Haberland</td>
-                <td>Morton Youth Wrestling Club</td>
-                <td>West</td>
-                <td>3</td>
-                <td>1</td>
-                <td>13</td>
-                <td class="above-weight">181.38</td>
-                <td>State Placer (3rd), Novice 215</td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="West"
-                data-win-loss-by-division='[{"division":"Overall","record":"5-2"},{"division":"Senior","record":"2-2"},{"division":"Novice","record":"3-0"}]'
-              >
-                <td>Aydan Del Muro</td>
-                <td>nWo Wrestling Club</td>
-                <td>West</td>
-                <td>5</td>
-                <td>2</td>
-                <td class="below-division">12</td>
-                <td>173.08</td>
-                <td>Sectional Champion, Novice 154</td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="West Chicago"
-                data-win-loss-by-division='[{"division":"Overall","record":"2-0"},{"division":"Novice","record":"2-0"}]'
-              >
-                <td>Antonio Rocha</td>
-                <td>Blackhawk Wrestling Club</td>
-                <td>West Chicago</td>
-                <td>2</td>
-                <td>0</td>
-                <td class="below-division">12</td>
-                <td>170.40</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="South"
-                data-win-loss-by-division='[{"division":"Overall","record":"1-0"},{"division":"Senior","record":"1-0"}]'
-              >
-                <td>Hannah Jordan</td>
-                <td>Highland Bulldog Jr. Wrestling Club</td>
-                <td>South</td>
-                <td>1</td>
-                <td>0</td>
-                <td>14</td>
-                <td class="above-weight">176.90</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="West Chicago"
-                data-win-loss-by-division='[{"division":"Overall","record":"1-0"},{"division":"Senior","record":"1-0"}]'
-              >
-                <td>Paul Los</td>
-                <td>Batavia Wrestling Club</td>
-                <td>West Chicago</td>
-                <td>1</td>
-                <td>0</td>
-                <td>13</td>
-                <td class="above-weight">178.00</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="South"
-                data-win-loss-by-division='[{"division":"Overall","record":"2-1"},{"division":"Senior","record":"2-1"}]'
-              >
-                <td>Kailyn Won</td>
-                <td>AJ Jr. Wildcats Wrestling Club</td>
-                <td>South</td>
-                <td>2</td>
-                <td>1</td>
-                <td>13</td>
-                <td class="above-weight">182.00</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="South Chicago"
-                data-win-loss-by-division='[{"division":"Overall","record":"2-1"},{"division":"Senior","record":"2-1"}]'
-              >
-                <td>Karam Olyyan</td>
-                <td>Orland Park Pioneers Wrestling Club</td>
-                <td>South Chicago</td>
-                <td>2</td>
-                <td>1</td>
-                <td>13</td>
-                <td class="above-weight">182.40</td>
-                <td>State Placer (6th), Novice 134</td>
-              </tr>
-              <tr
-                data-primary="true"
-                data-sectional="West"
-                data-win-loss-by-division='[{"division":"Overall","record":"2-1"},{"division":"Senior","record":"2-1"}]'
-              >
-                <td>Koda Zick</td>
-                <td>Timber Wolves Wrestling Club</td>
-                <td>West</td>
-                <td>2</td>
-                <td>1</td>
-                <td>13</td>
-                <td>166.20</td>
-                <td>State Qualifier, Novice 154</td>
-              </tr>
-              <tr
-                data-primary="true"
-                data-sectional="North"
-                data-win-loss-by-division='[{"division":"Overall","record":"2-1"},{"division":"Senior","record":"2-1"}]'
-              >
-                <td>Liam Wallin</td>
-                <td>DeKalb Wrestling Club</td>
-                <td>North</td>
-                <td>2</td>
-                <td>1</td>
-                <td>14</td>
-                <td>169.90</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="true"
-                data-sectional="North"
-                data-win-loss-by-division='[{"division":"Overall","record":"3-2"},{"division":"Senior","record":"3-2"}]'
-              >
-                <td>Hunter Champlain</td>
-                <td>Alber Athletics Wrestling Club</td>
-                <td>North</td>
-                <td>3</td>
-                <td>2</td>
-                <td>13</td>
-                <td>167.97</td>
-                <td>State Placer (6th), Novice 154</td>
-              </tr>
-              <tr
-                data-primary="true"
-                data-sectional="South Chicago"
-                data-win-loss-by-division='[{"division":"Overall","record":"3-2"},{"division":"Senior","record":"3-2"}]'
-              >
-                <td>Noah Daughenbaugh</td>
-                <td>Demolition Wrestling Club</td>
-                <td>South Chicago</td>
-                <td>3</td>
-                <td>2</td>
-                <td>13</td>
-                <td>165.52</td>
-                <td>State Qualifier, Novice 154</td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="South"
-                data-win-loss-by-division='[{"division":"Overall","record":"1-0"},{"division":"Novice","record":"1-0"}]'
-              >
-                <td>Azlynn Wilson</td>
-                <td>Benton Wrestling Club</td>
-                <td>South</td>
-                <td>1</td>
-                <td>0</td>
-                <td class="below-division">12</td>
-                <td>167.00</td>
-                <td>State Qualifier, Girls Novice 185</td>
-              </tr>
-              <tr
-                data-primary="true"
-                data-sectional="South"
-                data-win-loss-by-division='[{"division":"Overall","record":"4-3"},{"division":"Senior","record":"4-3"}]'
-              >
-                <td>Colt Edwards</td>
-                <td>Murphysboro Wrestling</td>
-                <td>South</td>
-                <td>4</td>
-                <td>3</td>
-                <td>13</td>
-                <td>165.18</td>
-                <td>State Placer (4th), Novice 154</td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="West"
-                data-win-loss-by-division='[{"division":"Overall","record":"3-1"},{"division":"Novice","record":"3-1"}]'
-              >
-                <td>Kaden Cossyleon</td>
-                <td>Yorkville Wrestling Club</td>
-                <td>West</td>
-                <td>3</td>
-                <td>1</td>
-                <td class="below-division">12</td>
-                <td class="above-weight">181.89</td>
-                <td>State Qualifier, Novice 215</td>
-              </tr>
-              <tr
-                data-primary="true"
-                data-sectional="West"
-                data-win-loss-by-division='[{"division":"Overall","record":"1-1"},{"division":"Senior","record":"1-1"}]'
-              >
-                <td>Abbett Leal</td>
-                <td>Illinois Valley Wrestling Club</td>
-                <td>West</td>
-                <td>1</td>
-                <td>1</td>
-                <td>13</td>
-                <td>165.00</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="South"
-                data-win-loss-by-division='[{"division":"Overall","record":"2-2"},{"division":"Senior","record":"2-2"}]'
-              >
-                <td>Cleotha Spearman lll</td>
-                <td>East St. Louis Wrestling Club</td>
-                <td>South</td>
-                <td>2</td>
-                <td>2</td>
-                <td>13</td>
-                <td class="above-weight">184.80</td>
-                <td>State Qualifier, Novice 178</td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="South Chicago"
-                data-win-loss-by-division='[{"division":"Overall","record":"1-1"},{"division":"Senior","record":"1-1"}]'
-              >
-                <td>Colin Bielski</td>
-                <td>Bolingbrook Junior Raiders Wrestling Club</td>
-                <td>South Chicago</td>
-                <td>1</td>
-                <td>1</td>
-                <td>13</td>
-                <td class="above-weight">177.30</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="South"
-                data-win-loss-by-division='[{"division":"Overall","record":"3-3"},{"division":"Senior","record":"3-3"}]'
-              >
-                <td>Colson Summers</td>
-                <td>Harrisburg Jr. Bulldogs Wrestling</td>
-                <td>South</td>
-                <td>3</td>
-                <td>3</td>
-                <td>14</td>
-                <td class="above-weight">180.64</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="South"
-                data-win-loss-by-division='[{"division":"Overall","record":"2-2"},{"division":"Senior","record":"2-2"}]'
-              >
-                <td>Kaden Cowsert</td>
-                <td>Harrisburg Jr. Bulldogs Wrestling</td>
-                <td>South</td>
-                <td>2</td>
-                <td>2</td>
-                <td>14</td>
-                <td class="above-weight">184.60</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="Central"
-                data-win-loss-by-division='[{"division":"Overall","record":"2-2"},{"division":"Senior","record":"2-2"}]'
-              >
-                <td>Wyatt Miller</td>
-                <td>Monticello Youth Wrestling Club</td>
-                <td>Central</td>
-                <td>2</td>
-                <td>2</td>
-                <td>13</td>
-                <td class="above-weight">181.60</td>
-                <td>State Qualifier, Novice 154</td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="Central"
-                data-win-loss-by-division='[{"division":"Overall","record":"2-1"},{"division":"Novice","record":"2-1"}]'
-              >
-                <td>Dirkson Strohm</td>
-                <td>Cardinals Wrestling Club</td>
-                <td>Central</td>
-                <td>2</td>
-                <td>1</td>
-                <td class="below-division">12</td>
-                <td>171.00</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="South Chicago"
-                data-win-loss-by-division='[{"division":"Overall","record":"2-1"},{"division":"Novice","record":"2-1"}]'
-              >
-                <td>Logan Yarborough</td>
-                <td>Crosstown Spartan Elite Wrestling Club</td>
-                <td>South Chicago</td>
-                <td>2</td>
-                <td>1</td>
-                <td class="below-division">12</td>
-                <td>172.00</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="true"
-                data-sectional="South"
-                data-win-loss-by-division='[{"division":"Overall","record":"5-6"},{"division":"Senior","record":"5-6"}]'
-              >
-                <td>Caleb Holloway</td>
-                <td>O&#x27;Fallon Little Panthers WC</td>
-                <td>South</td>
-                <td>5</td>
-                <td>6</td>
-                <td>13</td>
-                <td>172.84</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="true"
-                data-sectional="South Chicago"
-                data-win-loss-by-division='[{"division":"Overall","record":"3-4"},{"division":"Senior","record":"3-4"}]'
-              >
-                <td>Declan Trotter</td>
-                <td>Lincoln-Way Wrestling Club</td>
-                <td>South Chicago</td>
-                <td>3</td>
-                <td>4</td>
-                <td>13</td>
-                <td>172.95</td>
-                <td>State Placer (7th), Novice 178</td>
-              </tr>
-              <tr
-                data-primary="true"
-                data-sectional="West Chicago"
-                data-win-loss-by-division='[{"division":"Overall","record":"3-4"},{"division":"Senior","record":"3-4"}]'
-              >
-                <td>Donato Saaby</td>
-                <td>Cory Clark Wrestling</td>
-                <td>West Chicago</td>
-                <td>3</td>
-                <td>4</td>
-                <td>13</td>
-                <td>174.94</td>
-                <td>State Qualifier, Novice 154</td>
-              </tr>
-              <tr
-                data-primary="true"
-                data-sectional="Central Chicago"
-                data-win-loss-by-division='[{"division":"Overall","record":"2-3"},{"division":"Senior","record":"2-3"}]'
-              >
-                <td>Mickey Gagen</td>
-                <td>Beat the Streets Chicago-Tri Taylor</td>
-                <td>Central Chicago</td>
-                <td>2</td>
-                <td>3</td>
-                <td>14</td>
-                <td>168.18</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="true"
-                data-sectional="North"
-                data-win-loss-by-division='[{"division":"Overall","record":"1-2"},{"division":"Senior","record":"1-2"}]'
-              >
-                <td>Corbin Skonieczny</td>
-                <td>Cary Trojans WC</td>
-                <td>North</td>
-                <td>1</td>
-                <td>2</td>
-                <td>13</td>
-                <td>172.60</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="true"
-                data-sectional="North Chicago"
-                data-win-loss-by-division='[{"division":"Overall","record":"1-2"},{"division":"Senior","record":"1-2"}]'
-              >
-                <td>Jacob Perez</td>
-                <td>Mat Rat Wrestling Club</td>
-                <td>North Chicago</td>
-                <td>1</td>
-                <td>2</td>
-                <td>13</td>
-                <td>168.30</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="true"
-                data-sectional="Central"
-                data-win-loss-by-division='[{"division":"Overall","record":"1-2"},{"division":"Senior","record":"1-2"}]'
-              >
-                <td>Jax Woodard</td>
-                <td>Westville Youth Wrestling</td>
-                <td>Central</td>
-                <td>1</td>
-                <td>2</td>
-                <td>13</td>
-                <td>172.80</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="true"
-                data-sectional="West"
-                data-win-loss-by-division='[{"division":"Overall","record":"1-2"},{"division":"Senior","record":"1-2"}]'
-              >
-                <td>Kolt Bankert</td>
-                <td>Little Giants WC</td>
-                <td>West</td>
-                <td>1</td>
-                <td>2</td>
-                <td>13</td>
-                <td>170.50</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="true"
-                data-sectional="South Chicago"
-                data-win-loss-by-division='[{"division":"Overall","record":"1-2"},{"division":"Senior","record":"1-2"}]'
-              >
-                <td>Noah Maslowiec</td>
-                <td>Orland Park Pioneers Wrestling Club</td>
-                <td>South Chicago</td>
-                <td>1</td>
-                <td>2</td>
-                <td>14</td>
-                <td>170.90</td>
-                <td>State Qualifier, Senior 144</td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="North"
-                data-win-loss-by-division='[{"division":"Overall","record":"3-5"},{"division":"Senior","record":"3-5"}]'
-              >
-                <td>Brayden Pina</td>
-                <td>Harlem Huskies WC</td>
-                <td>North</td>
-                <td>3</td>
-                <td>5</td>
-                <td>14</td>
-                <td class="above-weight">180.29</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="South"
-                data-win-loss-by-division='[{"division":"Overall","record":"2-2"},{"division":"Novice","record":"2-2"}]'
-              >
-                <td>Harrison Finney</td>
-                <td>Aces Wrestling Club</td>
-                <td>South</td>
-                <td>2</td>
-                <td>2</td>
-                <td class="below-division">12</td>
-                <td class="above-weight">184.58</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="West Chicago"
-                data-win-loss-by-division='[{"division":"Overall","record":"2-2"},{"division":"Novice","record":"2-2"}]'
-              >
-                <td>William Shemberger</td>
-                <td>Fox Valley Wrestling Club</td>
-                <td>West Chicago</td>
-                <td>2</td>
-                <td>2</td>
-                <td class="below-division">12</td>
-                <td>166.98</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="North Chicago"
-                data-win-loss-by-division='[{"division":"Overall","record":"1-3"},{"division":"Senior","record":"1-3"}]'
-              >
-                <td>James Clark</td>
-                <td>Junior Patriots Wrestling Club</td>
-                <td>North Chicago</td>
-                <td>1</td>
-                <td>3</td>
-                <td>13</td>
-                <td class="above-weight">181.60</td>
-                <td>State Qualifier, Novice 178</td>
-              </tr>
-              <tr
-                data-primary="true"
-                data-sectional="Central"
-                data-win-loss-by-division='[{"division":"Overall","record":"1-3"},{"division":"Senior","record":"1-3"}]'
-              >
-                <td>Nyzir Williams</td>
-                <td>Champaign Wrestling Club</td>
-                <td>Central</td>
-                <td>1</td>
-                <td>3</td>
-                <td>13</td>
-                <td>170.10</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="true"
-                data-sectional="North Chicago"
-                data-win-loss-by-division='[{"division":"Overall","record":"0-2"},{"division":"Senior","record":"0-2"}]'
-              >
-                <td>Anthony AJ Licciardi</td>
-                <td>Notre Dame Wrestling Club</td>
-                <td>North Chicago</td>
-                <td>0</td>
-                <td>2</td>
-                <td>13</td>
-                <td>173.10</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="true"
-                data-sectional="North Chicago"
-                data-win-loss-by-division='[{"division":"Overall","record":"0-2"},{"division":"Senior","record":"0-2"}]'
-              >
-                <td>Ava Wallace</td>
-                <td>Fox Lake Wrestling Club</td>
-                <td>North Chicago</td>
-                <td>0</td>
-                <td>2</td>
-                <td>13</td>
-                <td>172.00</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="West Chicago"
-                data-win-loss-by-division='[{"division":"Overall","record":"0-2"},{"division":"Senior","record":"0-2"}]'
-              >
-                <td>Brock Bowbin</td>
-                <td>Fox Valley Wrestling Club</td>
-                <td>West Chicago</td>
-                <td>0</td>
-                <td>2</td>
-                <td>13</td>
-                <td class="above-weight">177.00</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="true"
-                data-sectional="West Chicago"
-                data-win-loss-by-division='[{"division":"Overall","record":"0-2"},{"division":"Senior","record":"0-2"}]'
-              >
-                <td>Chase Spradau</td>
-                <td>Oswego Wrestling Club</td>
-                <td>West Chicago</td>
-                <td>0</td>
-                <td>2</td>
-                <td>13</td>
-                <td>167.20</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="West"
-                data-win-loss-by-division='[{"division":"Overall","record":"0-2"},{"division":"Senior","record":"0-2"}]'
-              >
-                <td>David Lichtenberger</td>
-                <td>Big Chief Wrestling Club</td>
-                <td>West</td>
-                <td>0</td>
-                <td>2</td>
-                <td>13</td>
-                <td class="above-weight">184.10</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="true"
-                data-sectional="South"
-                data-win-loss-by-division='[{"division":"Overall","record":"0-2"},{"division":"Senior","record":"0-2"}]'
-              >
-                <td>Ryan Henry</td>
-                <td>Roughnecks Wrestling Club</td>
-                <td>South</td>
-                <td>0</td>
-                <td>2</td>
-                <td>14</td>
-                <td>165.80</td>
-                <td>State Qualifier, Senior 188</td>
-              </tr>
-              <tr
-                data-primary="true"
-                data-sectional="South"
-                data-win-loss-by-division='[{"division":"Overall","record":"0-2"},{"division":"Senior","record":"0-2"}]'
-              >
-                <td>Samuel Foster</td>
-                <td>O&#x27;Fallon Little Panthers WC</td>
-                <td>South</td>
-                <td>0</td>
-                <td>2</td>
-                <td>14</td>
-                <td>171.60</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="South Chicago"
-                data-win-loss-by-division='[{"division":"Overall","record":"0-2"},{"division":"Senior","record":"0-2"}]'
-              >
-                <td>Xavier Rodriguez</td>
-                <td>Demolition Wrestling Club</td>
-                <td>South Chicago</td>
-                <td>0</td>
-                <td>2</td>
-                <td>13</td>
-                <td class="above-weight">177.60</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="Central Chicago"
-                data-win-loss-by-division='[{"division":"Overall","record":"1-2"},{"division":"Novice","record":"1-2"}]'
-              >
-                <td>Jacey Jones</td>
-                <td>Beat the Streets Chicago-Tri Taylor</td>
-                <td>Central Chicago</td>
-                <td>1</td>
-                <td>2</td>
-                <td class="below-division">12</td>
-                <td>165.10</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="Central"
-                data-win-loss-by-division='[{"division":"Overall","record":"1-2"},{"division":"Novice","record":"1-2"}]'
-              >
-                <td>Jaxx Gray</td>
-                <td>CICC Wrestling Club</td>
-                <td>Central</td>
-                <td>1</td>
-                <td>2</td>
-                <td class="below-division">12</td>
-                <td class="above-weight">181.20</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="South Chicago"
-                data-win-loss-by-division='[{"division":"Overall","record":"1-2"},{"division":"Novice","record":"1-2"}]'
-              >
-                <td>Kaleb Mcumber</td>
-                <td>Lil&#x27; Coalers Wrestling Club</td>
-                <td>South Chicago</td>
-                <td>1</td>
-                <td>2</td>
-                <td class="below-division">12</td>
-                <td>166.10</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="North Chicago"
-                data-win-loss-by-division='[{"division":"Overall","record":"2-5"},{"division":"Senior","record":"2-5"}]'
-              >
-                <td>Arthur Silva</td>
-                <td>Wauconda Wrestling Club</td>
-                <td>North Chicago</td>
-                <td>2</td>
-                <td>5</td>
-                <td>14</td>
-                <td class="above-weight">176.37</td>
-                <td>State Qualifier, Senior 164</td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="South"
-                data-win-loss-by-division='[{"division":"Overall","record":"2-5"},{"division":"Senior","record":"2-5"}]'
-              >
-                <td>Carter Lynch</td>
-                <td>Edwardsville Wrestling Club</td>
-                <td>South</td>
-                <td>2</td>
-                <td>5</td>
-                <td>13</td>
-                <td class="above-weight">178.92</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="true"
-                data-sectional="South"
-                data-win-loss-by-division='[{"division":"Overall","record":"2-5"},{"division":"Senior","record":"2-5"}]'
-              >
-                <td>Kolbi Turner</td>
-                <td>Harrisburg Jr. Bulldogs Wrestling</td>
-                <td>South</td>
-                <td>2</td>
-                <td>5</td>
-                <td>13</td>
-                <td>175.70</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="true"
-                data-sectional="South"
-                data-win-loss-by-division='[{"division":"Overall","record":"2-5"},{"division":"Senior","record":"2-5"}]'
-              >
-                <td>Nickolai Newell</td>
-                <td>Bulls Wrestling Club</td>
-                <td>South</td>
-                <td>2</td>
-                <td>5</td>
-                <td>13</td>
-                <td>170.32</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="South"
-                data-win-loss-by-division='[{"division":"Overall","record":"2-3"},{"division":"Novice","record":"2-3"}]'
-              >
-                <td>Abel Youngberg</td>
-                <td>Murphysboro Wrestling</td>
-                <td>South</td>
-                <td>2</td>
-                <td>3</td>
-                <td class="below-division">12</td>
-                <td>167.70</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="South"
-                data-win-loss-by-division='[{"division":"Overall","record":"2-3"},{"division":"Novice","record":"2-3"}]'
-              >
-                <td>Ca&#x27;Bryant Tillman</td>
-                <td>O&#x27;Fallon Little Panthers WC</td>
-                <td>South</td>
-                <td>2</td>
-                <td>3</td>
-                <td class="below-division">12</td>
-                <td class="above-weight">181.20</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="North"
-                data-win-loss-by-division='[{"division":"Overall","record":"1-4"},{"division":"Senior","record":"1-4"}]'
-              >
-                <td>Jaxon Ruffner</td>
-                <td>Marengo Youth Wrestling Club</td>
-                <td>North</td>
-                <td>1</td>
-                <td>4</td>
-                <td>13</td>
-                <td class="above-weight">184.37</td>
-                <td>State Qualifier, Novice 178</td>
-              </tr>
-              <tr
-                data-primary="true"
-                data-sectional="South"
-                data-win-loss-by-division='[{"division":"Overall","record":"2-6"},{"division":"Senior","record":"2-6"}]'
-              >
-                <td>Wyatt Watkins</td>
-                <td>Benton Wrestling Club</td>
-                <td>South</td>
-                <td>2</td>
-                <td>6</td>
-                <td>14</td>
-                <td>169.00</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="true"
-                data-sectional="North Chicago"
-                data-win-loss-by-division='[{"division":"Overall","record":"0-3"},{"division":"Senior","record":"0-3"}]'
-              >
-                <td>Angel Bueno</td>
-                <td>Mat Rat Wrestling Club</td>
-                <td>North Chicago</td>
-                <td>0</td>
-                <td>3</td>
-                <td>14</td>
-                <td>172.90</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="Central"
-                data-win-loss-by-division='[{"division":"Overall","record":"0-2"},{"division":"Novice","record":"0-2"}]'
-              >
-                <td>Dominic Barber</td>
-                <td>Oakwood Youth Wrestling Club</td>
-                <td>Central</td>
-                <td>0</td>
-                <td>2</td>
-                <td class="below-division">12</td>
-                <td>165.20</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="South"
-                data-win-loss-by-division='[{"division":"Overall","record":"0-3"},{"division":"Senior","record":"0-3"}]'
-              >
-                <td>Trinity Brown</td>
-                <td>West Frankfort Jr. Redbirds WC</td>
-                <td>South</td>
-                <td>0</td>
-                <td>3</td>
-                <td>13</td>
-                <td class="above-weight">181.00</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="true"
-                data-sectional="Central"
-                data-win-loss-by-division='[{"division":"Overall","record":"0-3"},{"division":"Senior","record":"0-3"}]'
-              >
-                <td>Wesley Mager</td>
-                <td>Rantoul Youth Wrestling</td>
-                <td>Central</td>
-                <td>0</td>
-                <td>3</td>
-                <td>13</td>
-                <td>173.40</td>
-                <td>State Qualifier, Novice 178</td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="North Chicago"
-                data-win-loss-by-division='[{"division":"Overall","record":"1-5"},{"division":"Senior","record":"1-5"}]'
-              >
-                <td>Bobby Grippando</td>
-                <td>MadDog Wrestling Academy</td>
-                <td>North Chicago</td>
-                <td>1</td>
-                <td>5</td>
-                <td>13</td>
-                <td class="above-weight">178.67</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="true"
-                data-sectional="North"
-                data-win-loss-by-division='[{"division":"Overall","record":"1-5"},{"division":"Senior","record":"1-5"}]'
-              >
-                <td>Matthew Johnson Jr.</td>
-                <td>Rochelle Wrestling Club</td>
-                <td>North</td>
-                <td>1</td>
-                <td>5</td>
-                <td>13</td>
-                <td>173.15</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="West Chicago"
-                data-win-loss-by-division='[{"division":"Overall","record":"1-3"},{"division":"Novice","record":"1-3"}]'
-              >
-                <td>Lukas Hammond</td>
-                <td>Villa Park Young Warriors Wrestling Club</td>
-                <td>West Chicago</td>
-                <td>1</td>
-                <td>3</td>
-                <td class="below-division">12</td>
-                <td class="above-weight">183.16</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="Central Chicago"
-                data-win-loss-by-division='[{"division":"Overall","record":"1-4"},{"division":"Senior","record":"0-2"},{"division":"Novice","record":"1-2"}]'
-              >
-                <td>Jack Wiatr</td>
-                <td>Lemont Bears WC</td>
-                <td>Central Chicago</td>
-                <td>1</td>
-                <td>4</td>
-                <td class="below-division">12</td>
-                <td>168.12</td>
-                <td>State Qualifier, Novice 154</td>
-              </tr>
-              <tr
-                data-primary="true"
-                data-sectional="South"
-                data-win-loss-by-division='[{"division":"Overall","record":"0-4"},{"division":"Senior","record":"0-4"}]'
-              >
-                <td>Kamden Peters</td>
-                <td>Herrin Tiger Wrestling</td>
-                <td>South</td>
-                <td>0</td>
-                <td>4</td>
-                <td>13</td>
-                <td>167.46</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="Central Chicago"
-                data-win-loss-by-division='[{"division":"Overall","record":"0-5"},{"division":"Novice","record":"0-5"}]'
-              >
-                <td>Wyatt Gustavson</td>
-                <td>Oak Forest Park District Warriors Wrestling</td>
-                <td>Central Chicago</td>
-                <td>0</td>
-                <td>5</td>
-                <td class="below-division">12</td>
-                <td class="above-weight">182.59</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="true"
-                data-sectional="South"
-                data-win-loss-by-division='[{"division":"Overall","record":"0-9"},{"division":"Senior","record":"0-9"}]'
-              >
-                <td>Robert Burris</td>
-                <td>PSF Wrestling Academy</td>
-                <td>South</td>
-                <td>0</td>
-                <td>9</td>
-                <td>13</td>
-                <td>170.99</td>
-                <td></td>
-              </tr>
-              <tr
-                data-primary="false"
-                data-sectional="North"
-                data-win-loss-by-division='[{"division":"Overall","record":"0-10"},{"division":"Senior","record":"0-10"}]'
-              >
-                <td>Aaron Garcia</td>
-                <td>Crystal Lake Wizards Wrestling Club</td>
-                <td>North</td>
-                <td>0</td>
-                <td>10</td>
-                <td>14</td>
-                <td class="above-weight">182.61</td>
-                <td>State Qualifier, Senior 164</td>
-              </tr>
-              <tr
-                data-primary="true"
-                data-sectional="North"
-                data-win-loss-by-division='[{"division":"Overall","record":"0-10"},{"division":"Senior","record":"0-10"}]'
-              >
-                <td>Griffyn Havey</td>
-                <td>Hawk Wrestling Club</td>
-                <td>North</td>
-                <td>0</td>
-                <td>10</td>
-                <td>13</td>
-                <td>164.76</td>
-                <td></td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-
-        <nav class="pagination" aria-label="Athlete table pages">
-          <button id="previous-page" type="button">&larr; Previous</button>
-          <span id="page-status" aria-live="polite"></span>
-          <button id="next-page" type="button">Next &rarr;</button>
-        </nav>
-      </section>
-
-      <footer class="footer">
-        <p>
-          An independent project preserving and exploring the history of
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Senior 176 &mdash; 2026-27 IKWF Season
+  </title>
+  <link href="/css/weight-class-current.cdb9f0b6.min.css" rel="stylesheet"/>
+  <link href="/css/footer.cb84bd19.min.css" rel="stylesheet"/>
+  <script defer="" src="/js/weight-class-current.576473d4.min.js">
+  </script>
+ </head>
+ <body>
+  <main class="weight-page">
+   <header class="weight-header">
+    <a class="back-link" href="/2027/senior/">
+     &larr; Senior
+    </a>
+    <div class="header-main">
+     <div>
+      <span class="eyebrow">
+       2026-27 SEASON
+      </span>
+      <h1>
+       176 lbs
+      </h1>
+      <p class="header-description">
+       Explore athletes, records, and state results at Senior 176.
+      </p>
+     </div>
+     <img alt="Illinois Kids Wrestling Federation" class="header-logo" src="/images/ikwf-logo-300x300.png"/>
+    </div>
+   </header>
+   <section class="athlete-section">
+    <div class="section-heading">
+     <div>
+      <span class="eyebrow">
+       ATHLETE TRACKER
+      </span>
+      <h2>
+       Senior 176
+      </h2>
+     </div>
+     <p aria-live="polite" id="result-count">
+     </p>
+    </div>
+    <div aria-label="Athlete filters" class="filters">
+     <label class="filter-control">
+      <span>
+       Sectional
+      </span>
+      <select id="sectional-filter">
+       <option value="all">
+        All sectionals
+       </option>
+       <option value="Central">
+        Central
+       </option>
+       <option value="Central Chicago">
+        Central Chicago
+       </option>
+       <option value="North">
+        North
+       </option>
+       <option value="North Chicago">
+        North Chicago
+       </option>
+       <option value="South">
+        South
+       </option>
+       <option value="South Chicago">
+        South Chicago
+       </option>
+       <option value="West">
+        West
+       </option>
+       <option value="West Chicago">
+        West Chicago
+       </option>
+      </select>
+     </label>
+     <label class="primary-filter">
+      <input checked="" id="primary-filter" type="checkbox"/>
+      <span>
+       Primary weight only
+      </span>
+     </label>
+     <label class="filter-control page-size-control">
+      <span>
+       Rows per page
+      </span>
+      <select id="page-size-filter">
+       <option value="10">
+        10
+       </option>
+       <option value="20">
+        20
+       </option>
+       <option value="50">
+        50
+       </option>
+       <option value="100">
+        100
+       </option>
+       <option value="200">
+        200
+       </option>
+      </select>
+     </label>
+    </div>
+    <div class="table-wrap">
+     <table class="athlete-table">
+      <thead>
+       <tr>
+        <th scope="col">
+         Name
+        </th>
+        <th scope="col">
+         Club
+        </th>
+        <th scope="col">
+         Sectional
+        </th>
+        <th scope="col">
+         W
+        </th>
+        <th scope="col">
+         L
+        </th>
+        <th scope="col">
+         IKWF age
+        </th>
+        <th scope="col">
+         Projected weight
+        </th>
+        <th scope="col">
+         State result (2026)
+        </th>
+       </tr>
+      </thead>
+      <tbody id="athlete-rows">
+       <tr data-primary="false" data-sectional="West Chicago" data-win-loss-by-division='[{"division":"Overall","record":"11-0"},{"division":"Senior","record":"11-0"}]'>
+        <td>
+         Andrew Phillips
+        </td>
+        <td>
+         St. Charles WC
+        </td>
+        <td>
+         West Chicago
+        </td>
+        <td>
+         11
+        </td>
+        <td>
+         0
+        </td>
+        <td>
+         13
+        </td>
+        <td class="above-weight">
+         181.21
+        </td>
+        <td>
+         State Placer (3rd), Novice 178
+        </td>
+       </tr>
+       <tr data-primary="true" data-sectional="North" data-win-loss-by-division='[{"division":"Overall","record":"5-0"},{"division":"Senior","record":"5-0"}]'>
+        <td>
+         Nicholas Anfeldt, Jr
+        </td>
+        <td>
+         Wolves Wrestling Club
+        </td>
+        <td>
+         North
+        </td>
+        <td>
+         5
+        </td>
+        <td>
+         0
+        </td>
+        <td>
+         13
+        </td>
+        <td>
+         175.10
+        </td>
+        <td>
+         State Qualifier, Novice 154
+        </td>
+       </tr>
+       <tr data-primary="true" data-sectional="South" data-win-loss-by-division='[{"division":"Overall","record":"5-0"},{"division":"Senior","record":"5-0"}]'>
+        <td>
+         Sal Di Maggio
+        </td>
+        <td>
+         Highland Bulldog Jr. Wrestling Club
+        </td>
+        <td>
+         South
+        </td>
+        <td>
+         5
+        </td>
+        <td>
+         0
+        </td>
+        <td>
+         14
+        </td>
+        <td>
+         171.28
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="true" data-sectional="West" data-win-loss-by-division='[{"division":"Overall","record":"5-0"},{"division":"Senior","record":"5-0"}]'>
+        <td>
+         Weston Guerra
+        </td>
+        <td>
+         Little Giants WC
+        </td>
+        <td>
+         West
+        </td>
+        <td>
+         5
+        </td>
+        <td>
+         0
+        </td>
+        <td>
+         13
+        </td>
+        <td>
+         172.41
+        </td>
+        <td>
+         State Finalist (2nd), Novice 178
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="Central Chicago" data-win-loss-by-division='[{"division":"Overall","record":"7-0"},{"division":"Novice","record":"7-0"}]'>
+        <td>
+         Julian Jacobson
+        </td>
+        <td>
+         Oak Forest Park District Warriors Wrestling
+        </td>
+        <td>
+         Central Chicago
+        </td>
+        <td>
+         7
+        </td>
+        <td>
+         0
+        </td>
+        <td class="below-division">
+         12
+        </td>
+        <td class="above-weight">
+         181.05
+        </td>
+        <td>
+         State Qualifier, Novice 178
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="North" data-win-loss-by-division='[{"division":"Overall","record":"6-1"},{"division":"Senior","record":"6-1"}]'>
+        <td>
+         Cayden Williams
+        </td>
+        <td>
+         Harvard Wrestling Club
+        </td>
+        <td>
+         North
+        </td>
+        <td>
+         6
+        </td>
+        <td>
+         1
+        </td>
+        <td>
+         13
+        </td>
+        <td class="above-weight">
+         179.89
+        </td>
+        <td>
+         State Finalist (2nd), Novice 215
+        </td>
+       </tr>
+       <tr data-primary="true" data-sectional="South Chicago" data-win-loss-by-division='[{"division":"Overall","record":"6-1"},{"division":"Senior","record":"6-1"}]'>
+        <td>
+         Michael Hammer
+        </td>
+        <td>
+         Minooka Wrestling Club
+        </td>
+        <td>
+         South Chicago
+        </td>
+        <td>
+         6
+        </td>
+        <td>
+         1
+        </td>
+        <td>
+         13
+        </td>
+        <td>
+         164.03
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="West" data-win-loss-by-division='[{"division":"Overall","record":"4-0"},{"division":"Senior","record":"4-0"}]'>
+        <td>
+         Bentley Gibson
+        </td>
+        <td>
+         East Peoria River Bandits Wrestling
+        </td>
+        <td>
+         West
+        </td>
+        <td>
+         4
+        </td>
+        <td>
+         0
+        </td>
+        <td>
+         14
+        </td>
+        <td class="above-weight">
+         184.60
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="true" data-sectional="Central" data-win-loss-by-division='[{"division":"Overall","record":"4-0"},{"division":"Senior","record":"4-0"}]'>
+        <td>
+         Nathan Simons
+        </td>
+        <td>
+         Saber Wrestling Club
+        </td>
+        <td>
+         Central
+        </td>
+        <td>
+         4
+        </td>
+        <td>
+         0
+        </td>
+        <td>
+         14
+        </td>
+        <td>
+         175.80
+        </td>
+        <td>
+         Sectional Champion, Senior 144
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="Central Chicago" data-win-loss-by-division='[{"division":"Overall","record":"5-1"},{"division":"Senior","record":"5-1"}]'>
+        <td>
+         Liam Gill
+        </td>
+        <td>
+         Dinamo Wrestling
+        </td>
+        <td>
+         Central Chicago
+        </td>
+        <td>
+         5
+        </td>
+        <td>
+         1
+        </td>
+        <td>
+         13
+        </td>
+        <td class="above-weight">
+         181.86
+        </td>
+        <td>
+         State Placer (4th), Novice 178
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="South" data-win-loss-by-division='[{"division":"Overall","record":"5-1"},{"division":"Senior","record":"5-1"}]'>
+        <td>
+         Sam Lamport
+        </td>
+        <td>
+         Murphysboro Wrestling
+        </td>
+        <td>
+         South
+        </td>
+        <td>
+         5
+        </td>
+        <td>
+         1
+        </td>
+        <td>
+         13
+        </td>
+        <td class="above-weight">
+         179.00
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="true" data-sectional="Central Chicago" data-win-loss-by-division='[{"division":"Overall","record":"3-0"},{"division":"Senior","record":"3-0"}]'>
+        <td>
+         Rico Silvestre
+        </td>
+        <td>
+         Harvey Twisters WC
+        </td>
+        <td>
+         Central Chicago
+        </td>
+        <td>
+         3
+        </td>
+        <td>
+         0
+        </td>
+        <td>
+         14
+        </td>
+        <td>
+         172.20
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="South" data-win-loss-by-division='[{"division":"Overall","record":"8-1"},{"division":"Novice","record":"8-1"}]'>
+        <td>
+         Henry Warner
+        </td>
+        <td>
+         Alton Little Redbirds Wrestling Club
+        </td>
+        <td>
+         South
+        </td>
+        <td>
+         8
+        </td>
+        <td>
+         1
+        </td>
+        <td class="below-division">
+         12
+        </td>
+        <td class="above-weight">
+         179.35
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="true" data-sectional="South" data-win-loss-by-division='[{"division":"Overall","record":"4-1"},{"division":"Senior","record":"4-1"}]'>
+        <td>
+         Drayden Chaison
+        </td>
+        <td>
+         East St. Louis Wrestling Club
+        </td>
+        <td>
+         South
+        </td>
+        <td>
+         4
+        </td>
+        <td>
+         1
+        </td>
+        <td>
+         14
+        </td>
+        <td>
+         170.20
+        </td>
+        <td>
+         State Qualifier, Senior 154
+        </td>
+       </tr>
+       <tr data-primary="true" data-sectional="North" data-win-loss-by-division='[{"division":"Overall","record":"4-1"},{"division":"Senior","record":"4-1"}]'>
+        <td>
+         Ian Young
+        </td>
+        <td>
+         Vanguard Legacy Wrestling Academy
+        </td>
+        <td>
+         North
+        </td>
+        <td>
+         4
+        </td>
+        <td>
+         1
+        </td>
+        <td>
+         14
+        </td>
+        <td>
+         173.29
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="true" data-sectional="North Chicago" data-win-loss-by-division='[{"division":"Overall","record":"4-1"},{"division":"Senior","record":"4-1"}]'>
+        <td>
+         Thomas Irmen
+        </td>
+        <td>
+         Barrington Broncos Wrestling Club
+        </td>
+        <td>
+         North Chicago
+        </td>
+        <td>
+         4
+        </td>
+        <td>
+         1
+        </td>
+        <td>
+         13
+        </td>
+        <td>
+         165.68
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="South" data-win-loss-by-division='[{"division":"Overall","record":"7-1"},{"division":"Novice","record":"7-1"}]'>
+        <td>
+         Jaxson Hemphill
+        </td>
+        <td>
+         O'Fallon Little Panthers WC
+        </td>
+        <td>
+         South
+        </td>
+        <td>
+         7
+        </td>
+        <td>
+         1
+        </td>
+        <td class="below-division">
+         12
+        </td>
+        <td class="above-weight">
+         182.50
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="true" data-sectional="South" data-win-loss-by-division='[{"division":"Overall","record":"8-4"},{"division":"Senior","record":"8-4"}]'>
+        <td>
+         Hayden Smith
+        </td>
+        <td>
+         Trico Wrestling Club
+        </td>
+        <td>
+         South
+        </td>
+        <td>
+         8
+        </td>
+        <td>
+         4
+        </td>
+        <td>
+         14
+        </td>
+        <td>
+         164.54
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="Central" data-win-loss-by-division='[{"division":"Overall","record":"5-2"},{"division":"Senior","record":"5-2"}]'>
+        <td>
+         Jackson Weddle
+        </td>
+        <td>
+         Westville Youth Wrestling
+        </td>
+        <td>
+         Central
+        </td>
+        <td>
+         5
+        </td>
+        <td>
+         2
+        </td>
+        <td>
+         13
+        </td>
+        <td class="above-weight">
+         180.76
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="true" data-sectional="North" data-win-loss-by-division='[{"division":"Overall","record":"5-2"},{"division":"Senior","record":"5-2"}]'>
+        <td>
+         Jacob Hernandez
+        </td>
+        <td>
+         Harvard Wrestling Club
+        </td>
+        <td>
+         North
+        </td>
+        <td>
+         5
+        </td>
+        <td>
+         2
+        </td>
+        <td>
+         13
+        </td>
+        <td>
+         168.77
+        </td>
+        <td>
+         State Qualifier, Novice 154
+        </td>
+       </tr>
+       <tr data-primary="true" data-sectional="Central" data-win-loss-by-division='[{"division":"Overall","record":"5-2"},{"division":"Senior","record":"5-2"}]'>
+        <td>
+         Mason Tarrant
+        </td>
+        <td>
+         Taylorville Wrestling Club
+        </td>
+        <td>
+         Central
+        </td>
+        <td>
+         5
+        </td>
+        <td>
+         2
+        </td>
+        <td>
+         13
+        </td>
+        <td>
+         170.52
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="West Chicago" data-win-loss-by-division='[{"division":"Overall","record":"3-0"},{"division":"Novice","record":"3-0"}]'>
+        <td>
+         Cooper Wilson
+        </td>
+        <td>
+         St. Charles WC
+        </td>
+        <td>
+         West Chicago
+        </td>
+        <td>
+         3
+        </td>
+        <td>
+         0
+        </td>
+        <td class="below-division">
+         12
+        </td>
+        <td>
+         172.90
+        </td>
+        <td>
+         State Qualifier, Novice 154
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="Central" data-win-loss-by-division='[{"division":"Overall","record":"2-0"},{"division":"Senior","record":"2-0"}]'>
+        <td>
+         Jayden Perkins
+        </td>
+        <td>
+         Doom Wrestling
+        </td>
+        <td>
+         Central
+        </td>
+        <td>
+         2
+        </td>
+        <td>
+         0
+        </td>
+        <td class="below-division">
+         12
+        </td>
+        <td class="above-weight">
+         180.40
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="North" data-win-loss-by-division='[{"division":"Overall","record":"2-0"},{"division":"Senior","record":"2-0"}]'>
+        <td>
+         Jhovany Moore
+        </td>
+        <td>
+         Belvidere Bandits Wrestling Club
+        </td>
+        <td>
+         North
+        </td>
+        <td>
+         2
+        </td>
+        <td>
+         0
+        </td>
+        <td>
+         14
+        </td>
+        <td class="above-weight">
+         179.60
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="true" data-sectional="North Chicago" data-win-loss-by-division='[{"division":"Overall","record":"2-0"},{"division":"Senior","record":"2-0"}]'>
+        <td>
+         Jose Abel Martinez
+        </td>
+        <td>
+         Bulldog Elite Wrestling Club
+        </td>
+        <td>
+         North Chicago
+        </td>
+        <td>
+         2
+        </td>
+        <td>
+         0
+        </td>
+        <td>
+         14
+        </td>
+        <td>
+         170.00
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="West" data-win-loss-by-division='[{"division":"Overall","record":"3-0"},{"division":"Novice","record":"3-0"}]'>
+        <td>
+         Sawyer Funderberg
+        </td>
+        <td>
+         Sauk Valley Wrestling Club
+        </td>
+        <td>
+         West
+        </td>
+        <td>
+         3
+        </td>
+        <td>
+         0
+        </td>
+        <td class="below-division">
+         12
+        </td>
+        <td class="above-weight">
+         179.13
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="West" data-win-loss-by-division='[{"division":"Overall","record":"3-1"},{"division":"Senior","record":"3-1"}]'>
+        <td>
+         Ethan Haberland
+        </td>
+        <td>
+         Morton Youth Wrestling Club
+        </td>
+        <td>
+         West
+        </td>
+        <td>
+         3
+        </td>
+        <td>
+         1
+        </td>
+        <td>
+         13
+        </td>
+        <td class="above-weight">
+         181.38
+        </td>
+        <td>
+         State Placer (3rd), Novice 215
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="West" data-win-loss-by-division='[{"division":"Overall","record":"5-2"},{"division":"Senior","record":"2-2"},{"division":"Novice","record":"3-0"}]'>
+        <td>
+         Aydan Del Muro
+        </td>
+        <td>
+         nWo Wrestling Club
+        </td>
+        <td>
+         West
+        </td>
+        <td>
+         5
+        </td>
+        <td>
+         2
+        </td>
+        <td class="below-division">
+         12
+        </td>
+        <td>
+         173.08
+        </td>
+        <td>
+         Sectional Champion, Novice 154
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="West Chicago" data-win-loss-by-division='[{"division":"Overall","record":"2-0"},{"division":"Novice","record":"2-0"}]'>
+        <td>
+         Antonio Rocha
+        </td>
+        <td>
+         Blackhawk Wrestling Club
+        </td>
+        <td>
+         West Chicago
+        </td>
+        <td>
+         2
+        </td>
+        <td>
+         0
+        </td>
+        <td class="below-division">
+         12
+        </td>
+        <td>
+         170.40
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="South" data-win-loss-by-division='[{"division":"Overall","record":"1-0"},{"division":"Senior","record":"1-0"}]'>
+        <td>
+         Hannah Jordan
+        </td>
+        <td>
+         Highland Bulldog Jr. Wrestling Club
+        </td>
+        <td>
+         South
+        </td>
+        <td>
+         1
+        </td>
+        <td>
+         0
+        </td>
+        <td>
+         14
+        </td>
+        <td class="above-weight">
+         176.90
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="West Chicago" data-win-loss-by-division='[{"division":"Overall","record":"1-0"},{"division":"Senior","record":"1-0"}]'>
+        <td>
+         Paul Los
+        </td>
+        <td>
+         Batavia Wrestling Club
+        </td>
+        <td>
+         West Chicago
+        </td>
+        <td>
+         1
+        </td>
+        <td>
+         0
+        </td>
+        <td>
+         13
+        </td>
+        <td class="above-weight">
+         178.00
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="South" data-win-loss-by-division='[{"division":"Overall","record":"2-1"},{"division":"Senior","record":"2-1"}]'>
+        <td>
+         Kailyn Won
+        </td>
+        <td>
+         AJ Jr. Wildcats Wrestling Club
+        </td>
+        <td>
+         South
+        </td>
+        <td>
+         2
+        </td>
+        <td>
+         1
+        </td>
+        <td>
+         13
+        </td>
+        <td class="above-weight">
+         182.00
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="South Chicago" data-win-loss-by-division='[{"division":"Overall","record":"2-1"},{"division":"Senior","record":"2-1"}]'>
+        <td>
+         Karam Olyyan
+        </td>
+        <td>
+         Orland Park Pioneers Wrestling Club
+        </td>
+        <td>
+         South Chicago
+        </td>
+        <td>
+         2
+        </td>
+        <td>
+         1
+        </td>
+        <td>
+         13
+        </td>
+        <td class="above-weight">
+         182.40
+        </td>
+        <td>
+         State Placer (6th), Novice 134
+        </td>
+       </tr>
+       <tr data-primary="true" data-sectional="West" data-win-loss-by-division='[{"division":"Overall","record":"2-1"},{"division":"Senior","record":"2-1"}]'>
+        <td>
+         Koda Zick
+        </td>
+        <td>
+         Timber Wolves Wrestling Club
+        </td>
+        <td>
+         West
+        </td>
+        <td>
+         2
+        </td>
+        <td>
+         1
+        </td>
+        <td>
+         13
+        </td>
+        <td>
+         166.20
+        </td>
+        <td>
+         State Qualifier, Novice 154
+        </td>
+       </tr>
+       <tr data-primary="true" data-sectional="North" data-win-loss-by-division='[{"division":"Overall","record":"2-1"},{"division":"Senior","record":"2-1"}]'>
+        <td>
+         Liam Wallin
+        </td>
+        <td>
+         DeKalb Wrestling Club
+        </td>
+        <td>
+         North
+        </td>
+        <td>
+         2
+        </td>
+        <td>
+         1
+        </td>
+        <td>
+         14
+        </td>
+        <td>
+         169.90
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="true" data-sectional="North" data-win-loss-by-division='[{"division":"Overall","record":"3-2"},{"division":"Senior","record":"3-2"}]'>
+        <td>
+         Hunter Champlain
+        </td>
+        <td>
+         Alber Athletics Wrestling Club
+        </td>
+        <td>
+         North
+        </td>
+        <td>
+         3
+        </td>
+        <td>
+         2
+        </td>
+        <td>
+         13
+        </td>
+        <td>
+         167.97
+        </td>
+        <td>
+         State Placer (6th), Novice 154
+        </td>
+       </tr>
+       <tr data-primary="true" data-sectional="South Chicago" data-win-loss-by-division='[{"division":"Overall","record":"3-2"},{"division":"Senior","record":"3-2"}]'>
+        <td>
+         Noah Daughenbaugh
+        </td>
+        <td>
+         Demolition Wrestling Club
+        </td>
+        <td>
+         South Chicago
+        </td>
+        <td>
+         3
+        </td>
+        <td>
+         2
+        </td>
+        <td>
+         13
+        </td>
+        <td>
+         165.52
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="South" data-win-loss-by-division='[{"division":"Overall","record":"1-0"},{"division":"Novice","record":"1-0"}]'>
+        <td>
+         Azlynn Wilson
+        </td>
+        <td>
+         Benton Wrestling Club
+        </td>
+        <td>
+         South
+        </td>
+        <td>
+         1
+        </td>
+        <td>
+         0
+        </td>
+        <td class="below-division">
+         12
+        </td>
+        <td>
+         167.00
+        </td>
+        <td>
+         State Qualifier, Girls Novice 185
+        </td>
+       </tr>
+       <tr data-primary="true" data-sectional="South" data-win-loss-by-division='[{"division":"Overall","record":"4-3"},{"division":"Senior","record":"4-3"}]'>
+        <td>
+         Colt Edwards
+        </td>
+        <td>
+         Murphysboro Wrestling
+        </td>
+        <td>
+         South
+        </td>
+        <td>
+         4
+        </td>
+        <td>
+         3
+        </td>
+        <td>
+         13
+        </td>
+        <td>
+         165.18
+        </td>
+        <td>
+         State Placer (4th), Novice 154
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="West" data-win-loss-by-division='[{"division":"Overall","record":"3-1"},{"division":"Novice","record":"3-1"}]'>
+        <td>
+         Kaden Cossyleon
+        </td>
+        <td>
+         Yorkville Wrestling Club
+        </td>
+        <td>
+         West
+        </td>
+        <td>
+         3
+        </td>
+        <td>
+         1
+        </td>
+        <td class="below-division">
+         12
+        </td>
+        <td class="above-weight">
+         181.89
+        </td>
+        <td>
+         State Qualifier, Novice 215
+        </td>
+       </tr>
+       <tr data-primary="true" data-sectional="West" data-win-loss-by-division='[{"division":"Overall","record":"1-1"},{"division":"Senior","record":"1-1"}]'>
+        <td>
+         Abbett Leal
+        </td>
+        <td>
+         Illinois Valley Wrestling Club
+        </td>
+        <td>
+         West
+        </td>
+        <td>
+         1
+        </td>
+        <td>
+         1
+        </td>
+        <td>
+         13
+        </td>
+        <td>
+         165.00
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="South" data-win-loss-by-division='[{"division":"Overall","record":"2-2"},{"division":"Senior","record":"2-2"}]'>
+        <td>
+         Cleotha Spearman lll
+        </td>
+        <td>
+         East St. Louis Wrestling Club
+        </td>
+        <td>
+         South
+        </td>
+        <td>
+         2
+        </td>
+        <td>
+         2
+        </td>
+        <td>
+         13
+        </td>
+        <td class="above-weight">
+         184.80
+        </td>
+        <td>
+         State Qualifier, Novice 178
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="South Chicago" data-win-loss-by-division='[{"division":"Overall","record":"1-1"},{"division":"Senior","record":"1-1"}]'>
+        <td>
+         Colin Bielski
+        </td>
+        <td>
+         Bolingbrook Junior Raiders Wrestling Club
+        </td>
+        <td>
+         South Chicago
+        </td>
+        <td>
+         1
+        </td>
+        <td>
+         1
+        </td>
+        <td>
+         13
+        </td>
+        <td class="above-weight">
+         177.30
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="South" data-win-loss-by-division='[{"division":"Overall","record":"3-3"},{"division":"Senior","record":"3-3"}]'>
+        <td>
+         Colson Summers
+        </td>
+        <td>
+         Harrisburg Jr. Bulldogs Wrestling
+        </td>
+        <td>
+         South
+        </td>
+        <td>
+         3
+        </td>
+        <td>
+         3
+        </td>
+        <td>
+         14
+        </td>
+        <td class="above-weight">
+         180.64
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="South" data-win-loss-by-division='[{"division":"Overall","record":"2-2"},{"division":"Senior","record":"2-2"}]'>
+        <td>
+         Kaden Cowsert
+        </td>
+        <td>
+         Harrisburg Jr. Bulldogs Wrestling
+        </td>
+        <td>
+         South
+        </td>
+        <td>
+         2
+        </td>
+        <td>
+         2
+        </td>
+        <td>
+         14
+        </td>
+        <td class="above-weight">
+         184.60
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="Central" data-win-loss-by-division='[{"division":"Overall","record":"2-2"},{"division":"Senior","record":"2-2"}]'>
+        <td>
+         Wyatt Miller
+        </td>
+        <td>
+         Monticello Youth Wrestling Club
+        </td>
+        <td>
+         Central
+        </td>
+        <td>
+         2
+        </td>
+        <td>
+         2
+        </td>
+        <td>
+         13
+        </td>
+        <td class="above-weight">
+         181.60
+        </td>
+        <td>
+         State Qualifier, Novice 154
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="Central" data-win-loss-by-division='[{"division":"Overall","record":"2-1"},{"division":"Novice","record":"2-1"}]'>
+        <td>
+         Dirkson Strohm
+        </td>
+        <td>
+         Cardinals Wrestling Club
+        </td>
+        <td>
+         Central
+        </td>
+        <td>
+         2
+        </td>
+        <td>
+         1
+        </td>
+        <td class="below-division">
+         12
+        </td>
+        <td>
+         171.00
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="South Chicago" data-win-loss-by-division='[{"division":"Overall","record":"2-1"},{"division":"Novice","record":"2-1"}]'>
+        <td>
+         Logan Yarborough
+        </td>
+        <td>
+         Crosstown Spartan Elite Wrestling Club
+        </td>
+        <td>
+         South Chicago
+        </td>
+        <td>
+         2
+        </td>
+        <td>
+         1
+        </td>
+        <td class="below-division">
+         12
+        </td>
+        <td>
+         172.00
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="true" data-sectional="South" data-win-loss-by-division='[{"division":"Overall","record":"5-6"},{"division":"Senior","record":"5-6"}]'>
+        <td>
+         Caleb Holloway
+        </td>
+        <td>
+         O'Fallon Little Panthers WC
+        </td>
+        <td>
+         South
+        </td>
+        <td>
+         5
+        </td>
+        <td>
+         6
+        </td>
+        <td>
+         13
+        </td>
+        <td>
+         172.84
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="true" data-sectional="South Chicago" data-win-loss-by-division='[{"division":"Overall","record":"3-4"},{"division":"Senior","record":"3-4"}]'>
+        <td>
+         Declan Trotter
+        </td>
+        <td>
+         Lincoln-Way Wrestling Club
+        </td>
+        <td>
+         South Chicago
+        </td>
+        <td>
+         3
+        </td>
+        <td>
+         4
+        </td>
+        <td>
+         13
+        </td>
+        <td>
+         172.95
+        </td>
+        <td>
+         State Placer (7th), Novice 178
+        </td>
+       </tr>
+       <tr data-primary="true" data-sectional="West Chicago" data-win-loss-by-division='[{"division":"Overall","record":"3-4"},{"division":"Senior","record":"3-4"}]'>
+        <td>
+         Donato Saaby
+        </td>
+        <td>
+         Cory Clark Wrestling
+        </td>
+        <td>
+         West Chicago
+        </td>
+        <td>
+         3
+        </td>
+        <td>
+         4
+        </td>
+        <td>
+         13
+        </td>
+        <td>
+         174.94
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="true" data-sectional="Central Chicago" data-win-loss-by-division='[{"division":"Overall","record":"2-3"},{"division":"Senior","record":"2-3"}]'>
+        <td>
+         Mickey Gagen
+        </td>
+        <td>
+         Beat the Streets Chicago-Tri Taylor
+        </td>
+        <td>
+         Central Chicago
+        </td>
+        <td>
+         2
+        </td>
+        <td>
+         3
+        </td>
+        <td>
+         14
+        </td>
+        <td>
+         168.18
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="true" data-sectional="North" data-win-loss-by-division='[{"division":"Overall","record":"1-2"},{"division":"Senior","record":"1-2"}]'>
+        <td>
+         Corbin Skonieczny
+        </td>
+        <td>
+         Cary Trojans WC
+        </td>
+        <td>
+         North
+        </td>
+        <td>
+         1
+        </td>
+        <td>
+         2
+        </td>
+        <td>
+         13
+        </td>
+        <td>
+         172.60
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="true" data-sectional="North Chicago" data-win-loss-by-division='[{"division":"Overall","record":"1-2"},{"division":"Senior","record":"1-2"}]'>
+        <td>
+         Jacob Perez
+        </td>
+        <td>
+         Mat Rat Wrestling Club
+        </td>
+        <td>
+         North Chicago
+        </td>
+        <td>
+         1
+        </td>
+        <td>
+         2
+        </td>
+        <td>
+         13
+        </td>
+        <td>
+         168.30
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="true" data-sectional="Central" data-win-loss-by-division='[{"division":"Overall","record":"1-2"},{"division":"Senior","record":"1-2"}]'>
+        <td>
+         Jax Woodard
+        </td>
+        <td>
+         Westville Youth Wrestling
+        </td>
+        <td>
+         Central
+        </td>
+        <td>
+         1
+        </td>
+        <td>
+         2
+        </td>
+        <td>
+         13
+        </td>
+        <td>
+         172.80
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="true" data-sectional="West" data-win-loss-by-division='[{"division":"Overall","record":"1-2"},{"division":"Senior","record":"1-2"}]'>
+        <td>
+         Kolt Bankert
+        </td>
+        <td>
+         Little Giants WC
+        </td>
+        <td>
+         West
+        </td>
+        <td>
+         1
+        </td>
+        <td>
+         2
+        </td>
+        <td>
+         13
+        </td>
+        <td>
+         170.50
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="true" data-sectional="South Chicago" data-win-loss-by-division='[{"division":"Overall","record":"1-2"},{"division":"Senior","record":"1-2"}]'>
+        <td>
+         Noah Maslowiec
+        </td>
+        <td>
+         Orland Park Pioneers Wrestling Club
+        </td>
+        <td>
+         South Chicago
+        </td>
+        <td>
+         1
+        </td>
+        <td>
+         2
+        </td>
+        <td>
+         14
+        </td>
+        <td>
+         170.90
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="North" data-win-loss-by-division='[{"division":"Overall","record":"3-5"},{"division":"Senior","record":"3-5"}]'>
+        <td>
+         Brayden Pina
+        </td>
+        <td>
+         Harlem Huskies WC
+        </td>
+        <td>
+         North
+        </td>
+        <td>
+         3
+        </td>
+        <td>
+         5
+        </td>
+        <td>
+         14
+        </td>
+        <td class="above-weight">
+         180.29
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="South" data-win-loss-by-division='[{"division":"Overall","record":"2-2"},{"division":"Novice","record":"2-2"}]'>
+        <td>
+         Harrison Finney
+        </td>
+        <td>
+         Aces Wrestling Club
+        </td>
+        <td>
+         South
+        </td>
+        <td>
+         2
+        </td>
+        <td>
+         2
+        </td>
+        <td class="below-division">
+         12
+        </td>
+        <td class="above-weight">
+         184.58
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="West Chicago" data-win-loss-by-division='[{"division":"Overall","record":"2-2"},{"division":"Novice","record":"2-2"}]'>
+        <td>
+         William Shemberger
+        </td>
+        <td>
+         Fox Valley Wrestling Club
+        </td>
+        <td>
+         West Chicago
+        </td>
+        <td>
+         2
+        </td>
+        <td>
+         2
+        </td>
+        <td class="below-division">
+         12
+        </td>
+        <td>
+         166.98
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="North Chicago" data-win-loss-by-division='[{"division":"Overall","record":"1-3"},{"division":"Senior","record":"1-3"}]'>
+        <td>
+         James Clark
+        </td>
+        <td>
+         Junior Patriots Wrestling Club
+        </td>
+        <td>
+         North Chicago
+        </td>
+        <td>
+         1
+        </td>
+        <td>
+         3
+        </td>
+        <td>
+         13
+        </td>
+        <td class="above-weight">
+         181.60
+        </td>
+        <td>
+         State Qualifier, Novice 178
+        </td>
+       </tr>
+       <tr data-primary="true" data-sectional="Central" data-win-loss-by-division='[{"division":"Overall","record":"1-3"},{"division":"Senior","record":"1-3"}]'>
+        <td>
+         Nyzir Williams
+        </td>
+        <td>
+         Champaign Wrestling Club
+        </td>
+        <td>
+         Central
+        </td>
+        <td>
+         1
+        </td>
+        <td>
+         3
+        </td>
+        <td>
+         13
+        </td>
+        <td>
+         170.10
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="true" data-sectional="North Chicago" data-win-loss-by-division='[{"division":"Overall","record":"0-2"},{"division":"Senior","record":"0-2"}]'>
+        <td>
+         Anthony AJ Licciardi
+        </td>
+        <td>
+         Notre Dame Wrestling Club
+        </td>
+        <td>
+         North Chicago
+        </td>
+        <td>
+         0
+        </td>
+        <td>
+         2
+        </td>
+        <td>
+         13
+        </td>
+        <td>
+         173.10
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="true" data-sectional="North Chicago" data-win-loss-by-division='[{"division":"Overall","record":"0-2"},{"division":"Senior","record":"0-2"}]'>
+        <td>
+         Ava Wallace
+        </td>
+        <td>
+         Fox Lake Wrestling Club
+        </td>
+        <td>
+         North Chicago
+        </td>
+        <td>
+         0
+        </td>
+        <td>
+         2
+        </td>
+        <td>
+         13
+        </td>
+        <td>
+         172.00
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="West Chicago" data-win-loss-by-division='[{"division":"Overall","record":"0-2"},{"division":"Senior","record":"0-2"}]'>
+        <td>
+         Brock Bowbin
+        </td>
+        <td>
+         Fox Valley Wrestling Club
+        </td>
+        <td>
+         West Chicago
+        </td>
+        <td>
+         0
+        </td>
+        <td>
+         2
+        </td>
+        <td>
+         13
+        </td>
+        <td class="above-weight">
+         177.00
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="true" data-sectional="West Chicago" data-win-loss-by-division='[{"division":"Overall","record":"0-2"},{"division":"Senior","record":"0-2"}]'>
+        <td>
+         Chase Spradau
+        </td>
+        <td>
+         Oswego Wrestling Club
+        </td>
+        <td>
+         West Chicago
+        </td>
+        <td>
+         0
+        </td>
+        <td>
+         2
+        </td>
+        <td>
+         13
+        </td>
+        <td>
+         167.20
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="West" data-win-loss-by-division='[{"division":"Overall","record":"0-2"},{"division":"Senior","record":"0-2"}]'>
+        <td>
+         David Lichtenberger
+        </td>
+        <td>
+         Big Chief Wrestling Club
+        </td>
+        <td>
+         West
+        </td>
+        <td>
+         0
+        </td>
+        <td>
+         2
+        </td>
+        <td>
+         13
+        </td>
+        <td class="above-weight">
+         184.10
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="true" data-sectional="South" data-win-loss-by-division='[{"division":"Overall","record":"0-2"},{"division":"Senior","record":"0-2"}]'>
+        <td>
+         Ryan Henry
+        </td>
+        <td>
+         Roughnecks Wrestling Club
+        </td>
+        <td>
+         South
+        </td>
+        <td>
+         0
+        </td>
+        <td>
+         2
+        </td>
+        <td>
+         14
+        </td>
+        <td>
+         165.80
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="true" data-sectional="South" data-win-loss-by-division='[{"division":"Overall","record":"0-2"},{"division":"Senior","record":"0-2"}]'>
+        <td>
+         Samuel Foster
+        </td>
+        <td>
+         O'Fallon Little Panthers WC
+        </td>
+        <td>
+         South
+        </td>
+        <td>
+         0
+        </td>
+        <td>
+         2
+        </td>
+        <td>
+         14
+        </td>
+        <td>
+         171.60
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="South Chicago" data-win-loss-by-division='[{"division":"Overall","record":"0-2"},{"division":"Senior","record":"0-2"}]'>
+        <td>
+         Xavier Rodriguez
+        </td>
+        <td>
+         Demolition Wrestling Club
+        </td>
+        <td>
+         South Chicago
+        </td>
+        <td>
+         0
+        </td>
+        <td>
+         2
+        </td>
+        <td>
+         13
+        </td>
+        <td class="above-weight">
+         177.60
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="Central Chicago" data-win-loss-by-division='[{"division":"Overall","record":"1-2"},{"division":"Novice","record":"1-2"}]'>
+        <td>
+         Jacey Jones
+        </td>
+        <td>
+         Beat the Streets Chicago-Tri Taylor
+        </td>
+        <td>
+         Central Chicago
+        </td>
+        <td>
+         1
+        </td>
+        <td>
+         2
+        </td>
+        <td class="below-division">
+         12
+        </td>
+        <td>
+         165.10
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="Central" data-win-loss-by-division='[{"division":"Overall","record":"1-2"},{"division":"Novice","record":"1-2"}]'>
+        <td>
+         Jaxx Gray
+        </td>
+        <td>
+         CICC Wrestling Club
+        </td>
+        <td>
+         Central
+        </td>
+        <td>
+         1
+        </td>
+        <td>
+         2
+        </td>
+        <td class="below-division">
+         12
+        </td>
+        <td class="above-weight">
+         181.20
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="South Chicago" data-win-loss-by-division='[{"division":"Overall","record":"1-2"},{"division":"Novice","record":"1-2"}]'>
+        <td>
+         Kaleb Mcumber
+        </td>
+        <td>
+         Lil' Coalers Wrestling Club
+        </td>
+        <td>
+         South Chicago
+        </td>
+        <td>
+         1
+        </td>
+        <td>
+         2
+        </td>
+        <td class="below-division">
+         12
+        </td>
+        <td>
+         166.10
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="North Chicago" data-win-loss-by-division='[{"division":"Overall","record":"2-5"},{"division":"Senior","record":"2-5"}]'>
+        <td>
+         Arthur Silva
+        </td>
+        <td>
+         Wauconda Wrestling Club
+        </td>
+        <td>
+         North Chicago
+        </td>
+        <td>
+         2
+        </td>
+        <td>
+         5
+        </td>
+        <td>
+         14
+        </td>
+        <td class="above-weight">
+         176.37
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="South" data-win-loss-by-division='[{"division":"Overall","record":"2-5"},{"division":"Senior","record":"2-5"}]'>
+        <td>
+         Carter Lynch
+        </td>
+        <td>
+         Edwardsville Wrestling Club
+        </td>
+        <td>
+         South
+        </td>
+        <td>
+         2
+        </td>
+        <td>
+         5
+        </td>
+        <td>
+         13
+        </td>
+        <td class="above-weight">
+         178.92
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="true" data-sectional="South" data-win-loss-by-division='[{"division":"Overall","record":"2-5"},{"division":"Senior","record":"2-5"}]'>
+        <td>
+         Kolbi Turner
+        </td>
+        <td>
+         Harrisburg Jr. Bulldogs Wrestling
+        </td>
+        <td>
+         South
+        </td>
+        <td>
+         2
+        </td>
+        <td>
+         5
+        </td>
+        <td>
+         13
+        </td>
+        <td>
+         175.70
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="true" data-sectional="South" data-win-loss-by-division='[{"division":"Overall","record":"2-5"},{"division":"Senior","record":"2-5"}]'>
+        <td>
+         Nickolai Newell
+        </td>
+        <td>
+         Bulls Wrestling Club
+        </td>
+        <td>
+         South
+        </td>
+        <td>
+         2
+        </td>
+        <td>
+         5
+        </td>
+        <td>
+         13
+        </td>
+        <td>
+         170.32
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="South" data-win-loss-by-division='[{"division":"Overall","record":"2-3"},{"division":"Novice","record":"2-3"}]'>
+        <td>
+         Abel Youngberg
+        </td>
+        <td>
+         Murphysboro Wrestling
+        </td>
+        <td>
+         South
+        </td>
+        <td>
+         2
+        </td>
+        <td>
+         3
+        </td>
+        <td class="below-division">
+         12
+        </td>
+        <td>
+         167.70
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="South" data-win-loss-by-division='[{"division":"Overall","record":"2-3"},{"division":"Novice","record":"2-3"}]'>
+        <td>
+         Ca'Bryant Tillman
+        </td>
+        <td>
+         O'Fallon Little Panthers WC
+        </td>
+        <td>
+         South
+        </td>
+        <td>
+         2
+        </td>
+        <td>
+         3
+        </td>
+        <td class="below-division">
+         12
+        </td>
+        <td class="above-weight">
+         181.20
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="North" data-win-loss-by-division='[{"division":"Overall","record":"1-4"},{"division":"Senior","record":"1-4"}]'>
+        <td>
+         Jaxon Ruffner
+        </td>
+        <td>
+         Marengo Youth Wrestling Club
+        </td>
+        <td>
+         North
+        </td>
+        <td>
+         1
+        </td>
+        <td>
+         4
+        </td>
+        <td>
+         13
+        </td>
+        <td class="above-weight">
+         184.37
+        </td>
+        <td>
+         State Qualifier, Novice 178
+        </td>
+       </tr>
+       <tr data-primary="true" data-sectional="South" data-win-loss-by-division='[{"division":"Overall","record":"2-6"},{"division":"Senior","record":"2-6"}]'>
+        <td>
+         Wyatt Watkins
+        </td>
+        <td>
+         Benton Wrestling Club
+        </td>
+        <td>
+         South
+        </td>
+        <td>
+         2
+        </td>
+        <td>
+         6
+        </td>
+        <td>
+         14
+        </td>
+        <td>
+         169.00
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="true" data-sectional="North Chicago" data-win-loss-by-division='[{"division":"Overall","record":"0-3"},{"division":"Senior","record":"0-3"}]'>
+        <td>
+         Angel Bueno
+        </td>
+        <td>
+         Mat Rat Wrestling Club
+        </td>
+        <td>
+         North Chicago
+        </td>
+        <td>
+         0
+        </td>
+        <td>
+         3
+        </td>
+        <td>
+         14
+        </td>
+        <td>
+         172.90
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="Central" data-win-loss-by-division='[{"division":"Overall","record":"0-2"},{"division":"Novice","record":"0-2"}]'>
+        <td>
+         Dominic Barber
+        </td>
+        <td>
+         Oakwood Youth Wrestling Club
+        </td>
+        <td>
+         Central
+        </td>
+        <td>
+         0
+        </td>
+        <td>
+         2
+        </td>
+        <td class="below-division">
+         12
+        </td>
+        <td>
+         165.20
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="South" data-win-loss-by-division='[{"division":"Overall","record":"0-3"},{"division":"Senior","record":"0-3"}]'>
+        <td>
+         Trinity Brown
+        </td>
+        <td>
+         West Frankfort Jr. Redbirds WC
+        </td>
+        <td>
+         South
+        </td>
+        <td>
+         0
+        </td>
+        <td>
+         3
+        </td>
+        <td>
+         13
+        </td>
+        <td class="above-weight">
+         181.00
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="true" data-sectional="Central" data-win-loss-by-division='[{"division":"Overall","record":"0-3"},{"division":"Senior","record":"0-3"}]'>
+        <td>
+         Wesley Mager
+        </td>
+        <td>
+         Rantoul Youth Wrestling
+        </td>
+        <td>
+         Central
+        </td>
+        <td>
+         0
+        </td>
+        <td>
+         3
+        </td>
+        <td>
+         13
+        </td>
+        <td>
+         173.40
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="North Chicago" data-win-loss-by-division='[{"division":"Overall","record":"1-5"},{"division":"Senior","record":"1-5"}]'>
+        <td>
+         Bobby Grippando
+        </td>
+        <td>
+         MadDog Wrestling Academy
+        </td>
+        <td>
+         North Chicago
+        </td>
+        <td>
+         1
+        </td>
+        <td>
+         5
+        </td>
+        <td>
+         13
+        </td>
+        <td class="above-weight">
+         178.67
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="true" data-sectional="North" data-win-loss-by-division='[{"division":"Overall","record":"1-5"},{"division":"Senior","record":"1-5"}]'>
+        <td>
+         Matthew Johnson Jr.
+        </td>
+        <td>
+         Rochelle Wrestling Club
+        </td>
+        <td>
+         North
+        </td>
+        <td>
+         1
+        </td>
+        <td>
+         5
+        </td>
+        <td>
+         13
+        </td>
+        <td>
+         173.15
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="West Chicago" data-win-loss-by-division='[{"division":"Overall","record":"1-3"},{"division":"Novice","record":"1-3"}]'>
+        <td>
+         Lukas Hammond
+        </td>
+        <td>
+         Villa Park Young Warriors Wrestling Club
+        </td>
+        <td>
+         West Chicago
+        </td>
+        <td>
+         1
+        </td>
+        <td>
+         3
+        </td>
+        <td class="below-division">
+         12
+        </td>
+        <td class="above-weight">
+         183.16
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="Central Chicago" data-win-loss-by-division='[{"division":"Overall","record":"1-4"},{"division":"Senior","record":"0-2"},{"division":"Novice","record":"1-2"}]'>
+        <td>
+         Jack Wiatr
+        </td>
+        <td>
+         Lemont Bears WC
+        </td>
+        <td>
+         Central Chicago
+        </td>
+        <td>
+         1
+        </td>
+        <td>
+         4
+        </td>
+        <td class="below-division">
+         12
+        </td>
+        <td>
+         168.12
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="true" data-sectional="South" data-win-loss-by-division='[{"division":"Overall","record":"0-4"},{"division":"Senior","record":"0-4"}]'>
+        <td>
+         Kamden Peters
+        </td>
+        <td>
+         Herrin Tiger Wrestling
+        </td>
+        <td>
+         South
+        </td>
+        <td>
+         0
+        </td>
+        <td>
+         4
+        </td>
+        <td>
+         13
+        </td>
+        <td>
+         167.46
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="Central Chicago" data-win-loss-by-division='[{"division":"Overall","record":"0-5"},{"division":"Novice","record":"0-5"}]'>
+        <td>
+         Wyatt Gustavson
+        </td>
+        <td>
+         Oak Forest Park District Warriors Wrestling
+        </td>
+        <td>
+         Central Chicago
+        </td>
+        <td>
+         0
+        </td>
+        <td>
+         5
+        </td>
+        <td class="below-division">
+         12
+        </td>
+        <td class="above-weight">
+         182.59
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="true" data-sectional="South" data-win-loss-by-division='[{"division":"Overall","record":"0-9"},{"division":"Senior","record":"0-9"}]'>
+        <td>
+         Robert Burris
+        </td>
+        <td>
+         PSF Wrestling Academy
+        </td>
+        <td>
+         South
+        </td>
+        <td>
+         0
+        </td>
+        <td>
+         9
+        </td>
+        <td>
+         13
+        </td>
+        <td>
+         170.99
+        </td>
+        <td>
+         State Qualifier, Novice 215
+        </td>
+       </tr>
+       <tr data-primary="false" data-sectional="North" data-win-loss-by-division='[{"division":"Overall","record":"0-10"},{"division":"Senior","record":"0-10"}]'>
+        <td>
+         Aaron Garcia
+        </td>
+        <td>
+         Crystal Lake Wizards Wrestling Club
+        </td>
+        <td>
+         North
+        </td>
+        <td>
+         0
+        </td>
+        <td>
+         10
+        </td>
+        <td>
+         14
+        </td>
+        <td class="above-weight">
+         182.61
+        </td>
+        <td>
+        </td>
+       </tr>
+       <tr data-primary="true" data-sectional="North" data-win-loss-by-division='[{"division":"Overall","record":"0-10"},{"division":"Senior","record":"0-10"}]'>
+        <td>
+         Griffyn Havey
+        </td>
+        <td>
+         Hawk Wrestling Club
+        </td>
+        <td>
+         North
+        </td>
+        <td>
+         0
+        </td>
+        <td>
+         10
+        </td>
+        <td>
+         13
+        </td>
+        <td>
+         164.76
+        </td>
+        <td>
+        </td>
+       </tr>
+      </tbody>
+     </table>
+    </div>
+    <nav aria-label="Athlete table pages" class="pagination">
+     <button id="previous-page" type="button">
+      &larr; Previous
+     </button>
+     <span aria-live="polite" id="page-status">
+     </span>
+     <button id="next-page" type="button">
+      Next &rarr;
+     </button>
+    </nav>
+   </section>
+   <footer class="footer">
+    <p>
+     An independent project preserving and exploring the history of
           Illinois youth wrestling.
-        </p>
-        <p>
-          Created by Coach
-          <a href="/bios/danny-hermes/">Danny Hermes</a>
-        </p>
-      </footer>
-    </main>
-  </body>
+    </p>
+    <p>
+     Created by Coach
+     <a href="/bios/danny-hermes/">
+      Danny Hermes
+     </a>
+    </p>
+   </footer>
+  </main>
+ </body>
 </html>
