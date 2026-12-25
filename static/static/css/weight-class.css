@@ -297,6 +297,19 @@ select {
   font-variant-numeric: tabular-nums;
 }
 
+.athlete-table td.above-weight {
+  color: #a42332;
+  background-color: #fff1f1;
+  font-weight: 600;
+}
+
+.athlete-table td.below-division,
+.athlete-table td.below-weight {
+  color: #245da8;
+  background-color: #f0f5ff;
+  font-weight: 600;
+}
+
 /* Responsive */
 
 @media (max-width: 650px) {
