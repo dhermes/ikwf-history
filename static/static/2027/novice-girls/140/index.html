@@ -1,8 +1,611 @@
-<html>
+<!doctype html>
+<html lang="en">
   <head>
-    <title>Placeholder</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Girls Novice 140 &mdash; 2026-27 IKWF Season</title>
+
+    <link rel="stylesheet" href="/css/weight-class.cdb9f0b6.min.css" />
+    <link rel="stylesheet" href="/css/footer.cb84bd19.min.css" />
+    <script src="/js/weight-class.db85457c.min.js" defer></script>
   </head>
   <body>
-    <h1>Placeholder</h1>
+    <main class="weight-page">
+      <header class="weight-header">
+        <a class="back-link" href="/2027/novice-girls/"> &larr; Girls Novice</a>
+
+        <div class="header-main">
+          <div>
+            <span class="eyebrow">2026-27 SEASON</span>
+            <h1>140 lbs</h1>
+            <p class="header-description">
+              Explore athletes, records, and state results at Girls Novice 140.
+            </p>
+          </div>
+
+          <img
+            class="header-logo"
+            src="/images/ikwf-logo-300x300.png"
+            alt="Illinois Kids Wrestling Federation"
+          />
+        </div>
+      </header>
+
+      <section class="athlete-section">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">ATHLETE TRACKER</span>
+            <h2>Girls Novice 140</h2>
+          </div>
+          <p id="result-count" aria-live="polite"></p>
+        </div>
+
+        <div class="filters" aria-label="Athlete filters">
+          <label class="filter-control">
+            <span>Sectional</span>
+            <select id="sectional-filter">
+              <option value="all">All sectionals</option>
+            </select>
+          </label>
+
+          <label class="primary-filter">
+            <input id="primary-filter" type="checkbox" checked />
+            <span>Primary weight only</span>
+          </label>
+
+          <label class="filter-control page-size-control">
+            <span>Rows per page</span>
+            <select id="page-size-filter">
+              <option value="10">10</option>
+              <option value="20">20</option>
+              <option value="50">50</option>
+              <option value="100">100</option>
+              <option value="200">200</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="table-wrap">
+          <table class="athlete-table">
+            <thead>
+              <tr>
+                <th scope="col">Name</th>
+                <th scope="col">Club</th>
+                <th scope="col">Sectional</th>
+                <th scope="col">W</th>
+                <th scope="col">L</th>
+                <th scope="col">IKWF age</th>
+                <th scope="col">Projected weight</th>
+                <th scope="col">State result (2026)</th>
+              </tr>
+            </thead>
+            <tbody id="athlete-rows">
+              <tr
+                data-primary="true"
+                data-sectional="South"
+                data-win-loss-by-division='[{"division":"Overall","record":"15-2"},{"division":"Girls Open","record":"8-1"},{"division":"Girls Novice","record":"7-1"}]'
+              >
+                <td>Penellope Cox</td>
+                <td>The Club WC</td>
+                <td>South</td>
+                <td>15</td>
+                <td>2</td>
+                <td>12</td>
+                <td>138.47</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="South"
+                data-win-loss-by-division='[{"division":"Overall","record":"8-4"},{"division":"Girls Open","record":"4-2"},{"division":"Novice","record":"3-1"},{"division":"Girls Novice","record":"1-1"}]'
+              >
+                <td>TaLeigha Taylor</td>
+                <td>Centralia Wrestling Club</td>
+                <td>South</td>
+                <td>8</td>
+                <td>4</td>
+                <td>12</td>
+                <td>139.79</td>
+                <td>State Qualifier, Girls Novice 140</td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="North"
+                data-win-loss-by-division='[{"division":"Overall","record":"5-0"},{"division":"Girls Novice","record":"5-0"}]'
+              >
+                <td>Audriana Herzog</td>
+                <td>Marengo Youth Wrestling Club</td>
+                <td>North</td>
+                <td>5</td>
+                <td>0</td>
+                <td>12</td>
+                <td>128.46</td>
+                <td>State Qualifier, Girls Novice 140</td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="South Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"7-1"},{"division":"Girls Novice","record":"7-1"}]'
+              >
+                <td>Elena Betancourt</td>
+                <td>Crosstown Spartan Elite Wrestling Club</td>
+                <td>South Chicago</td>
+                <td>7</td>
+                <td>1</td>
+                <td>12</td>
+                <td>125.93</td>
+                <td>State Qualifier, Girls Novice 108</td>
+              </tr>
+              <tr
+                data-primary="false"
+                data-sectional="North"
+                data-win-loss-by-division='[{"division":"Overall","record":"4-0"},{"division":"Intermediate","record":"4-0"}]'
+              >
+                <td>Raya Windham</td>
+                <td>Alber Athletics Wrestling Club</td>
+                <td>North</td>
+                <td>4</td>
+                <td>0</td>
+                <td class="below-division">10</td>
+                <td>134.74</td>
+                <td>State Placer (5th), Girls Intermediate 135</td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="South"
+                data-win-loss-by-division='[{"division":"Overall","record":"4-2"},{"division":"Girls Open","record":"4-2"}]'
+              >
+                <td>Kinleigh Barton</td>
+                <td>PSF Wrestling Academy</td>
+                <td>South</td>
+                <td>4</td>
+                <td>2</td>
+                <td>12</td>
+                <td>132.29</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="false"
+                data-sectional="North Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"5-2"},{"division":"Girls Senior","record":"1-1"},{"division":"Girls Novice","record":"4-1"}]'
+              >
+                <td>Rubie Ortega</td>
+                <td>MadDog Wrestling Academy</td>
+                <td>North Chicago</td>
+                <td>5</td>
+                <td>2</td>
+                <td>12</td>
+                <td class="above-weight">141.51</td>
+                <td>State Qualifier, Girls Novice 125</td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="West Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"3-1"},{"division":"Girls Novice","record":"3-1"}]'
+              >
+                <td>Zoey Rousseau</td>
+                <td>Cory Clark Wrestling</td>
+                <td>West Chicago</td>
+                <td>3</td>
+                <td>1</td>
+                <td>11</td>
+                <td>127.28</td>
+                <td>State Placer (3rd), Girls Intermediate 135</td>
+              </tr>
+              <tr
+                data-primary="false"
+                data-sectional="North"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-0"},{"division":"Girls Intermediate","record":"2-0"}]'
+              >
+                <td>Karlee Keys</td>
+                <td>Sycamore Wrestling Club</td>
+                <td>North</td>
+                <td>2</td>
+                <td>0</td>
+                <td class="below-division">10</td>
+                <td>129.20</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="West"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-2"},{"division":"Novice","record":"2-2"}]'
+              >
+                <td>Isolde Bailey</td>
+                <td>Fighting Farmers Wrestling Club</td>
+                <td>West</td>
+                <td>2</td>
+                <td>2</td>
+                <td>11</td>
+                <td>128.20</td>
+                <td>Sectional Champion, Girls Intermediate 115</td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="Central"
+                data-win-loss-by-division='[{"division":"Overall","record":"5-4"},{"division":"Girls Open","record":"0-3"},{"division":"Girls Novice","record":"5-1"}]'
+              >
+                <td>Brooklyn Herigodt</td>
+                <td>Chatham Wrestling Club</td>
+                <td>Central</td>
+                <td>5</td>
+                <td>4</td>
+                <td>12</td>
+                <td>132.03</td>
+                <td>State Qualifier, Girls Novice 108</td>
+              </tr>
+              <tr
+                data-primary="false"
+                data-sectional="Central Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"3-1"},{"division":"Intermediate","record":"1-1"},{"division":"Girls Intermediate","record":"2-0"}]'
+              >
+                <td>Libby Gagen</td>
+                <td>Beat the Streets Chicago-Tri Taylor</td>
+                <td>Central Chicago</td>
+                <td>3</td>
+                <td>1</td>
+                <td class="below-division">10</td>
+                <td>136.97</td>
+                <td>State Placer (6th), Girls Intermediate 135</td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="South"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-2"},{"division":"Girls Open","record":"2-1"},{"division":"Girls Novice","record":"0-1"}]'
+              >
+                <td>Makenzie Willis</td>
+                <td>Belleville Little Devils Wrestling Club</td>
+                <td>South</td>
+                <td>2</td>
+                <td>2</td>
+                <td>11</td>
+                <td>133.40</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="West"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-1"},{"division":"Girls Novice","record":"2-1"}]'
+              >
+                <td>Lilah Springer</td>
+                <td>Pekin Boys &amp; Girls Club WC</td>
+                <td>West</td>
+                <td>2</td>
+                <td>1</td>
+                <td>11</td>
+                <td>125.90</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="South Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"1-1"},{"division":"Novice","record":"1-1"}]'
+              >
+                <td>Emma Cvitanovich</td>
+                <td>Lil&#x27; Coalers Wrestling Club</td>
+                <td>South Chicago</td>
+                <td>1</td>
+                <td>1</td>
+                <td>12</td>
+                <td>129.70</td>
+                <td>State Placer (5th), Girls Novice 115</td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="South"
+                data-win-loss-by-division='[{"division":"Overall","record":"5-5"},{"division":"Girls Open","record":"2-1"},{"division":"Girls Novice","record":"3-4"}]'
+              >
+                <td>Hannah May</td>
+                <td>The Club WC</td>
+                <td>South</td>
+                <td>5</td>
+                <td>5</td>
+                <td>12</td>
+                <td>132.34</td>
+                <td>State Qualifier, Girls Novice 125</td>
+              </tr>
+              <tr
+                data-primary="false"
+                data-sectional="North"
+                data-win-loss-by-division='[{"division":"Overall","record":"1-0"},{"division":"Girls Intermediate","record":"1-0"}]'
+              >
+                <td>Nicolette Hutchinson</td>
+                <td>McHenry Wrestling Club</td>
+                <td>North</td>
+                <td>1</td>
+                <td>0</td>
+                <td class="below-division">10</td>
+                <td>127.80</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="North Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"5-4"},{"division":"Girls Novice","record":"5-4"}]'
+              >
+                <td>Carolyn Hughes</td>
+                <td>Barrington Broncos Wrestling Club</td>
+                <td>North Chicago</td>
+                <td>5</td>
+                <td>4</td>
+                <td>12</td>
+                <td>126.86</td>
+                <td>State Qualifier, Girls Novice 125</td>
+              </tr>
+              <tr
+                data-primary="false"
+                data-sectional="North"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-4"},{"division":"Girls Senior","record":"0-3"},{"division":"Novice","record":"2-1"}]'
+              >
+                <td>Arianna Mendez</td>
+                <td>Harlem Huskies WC</td>
+                <td>North</td>
+                <td>2</td>
+                <td>4</td>
+                <td>12</td>
+                <td class="above-weight">142.10</td>
+                <td>State Qualifier, Girls Novice 125</td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="Central"
+                data-win-loss-by-division='[{"division":"Overall","record":"1-2"},{"division":"Novice","record":"1-2"}]'
+              >
+                <td>Katy Nichols</td>
+                <td>Cumberland Youth Wrestling Club</td>
+                <td>Central</td>
+                <td>1</td>
+                <td>2</td>
+                <td>12</td>
+                <td>137.70</td>
+                <td>State Qualifier, Girls Novice 125</td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="North Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"3-3"},{"division":"Girls Novice","record":"3-3"}]'
+              >
+                <td>Riley Nicoline</td>
+                <td>Round Lake Jr. Panthers Wrestling Club</td>
+                <td>North Chicago</td>
+                <td>3</td>
+                <td>3</td>
+                <td>12</td>
+                <td>129.51</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="false"
+                data-sectional="South"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-6"},{"division":"Novice","record":"2-6"}]'
+              >
+                <td>Ruby Stewart</td>
+                <td>Carbondale Wrestling Club</td>
+                <td>South</td>
+                <td>2</td>
+                <td>6</td>
+                <td>12</td>
+                <td class="above-weight">142.35</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="Central Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-3"},{"division":"Girls Novice","record":"2-3"}]'
+              >
+                <td>Azra Romero</td>
+                <td>Beat the Streets Chicago-Austin</td>
+                <td>Central Chicago</td>
+                <td>2</td>
+                <td>3</td>
+                <td>12</td>
+                <td>138.82</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="Central Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-3"},{"division":"Girls Novice","record":"2-3"}]'
+              >
+                <td>Juliana Murillo</td>
+                <td>Astro Wrestling Club</td>
+                <td>Central Chicago</td>
+                <td>2</td>
+                <td>3</td>
+                <td>12</td>
+                <td>140.00</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="North Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"1-2"},{"division":"Girls Novice","record":"1-2"}]'
+              >
+                <td>Francesca Mendoza</td>
+                <td>Mat Rat Wrestling Club</td>
+                <td>North Chicago</td>
+                <td>1</td>
+                <td>2</td>
+                <td>11</td>
+                <td>134.80</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="South Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"1-4"},{"division":"Girls Senior","record":"1-1"},{"division":"Girls Novice","record":"0-3"}]'
+              >
+                <td>Molly Fridrych</td>
+                <td>Celtic Wrestling Academy</td>
+                <td>South Chicago</td>
+                <td>1</td>
+                <td>4</td>
+                <td>11</td>
+                <td>130.46</td>
+                <td>State Qualifier, Girls Intermediate 135</td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="Central Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"0-2"},{"division":"Girls Novice","record":"0-2"}]'
+              >
+                <td>Julia Sanchez Pereda</td>
+                <td>Beat the Streets Chicago-Midway</td>
+                <td>Central Chicago</td>
+                <td>0</td>
+                <td>2</td>
+                <td>12</td>
+                <td>130.40</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="false"
+                data-sectional="South"
+                data-win-loss-by-division='[{"division":"Overall","record":"0-3"},{"division":"Girls Open","record":"0-3"}]'
+              >
+                <td>Millie Raison</td>
+                <td>Hillsboro Jr Toppers Wrestling Club</td>
+                <td>South</td>
+                <td>0</td>
+                <td>3</td>
+                <td>11</td>
+                <td class="above-weight">146.30</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="false"
+                data-sectional="Central"
+                data-win-loss-by-division='[{"division":"Overall","record":"0-2"},{"division":"Girls Intermediate","record":"0-2"}]'
+              >
+                <td>Izzabella Mager</td>
+                <td>Rantoul Youth Wrestling</td>
+                <td>Central</td>
+                <td>0</td>
+                <td>2</td>
+                <td class="below-division">10</td>
+                <td class="above-weight">144.30</td>
+                <td>State Qualifier, Girls Intermediate 135</td>
+              </tr>
+              <tr
+                data-primary="false"
+                data-sectional="Central Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"0-2"},{"division":"Girls Intermediate","record":"0-2"}]'
+              >
+                <td>Mia Garfias</td>
+                <td>Beat the Streets Chicago-Midway</td>
+                <td>Central Chicago</td>
+                <td>0</td>
+                <td>2</td>
+                <td class="below-division">10</td>
+                <td>135.50</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="North Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"0-3"},{"division":"Girls Novice","record":"0-3"}]'
+              >
+                <td>Nora Simmons</td>
+                <td>Fox Lake Wrestling Club</td>
+                <td>North Chicago</td>
+                <td>0</td>
+                <td>3</td>
+                <td>11</td>
+                <td>129.70</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="false"
+                data-sectional="Central"
+                data-win-loss-by-division='[{"division":"Overall","record":"0-3"},{"division":"Girls Novice","record":"0-3"}]'
+              >
+                <td>Sara Turner</td>
+                <td>Chatham Wrestling Club</td>
+                <td>Central</td>
+                <td>0</td>
+                <td>3</td>
+                <td>12</td>
+                <td class="above-weight">145.80</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="South"
+                data-win-loss-by-division='[{"division":"Overall","record":"0-4"},{"division":"Girls Open","record":"0-2"},{"division":"Girls Novice","record":"0-2"}]'
+              >
+                <td>Charlee Beyer</td>
+                <td>Southern Illinois Bulldogs WC</td>
+                <td>South</td>
+                <td>0</td>
+                <td>4</td>
+                <td>11</td>
+                <td>139.80</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="false"
+                data-sectional="Central"
+                data-win-loss-by-division='[{"division":"Overall","record":"1-7"},{"division":"Novice","record":"0-3"},{"division":"Girls Novice","record":"1-4"}]'
+              >
+                <td>Pemberley Blackburn</td>
+                <td>Monticello Youth Wrestling Club</td>
+                <td>Central</td>
+                <td>1</td>
+                <td>7</td>
+                <td>12</td>
+                <td class="above-weight">141.85</td>
+                <td>State Qualifier, Girls Novice 140</td>
+              </tr>
+              <tr
+                data-primary="false"
+                data-sectional="South"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-11"},{"division":"Girls Open","record":"0-5"},{"division":"Girls Novice","record":"0-3"},{"division":"Intermediate","record":"2-3"}]'
+              >
+                <td>Cordelia Jackson</td>
+                <td>Effingham Youth Wrestling Club</td>
+                <td>South</td>
+                <td>2</td>
+                <td>11</td>
+                <td class="below-division">10</td>
+                <td>127.33</td>
+                <td>Sectional Champion, Girls Intermediate 135</td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="South"
+                data-win-loss-by-division='[{"division":"Overall","record":"0-8"},{"division":"Novice","record":"0-8"}]'
+              >
+                <td>Tyler Layton</td>
+                <td>Junior Maroons WC</td>
+                <td>South</td>
+                <td>0</td>
+                <td>8</td>
+                <td>12</td>
+                <td>136.49</td>
+                <td></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <nav class="pagination" aria-label="Athlete table pages">
+          <button id="previous-page" type="button">&larr; Previous</button>
+          <span id="page-status" aria-live="polite"></span>
+          <button id="next-page" type="button">Next &rarr;</button>
+        </nav>
+      </section>
+
+      <footer class="footer">
+        <p>
+          An independent project preserving and exploring the history of
+          Illinois youth wrestling.
+        </p>
+        <p>
+          Created by Coach
+          <a href="/bios/danny-hermes/">Danny Hermes</a>
+        </p>
+      </footer>
+    </main>
   </body>
 </html>

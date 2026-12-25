@@ -1,8 +1,2319 @@
-<html>
+<!doctype html>
+<html lang="en">
   <head>
-    <title>Placeholder</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Bantam 95 &mdash; 2026-27 IKWF Season</title>
+
+    <link rel="stylesheet" href="/css/weight-class.cdb9f0b6.min.css" />
+    <link rel="stylesheet" href="/css/footer.cb84bd19.min.css" />
+    <script src="/js/weight-class.db85457c.min.js" defer></script>
   </head>
   <body>
-    <h1>Placeholder</h1>
+    <main class="weight-page">
+      <header class="weight-header">
+        <a class="back-link" href="/2027/bantam/"> &larr; Bantam</a>
+
+        <div class="header-main">
+          <div>
+            <span class="eyebrow">2026-27 SEASON</span>
+            <h1>95 lbs</h1>
+            <p class="header-description">
+              Explore athletes, records, and state results at Bantam 95.
+            </p>
+          </div>
+
+          <img
+            class="header-logo"
+            src="/images/ikwf-logo-300x300.png"
+            alt="Illinois Kids Wrestling Federation"
+          />
+        </div>
+      </header>
+
+      <section class="athlete-section">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">ATHLETE TRACKER</span>
+            <h2>Bantam 95</h2>
+          </div>
+          <p id="result-count" aria-live="polite"></p>
+        </div>
+
+        <div class="filters" aria-label="Athlete filters">
+          <label class="filter-control">
+            <span>Sectional</span>
+            <select id="sectional-filter">
+              <option value="all">All sectionals</option>
+            </select>
+          </label>
+
+          <label class="primary-filter">
+            <input id="primary-filter" type="checkbox" checked />
+            <span>Primary weight only</span>
+          </label>
+
+          <label class="filter-control page-size-control">
+            <span>Rows per page</span>
+            <select id="page-size-filter">
+              <option value="10">10</option>
+              <option value="20">20</option>
+              <option value="50">50</option>
+              <option value="100">100</option>
+              <option value="200">200</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="table-wrap">
+          <table class="athlete-table">
+            <thead>
+              <tr>
+                <th scope="col">Name</th>
+                <th scope="col">Club</th>
+                <th scope="col">Sectional</th>
+                <th scope="col">W</th>
+                <th scope="col">L</th>
+                <th scope="col">IKWF age</th>
+                <th scope="col">Projected weight</th>
+                <th scope="col">State result (2026)</th>
+              </tr>
+            </thead>
+            <tbody id="athlete-rows">
+              <tr
+                data-primary="true"
+                data-sectional="South"
+                data-win-loss-by-division='[{"division":"Overall","record":"8-0"},{"division":"Bantam","record":"8-0"}]'
+              >
+                <td>Violet Frazer</td>
+                <td>Centralia Wrestling Club</td>
+                <td>South</td>
+                <td>8</td>
+                <td>0</td>
+                <td>7</td>
+                <td>90.09</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="South Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"7-0"},{"division":"Bantam","record":"7-0"}]'
+              >
+                <td>Adrian Ibarra</td>
+                <td>Bolingbrook Junior Raiders Wrestling Club</td>
+                <td>South Chicago</td>
+                <td>7</td>
+                <td>0</td>
+                <td>8</td>
+                <td>91.90</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="North Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"7-0"},{"division":"Bantam","record":"7-0"}]'
+              >
+                <td>Jaxson Wisniewski</td>
+                <td>Headlock Wrestling Academy</td>
+                <td>North Chicago</td>
+                <td>7</td>
+                <td>0</td>
+                <td>8</td>
+                <td>95.00</td>
+                <td>State Qualifier, Bantam 84</td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="North"
+                data-win-loss-by-division='[{"division":"Overall","record":"7-0"},{"division":"Bantam","record":"7-0"}]'
+              >
+                <td>Kameron Williams</td>
+                <td>DeKalb Wrestling Club</td>
+                <td>North</td>
+                <td>7</td>
+                <td>0</td>
+                <td>8</td>
+                <td>84.47</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="West"
+                data-win-loss-by-division='[{"division":"Overall","record":"7-0"},{"division":"Bantam","record":"7-0"}]'
+              >
+                <td>Weston Mathesius</td>
+                <td>Tiger Town Tanglers Wrestling Club</td>
+                <td>West</td>
+                <td>7</td>
+                <td>0</td>
+                <td>8</td>
+                <td>87.87</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="Central"
+                data-win-loss-by-division='[{"division":"Overall","record":"7-1"},{"division":"Bantam","record":"7-1"}]'
+              >
+                <td>Becker Fallin</td>
+                <td>Taylorville Wrestling Club</td>
+                <td>Central</td>
+                <td>7</td>
+                <td>1</td>
+                <td>8</td>
+                <td>90.71</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="West"
+                data-win-loss-by-division='[{"division":"Overall","record":"7-1"},{"division":"Bantam","record":"7-1"}]'
+              >
+                <td>Colton Bruess</td>
+                <td>TJ Trained Wrestling</td>
+                <td>West</td>
+                <td>7</td>
+                <td>1</td>
+                <td>8</td>
+                <td>88.69</td>
+                <td>State Qualifier, Bantam 76</td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="South Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"5-0"},{"division":"Bantam","record":"5-0"}]'
+              >
+                <td>Julian Cruz</td>
+                <td>Force Elite Wrestling Club</td>
+                <td>South Chicago</td>
+                <td>5</td>
+                <td>0</td>
+                <td>8</td>
+                <td>87.00</td>
+                <td>State Qualifier, Bantam 84</td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="West"
+                data-win-loss-by-division='[{"division":"Overall","record":"5-0"},{"division":"Bantam","record":"5-0"}]'
+              >
+                <td>Lucas Garcia</td>
+                <td>nWo Wrestling Club</td>
+                <td>West</td>
+                <td>5</td>
+                <td>0</td>
+                <td>8</td>
+                <td>88.46</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="North Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"6-1"},{"division":"Bantam","record":"6-1"}]'
+              >
+                <td>Conor Ziegler</td>
+                <td>Junior Patriots Wrestling Club</td>
+                <td>North Chicago</td>
+                <td>6</td>
+                <td>1</td>
+                <td>8</td>
+                <td>86.37</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="North"
+                data-win-loss-by-division='[{"division":"Overall","record":"4-0"},{"division":"Bantam","record":"4-0"}]'
+              >
+                <td>Pierson Ramsey</td>
+                <td>Crystal Lake Wizards Wrestling Club</td>
+                <td>North</td>
+                <td>4</td>
+                <td>0</td>
+                <td>8</td>
+                <td>87.99</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="South Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"4-0"},{"division":"Bantam","record":"4-0"}]'
+              >
+                <td>Thomas Mucha</td>
+                <td>Celtic Wrestling Academy</td>
+                <td>South Chicago</td>
+                <td>4</td>
+                <td>0</td>
+                <td>8</td>
+                <td>90.34</td>
+                <td>State Qualifier, Bantam 84</td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="Central Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"4-1"},{"division":"Intermediate","record":"2-1"},{"division":"Bantam","record":"2-0"}]'
+              >
+                <td>Marty Lynch</td>
+                <td>Panther Wrestling Club</td>
+                <td>Central Chicago</td>
+                <td>4</td>
+                <td>1</td>
+                <td>8</td>
+                <td>85.46</td>
+                <td>State Qualifier, Bantam 76</td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="South"
+                data-win-loss-by-division='[{"division":"Overall","record":"9-3"},{"division":"Bantam","record":"9-3"}]'
+              >
+                <td>David Wells</td>
+                <td>The Club WC</td>
+                <td>South</td>
+                <td>9</td>
+                <td>3</td>
+                <td>8</td>
+                <td>93.38</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="Central Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"5-1"},{"division":"Bantam","record":"5-1"}]'
+              >
+                <td>Declan Hnojsky</td>
+                <td>Lemont Bears WC</td>
+                <td>Central Chicago</td>
+                <td>5</td>
+                <td>1</td>
+                <td>7</td>
+                <td>91.18</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="North Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"5-1"},{"division":"Bantam","record":"5-1"}]'
+              >
+                <td>George Rafidia</td>
+                <td>Wolfpak Wrestling Club</td>
+                <td>North Chicago</td>
+                <td>5</td>
+                <td>1</td>
+                <td>8</td>
+                <td>94.73</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="North"
+                data-win-loss-by-division='[{"division":"Overall","record":"5-1"},{"division":"Bantam","record":"5-1"}]'
+              >
+                <td>Greyson Miller</td>
+                <td>McHenry Wrestling Club</td>
+                <td>North</td>
+                <td>5</td>
+                <td>1</td>
+                <td>8</td>
+                <td>92.39</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="false"
+                data-sectional="South"
+                data-win-loss-by-division='[{"division":"Overall","record":"5-1"},{"division":"Bantam","record":"5-1"}]'
+              >
+                <td>Jace McGill</td>
+                <td>Benton Wrestling Club</td>
+                <td>South</td>
+                <td>5</td>
+                <td>1</td>
+                <td>7</td>
+                <td class="above-weight">97.49</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="false"
+                data-sectional="Central"
+                data-win-loss-by-division='[{"division":"Overall","record":"3-0"},{"division":"Bantam","record":"3-0"}]'
+              >
+                <td>Dallas Wattigny</td>
+                <td>Chatham Wrestling Club</td>
+                <td>Central</td>
+                <td>3</td>
+                <td>0</td>
+                <td>8</td>
+                <td class="above-weight">96.00</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="North Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"3-0"},{"division":"Bantam","record":"3-0"}]'
+              >
+                <td>Maverick Gray</td>
+                <td>Lake Zurich Cubs Wrestling Club</td>
+                <td>North Chicago</td>
+                <td>3</td>
+                <td>0</td>
+                <td>7</td>
+                <td>88.30</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="West"
+                data-win-loss-by-division='[{"division":"Overall","record":"3-0"},{"division":"Bantam","record":"3-0"}]'
+              >
+                <td>Oliver Geiger</td>
+                <td>309 Wrestling</td>
+                <td>West</td>
+                <td>3</td>
+                <td>0</td>
+                <td>8</td>
+                <td>91.00</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="false"
+                data-sectional="North"
+                data-win-loss-by-division='[{"division":"Overall","record":"4-1"},{"division":"Bantam","record":"4-1"}]'
+              >
+                <td>Asher James</td>
+                <td>Xtreme Wrestling Club</td>
+                <td>North</td>
+                <td>4</td>
+                <td>1</td>
+                <td>8</td>
+                <td class="above-weight">99.12</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="North"
+                data-win-loss-by-division='[{"division":"Overall","record":"4-1"},{"division":"Bantam","record":"4-1"}]'
+              >
+                <td>Bo Downey</td>
+                <td>Stockton Renegades Wrestling Club</td>
+                <td>North</td>
+                <td>4</td>
+                <td>1</td>
+                <td>8</td>
+                <td>94.50</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="South Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"4-1"},{"division":"Bantam","record":"4-1"}]'
+              >
+                <td>Ezra Garcia</td>
+                <td>Force Elite Wrestling Club</td>
+                <td>South Chicago</td>
+                <td>4</td>
+                <td>1</td>
+                <td>8</td>
+                <td>91.76</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="North"
+                data-win-loss-by-division='[{"division":"Overall","record":"4-1"},{"division":"Bantam","record":"4-1"}]'
+              >
+                <td>Grayson Loveland</td>
+                <td>Hononegah Wrestling Club</td>
+                <td>North</td>
+                <td>4</td>
+                <td>1</td>
+                <td>8</td>
+                <td>94.38</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="South Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"4-1"},{"division":"Bantam","record":"4-1"}]'
+              >
+                <td>Jack Thompson</td>
+                <td>Frankfort Gladiator Wrestling</td>
+                <td>South Chicago</td>
+                <td>4</td>
+                <td>1</td>
+                <td>8</td>
+                <td>91.02</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="North"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-0"},{"division":"Bantam","record":"2-0"}]'
+              >
+                <td>Arturo Ramirez</td>
+                <td>Belvidere Bandits Wrestling Club</td>
+                <td>North</td>
+                <td>2</td>
+                <td>0</td>
+                <td>8</td>
+                <td>89.90</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="South Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-0"},{"division":"Bantam","record":"2-0"}]'
+              >
+                <td>Ben Brayton</td>
+                <td>Frankfort Gladiator Wrestling</td>
+                <td>South Chicago</td>
+                <td>2</td>
+                <td>0</td>
+                <td>8</td>
+                <td>86.40</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="Central Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-0"},{"division":"Bantam","record":"2-0"}]'
+              >
+                <td>Bryson Moore</td>
+                <td>Beat the Streets Chicago-Roseland</td>
+                <td>Central Chicago</td>
+                <td>2</td>
+                <td>0</td>
+                <td>8</td>
+                <td>90.40</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="North Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-0"},{"division":"Bantam","record":"2-0"}]'
+              >
+                <td>Christian Maltizo</td>
+                <td>Mat Rat Wrestling Club</td>
+                <td>North Chicago</td>
+                <td>2</td>
+                <td>0</td>
+                <td>8</td>
+                <td>86.20</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="North Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-0"},{"division":"Bantam","record":"2-0"}]'
+              >
+                <td>Cole Reif</td>
+                <td>Lake Zurich Cubs Wrestling Club</td>
+                <td>North Chicago</td>
+                <td>2</td>
+                <td>0</td>
+                <td>8</td>
+                <td>87.60</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="Central"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-0"},{"division":"Bantam","record":"2-0"}]'
+              >
+                <td>Easton Vail</td>
+                <td>Mattoon Youth Wrestling Club</td>
+                <td>Central</td>
+                <td>2</td>
+                <td>0</td>
+                <td>7</td>
+                <td>93.90</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="false"
+                data-sectional="Central Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-0"},{"division":"Bantam","record":"2-0"}]'
+              >
+                <td>Enzo Ortega</td>
+                <td>Beat the Streets Chicago-Midway</td>
+                <td>Central Chicago</td>
+                <td>2</td>
+                <td>0</td>
+                <td>7</td>
+                <td class="above-weight">97.20</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="false"
+                data-sectional="Central Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-0"},{"division":"Bantam","record":"2-0"}]'
+              >
+                <td>Jack Carlson</td>
+                <td>Vittum Cats Wrestling Club</td>
+                <td>Central Chicago</td>
+                <td>2</td>
+                <td>0</td>
+                <td>8</td>
+                <td class="above-weight">97.80</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="false"
+                data-sectional="West"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-0"},{"division":"Bantam","record":"2-0"}]'
+              >
+                <td>Jaxen Freschi</td>
+                <td>LaSalle Peru Crunching Cavs Youth WC</td>
+                <td>West</td>
+                <td>2</td>
+                <td>0</td>
+                <td>8</td>
+                <td class="above-weight">95.30</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="North"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-0"},{"division":"Bantam","record":"2-0"}]'
+              >
+                <td>Makhei Ewing</td>
+                <td>DeKalb Wrestling Club</td>
+                <td>North</td>
+                <td>2</td>
+                <td>0</td>
+                <td>8</td>
+                <td>87.20</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="false"
+                data-sectional="South"
+                data-win-loss-by-division='[{"division":"Overall","record":"6-3"},{"division":"Bantam","record":"6-3"}]'
+              >
+                <td>Asher Duvall</td>
+                <td>Harrisburg Jr. Bulldogs Wrestling</td>
+                <td>South</td>
+                <td>6</td>
+                <td>3</td>
+                <td>7</td>
+                <td class="above-weight">98.60</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="Central"
+                data-win-loss-by-division='[{"division":"Overall","record":"6-3"},{"division":"Bantam","record":"6-3"}]'
+              >
+                <td>Hudson St. John</td>
+                <td>Mattoon Youth Wrestling Club</td>
+                <td>Central</td>
+                <td>6</td>
+                <td>3</td>
+                <td>8</td>
+                <td>84.09</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="false"
+                data-sectional="Central Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"3-2"},{"division":"Intermediate","record":"1-2"},{"division":"Bantam","record":"2-0"}]'
+              >
+                <td>Jacob Newcomb</td>
+                <td>Dinamo Wrestling</td>
+                <td>Central Chicago</td>
+                <td>3</td>
+                <td>2</td>
+                <td>8</td>
+                <td class="above-weight">96.98</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="Central Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"3-1"},{"division":"Bantam","record":"3-1"}]'
+              >
+                <td>Anthony Casa</td>
+                <td>EPTC Midway WC</td>
+                <td>Central Chicago</td>
+                <td>3</td>
+                <td>1</td>
+                <td>8</td>
+                <td>91.57</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="South Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"3-1"},{"division":"Bantam","record":"3-1"}]'
+              >
+                <td>Declan O&#x27;Grady</td>
+                <td>Impact Wrestling Academy, LLC</td>
+                <td>South Chicago</td>
+                <td>3</td>
+                <td>1</td>
+                <td>8</td>
+                <td>92.24</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="false"
+                data-sectional="Central Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"3-1"},{"division":"Bantam","record":"3-1"}]'
+              >
+                <td>Edward Baley</td>
+                <td>EPTC Midway WC</td>
+                <td>Central Chicago</td>
+                <td>3</td>
+                <td>1</td>
+                <td>7</td>
+                <td class="above-weight">95.06</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="West"
+                data-win-loss-by-division='[{"division":"Overall","record":"4-2"},{"division":"Bantam","record":"4-2"}]'
+              >
+                <td>Ah&#x27;Siah Black-Waite</td>
+                <td>TJ Trained Wrestling</td>
+                <td>West</td>
+                <td>4</td>
+                <td>2</td>
+                <td>8</td>
+                <td>84.71</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="false"
+                data-sectional="South"
+                data-win-loss-by-division='[{"division":"Overall","record":"4-2"},{"division":"Bantam","record":"4-2"}]'
+              >
+                <td>Bryan Dickerson</td>
+                <td>Roxana Wrestling Club</td>
+                <td>South</td>
+                <td>4</td>
+                <td>2</td>
+                <td>8</td>
+                <td class="above-weight">99.60</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="Central Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"4-2"},{"division":"Bantam","record":"4-2"}]'
+              >
+                <td>Emiliano Gonzalez</td>
+                <td>Astro Wrestling Club</td>
+                <td>Central Chicago</td>
+                <td>4</td>
+                <td>2</td>
+                <td>7</td>
+                <td>84.33</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="South"
+                data-win-loss-by-division='[{"division":"Overall","record":"4-2"},{"division":"Bantam","record":"4-2"}]'
+              >
+                <td>Jameson Lehr</td>
+                <td>Edwardsville Wrestling Club</td>
+                <td>South</td>
+                <td>4</td>
+                <td>2</td>
+                <td>7</td>
+                <td>88.17</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="false"
+                data-sectional="South"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-0"},{"division":"Tot","record":"2-0"}]'
+              >
+                <td>Zayden Foster</td>
+                <td>Belleville Little Devils Wrestling Club</td>
+                <td>South</td>
+                <td>2</td>
+                <td>0</td>
+                <td class="below-division">6</td>
+                <td class="above-weight">97.00</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="North"
+                data-win-loss-by-division='[{"division":"Overall","record":"5-3"},{"division":"Bantam","record":"5-3"}]'
+              >
+                <td>Kai Beardsley</td>
+                <td>Hononegah Wrestling Club</td>
+                <td>North</td>
+                <td>5</td>
+                <td>3</td>
+                <td>8</td>
+                <td>84.78</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="South"
+                data-win-loss-by-division='[{"division":"Overall","record":"5-3"},{"division":"Bantam","record":"5-3"}]'
+              >
+                <td>Nolan Tracy</td>
+                <td>Olney Cubs Wrestling Club</td>
+                <td>South</td>
+                <td>5</td>
+                <td>3</td>
+                <td>8</td>
+                <td>85.32</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="false"
+                data-sectional="West Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"5-3"},{"division":"Bantam","record":"5-3"}]'
+              >
+                <td>Remy Moore</td>
+                <td>Mission Wrestling</td>
+                <td>West Chicago</td>
+                <td>5</td>
+                <td>3</td>
+                <td>8</td>
+                <td class="above-weight">95.97</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="Central Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"4-6"},{"division":"Senior","record":"0-2"},{"division":"Intermediate","record":"2-4"},{"division":"Bantam","record":"2-0"}]'
+              >
+                <td>Dominic Seper</td>
+                <td>Tinley Park Bulldogs Wrestling Club</td>
+                <td>Central Chicago</td>
+                <td>4</td>
+                <td>6</td>
+                <td>8</td>
+                <td>84.30</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="North Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"1-0"},{"division":"Bantam","record":"1-0"}]'
+              >
+                <td>Emin Kubatbekov</td>
+                <td>Team El1te Wrestling</td>
+                <td>North Chicago</td>
+                <td>1</td>
+                <td>0</td>
+                <td>7</td>
+                <td>87.00</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="South"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-1"},{"division":"Bantam","record":"2-1"}]'
+              >
+                <td>Atlas Denton</td>
+                <td>Vandalia Jr Wrestling Club</td>
+                <td>South</td>
+                <td>2</td>
+                <td>1</td>
+                <td>8</td>
+                <td>89.30</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="Central"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-1"},{"division":"Bantam","record":"2-1"}]'
+              >
+                <td>Charles Huntley</td>
+                <td>RWC</td>
+                <td>Central</td>
+                <td>2</td>
+                <td>1</td>
+                <td>8</td>
+                <td>92.80</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="Central"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-1"},{"division":"Bantam","record":"2-1"}]'
+              >
+                <td>Diondre Jackson</td>
+                <td>Chatham Wrestling Club</td>
+                <td>Central</td>
+                <td>2</td>
+                <td>1</td>
+                <td>8</td>
+                <td>90.90</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="North Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-1"},{"division":"Bantam","record":"2-1"}]'
+              >
+                <td>Elijah James</td>
+                <td>Fox Lake Wrestling Club</td>
+                <td>North Chicago</td>
+                <td>2</td>
+                <td>1</td>
+                <td>8</td>
+                <td>94.00</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="false"
+                data-sectional="South"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-1"},{"division":"Bantam","record":"2-1"}]'
+              >
+                <td>Hawkins Resczenski</td>
+                <td>Harrisburg Jr. Bulldogs Wrestling</td>
+                <td>South</td>
+                <td>2</td>
+                <td>1</td>
+                <td>8</td>
+                <td class="above-weight">96.60</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="Central Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-1"},{"division":"Bantam","record":"2-1"}]'
+              >
+                <td>Hudson Nili</td>
+                <td>Lions Wrestling Club</td>
+                <td>Central Chicago</td>
+                <td>2</td>
+                <td>1</td>
+                <td>8</td>
+                <td>84.60</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="South"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-1"},{"division":"Bantam","record":"2-1"}]'
+              >
+                <td>Jaxson Kroll</td>
+                <td>Litchfield Wrestling Club</td>
+                <td>South</td>
+                <td>2</td>
+                <td>1</td>
+                <td>8</td>
+                <td>85.40</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="false"
+                data-sectional="North Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-1"},{"division":"Bantam","record":"2-1"}]'
+              >
+                <td>John Janke</td>
+                <td>Fox Lake Wrestling Club</td>
+                <td>North Chicago</td>
+                <td>2</td>
+                <td>1</td>
+                <td>8</td>
+                <td class="above-weight">97.20</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="South"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-1"},{"division":"Bantam","record":"2-1"}]'
+              >
+                <td>Joseph Clark</td>
+                <td>Lawrence County Wrestling Club Inc.</td>
+                <td>South</td>
+                <td>2</td>
+                <td>1</td>
+                <td>7</td>
+                <td>92.50</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="Central"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-1"},{"division":"Bantam","record":"2-1"}]'
+              >
+                <td>Mack Armentrout</td>
+                <td>Taylorville Wrestling Club</td>
+                <td>Central</td>
+                <td>2</td>
+                <td>1</td>
+                <td>8</td>
+                <td>87.80</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="South"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-1"},{"division":"Bantam","record":"2-1"}]'
+              >
+                <td>Rory Newell</td>
+                <td>Jersey Junior Panthers Wrestling</td>
+                <td>South</td>
+                <td>2</td>
+                <td>1</td>
+                <td>7</td>
+                <td>85.70</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="North Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-1"},{"division":"Bantam","record":"2-1"}]'
+              >
+                <td>Santino Campeglia</td>
+                <td>Headlock Wrestling Academy</td>
+                <td>North Chicago</td>
+                <td>2</td>
+                <td>1</td>
+                <td>8</td>
+                <td>85.30</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="West"
+                data-win-loss-by-division='[{"division":"Overall","record":"3-2"},{"division":"Bantam","record":"3-2"}]'
+              >
+                <td>Crue Davis</td>
+                <td>Yorkville Wrestling Club</td>
+                <td>West</td>
+                <td>3</td>
+                <td>2</td>
+                <td>7</td>
+                <td>84.34</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="North"
+                data-win-loss-by-division='[{"division":"Overall","record":"3-2"},{"division":"Bantam","record":"3-2"}]'
+              >
+                <td>Nolan Lotesto</td>
+                <td>Crystal Lake Wizards Wrestling Club</td>
+                <td>North</td>
+                <td>3</td>
+                <td>2</td>
+                <td>8</td>
+                <td>88.75</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="West"
+                data-win-loss-by-division='[{"division":"Overall","record":"4-3"},{"division":"Bantam","record":"4-3"}]'
+              >
+                <td>Abel Warden</td>
+                <td>Sandwich Wrestling Club</td>
+                <td>West</td>
+                <td>4</td>
+                <td>3</td>
+                <td>8</td>
+                <td>87.68</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="South"
+                data-win-loss-by-division='[{"division":"Overall","record":"4-3"},{"division":"Bantam","record":"4-3"}]'
+              >
+                <td>Waylon Huddleston</td>
+                <td>Carlinville Wrestling Club</td>
+                <td>South</td>
+                <td>4</td>
+                <td>3</td>
+                <td>8</td>
+                <td>92.09</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="West"
+                data-win-loss-by-division='[{"division":"Overall","record":"5-4"},{"division":"Bantam","record":"5-4"}]'
+              >
+                <td>Linken Speers</td>
+                <td>Sauk Valley Wrestling Club</td>
+                <td>West</td>
+                <td>5</td>
+                <td>4</td>
+                <td>8</td>
+                <td>85.59</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="North"
+                data-win-loss-by-division='[{"division":"Overall","record":"5-4"},{"division":"Bantam","record":"5-4"}]'
+              >
+                <td>Ty Shelby</td>
+                <td>Alber Athletics Wrestling Club</td>
+                <td>North</td>
+                <td>5</td>
+                <td>4</td>
+                <td>8</td>
+                <td>84.05</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="South Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"4-2"},{"division":"Bantam","record":"0-2"},{"division":"Tot","record":"4-0"}]'
+              >
+                <td>Coleman Meinert</td>
+                <td>Lincoln-Way Wrestling Club</td>
+                <td>South Chicago</td>
+                <td>4</td>
+                <td>2</td>
+                <td class="below-division">6</td>
+                <td>85.06</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="false"
+                data-sectional="South"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-2"},{"division":"Bantam","record":"2-2"}]'
+              >
+                <td>Barrett Jeffers</td>
+                <td>O&#x27;Fallon Little Panthers WC</td>
+                <td>South</td>
+                <td>2</td>
+                <td>2</td>
+                <td>7</td>
+                <td class="above-weight">96.52</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="Central"
+                data-win-loss-by-division='[{"division":"Overall","record":"3-3"},{"division":"Bantam","record":"3-3"}]'
+              >
+                <td>Bennett Bruce</td>
+                <td>Mt. Zion Kids Wrestling Club</td>
+                <td>Central</td>
+                <td>3</td>
+                <td>3</td>
+                <td>7</td>
+                <td>91.67</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="South"
+                data-win-loss-by-division='[{"division":"Overall","record":"3-3"},{"division":"Bantam","record":"3-3"}]'
+              >
+                <td>Brayson Chumley</td>
+                <td>Centralia Wrestling Club</td>
+                <td>South</td>
+                <td>3</td>
+                <td>3</td>
+                <td>8</td>
+                <td>85.90</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="false"
+                data-sectional="Central Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-2"},{"division":"Bantam","record":"2-2"}]'
+              >
+                <td>Chase Milan</td>
+                <td>Vittum Cats Wrestling Club</td>
+                <td>Central Chicago</td>
+                <td>2</td>
+                <td>2</td>
+                <td>7</td>
+                <td class="above-weight">98.83</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="South"
+                data-win-loss-by-division='[{"division":"Overall","record":"1-1"},{"division":"Bantam","record":"1-1"}]'
+              >
+                <td>Easton Meeks</td>
+                <td>Jersey Junior Panthers Wrestling</td>
+                <td>South</td>
+                <td>1</td>
+                <td>1</td>
+                <td>8</td>
+                <td>90.30</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="Central Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"1-1"},{"division":"Bantam","record":"1-1"}]'
+              >
+                <td>George Hale</td>
+                <td>CICS Wrightwood Wildcats WC</td>
+                <td>Central Chicago</td>
+                <td>1</td>
+                <td>1</td>
+                <td>8</td>
+                <td>91.00</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="false"
+                data-sectional="West Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"1-1"},{"division":"Bantam","record":"1-1"}]'
+              >
+                <td>Giacomo Caprio</td>
+                <td>Fox Valley Wrestling Club</td>
+                <td>West Chicago</td>
+                <td>1</td>
+                <td>1</td>
+                <td>7</td>
+                <td class="above-weight">95.30</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="South"
+                data-win-loss-by-division='[{"division":"Overall","record":"5-5"},{"division":"Bantam","record":"5-5"}]'
+              >
+                <td>Graham Duvall</td>
+                <td>Harrisburg Jr. Bulldogs Wrestling</td>
+                <td>South</td>
+                <td>5</td>
+                <td>5</td>
+                <td>7</td>
+                <td>89.32</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="Central Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"3-3"},{"division":"Bantam","record":"3-3"}]'
+              >
+                <td>Greyson Macias-Valdez</td>
+                <td>Astro Wrestling Club</td>
+                <td>Central Chicago</td>
+                <td>3</td>
+                <td>3</td>
+                <td>8</td>
+                <td>92.09</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="false"
+                data-sectional="West"
+                data-win-loss-by-division='[{"division":"Overall","record":"1-1"},{"division":"Bantam","record":"1-1"}]'
+              >
+                <td>Greyson Moreno</td>
+                <td>Sauk Valley Wrestling Club</td>
+                <td>West</td>
+                <td>1</td>
+                <td>1</td>
+                <td>7</td>
+                <td class="above-weight">96.10</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="Central Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-2"},{"division":"Bantam","record":"2-2"}]'
+              >
+                <td>Jacob Vanco</td>
+                <td>Panther Wrestling Club</td>
+                <td>Central Chicago</td>
+                <td>2</td>
+                <td>2</td>
+                <td>8</td>
+                <td>95.00</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="West Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-2"},{"division":"Bantam","record":"2-2"}]'
+              >
+                <td>Jay Williams</td>
+                <td>Batavia Wrestling Club</td>
+                <td>West Chicago</td>
+                <td>2</td>
+                <td>2</td>
+                <td>8</td>
+                <td>86.28</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="false"
+                data-sectional="West Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"1-1"},{"division":"Bantam","record":"1-1"}]'
+              >
+                <td>Jordan Sutherland</td>
+                <td>Naperville Wrestling Club</td>
+                <td>West Chicago</td>
+                <td>1</td>
+                <td>1</td>
+                <td>8</td>
+                <td class="above-weight">96.20</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="North Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"1-1"},{"division":"Bantam","record":"1-1"}]'
+              >
+                <td>Levi Guimond</td>
+                <td>Gomez Wrestling RTC</td>
+                <td>North Chicago</td>
+                <td>1</td>
+                <td>1</td>
+                <td>7</td>
+                <td>88.00</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="false"
+                data-sectional="South"
+                data-win-loss-by-division='[{"division":"Overall","record":"3-3"},{"division":"Bantam","record":"3-3"}]'
+              >
+                <td>Mia Johnson</td>
+                <td>Harrisburg Jr. Bulldogs Wrestling</td>
+                <td>South</td>
+                <td>3</td>
+                <td>3</td>
+                <td>8</td>
+                <td class="above-weight">97.65</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="North Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-2"},{"division":"Bantam","record":"2-2"}]'
+              >
+                <td>Mitchell Warmowski</td>
+                <td>Fox Lake Wrestling Club</td>
+                <td>North Chicago</td>
+                <td>2</td>
+                <td>2</td>
+                <td>7</td>
+                <td>89.10</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="false"
+                data-sectional="South Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"1-1"},{"division":"Bantam","record":"1-1"}]'
+              >
+                <td>Nuh Atiq</td>
+                <td>Lockport Junior Porters WC</td>
+                <td>South Chicago</td>
+                <td>1</td>
+                <td>1</td>
+                <td class="below-division">6</td>
+                <td class="above-weight">98.80</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="North"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-2"},{"division":"Bantam","record":"2-2"}]'
+              >
+                <td>Rayyan Akram</td>
+                <td>Golden Eagles Wrestling Club</td>
+                <td>North</td>
+                <td>2</td>
+                <td>2</td>
+                <td>8</td>
+                <td>93.55</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="South Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"1-1"},{"division":"Bantam","record":"1-1"}]'
+              >
+                <td>Remington Finan</td>
+                <td>Demolition Wrestling Club</td>
+                <td>South Chicago</td>
+                <td>1</td>
+                <td>1</td>
+                <td>8</td>
+                <td>93.70</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="South"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-2"},{"division":"Bantam","record":"2-2"}]'
+              >
+                <td>T Hobson Ellis</td>
+                <td>Harrisburg Jr. Bulldogs Wrestling</td>
+                <td>South</td>
+                <td>2</td>
+                <td>2</td>
+                <td>8</td>
+                <td>89.64</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="North"
+                data-win-loss-by-division='[{"division":"Overall","record":"3-3"},{"division":"Bantam","record":"1-3"},{"division":"Tot","record":"2-0"}]'
+              >
+                <td>Sullivan Hosseini</td>
+                <td>Xtreme Wrestling Club</td>
+                <td>North</td>
+                <td>3</td>
+                <td>3</td>
+                <td class="below-division">6</td>
+                <td>85.71</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="North"
+                data-win-loss-by-division='[{"division":"Overall","record":"3-4"},{"division":"Bantam","record":"3-4"}]'
+              >
+                <td>Arlo Eads</td>
+                <td>Stillman Valley Wrestling Club</td>
+                <td>North</td>
+                <td>3</td>
+                <td>4</td>
+                <td>7</td>
+                <td>85.30</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="West Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"3-4"},{"division":"Bantam","record":"3-4"}]'
+              >
+                <td>Renzo Cobian</td>
+                <td>SCN Youth Wrestling Club</td>
+                <td>West Chicago</td>
+                <td>3</td>
+                <td>4</td>
+                <td>8</td>
+                <td>85.96</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="North"
+                data-win-loss-by-division='[{"division":"Overall","record":"0-1"},{"division":"Intermediate","record":"0-1"}]'
+              >
+                <td>Bryan Rahimi</td>
+                <td>Golden Eagles Wrestling Club</td>
+                <td>North</td>
+                <td>0</td>
+                <td>1</td>
+                <td>8</td>
+                <td>85.00</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="Central Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-3"},{"division":"Bantam","record":"2-3"}]'
+              >
+                <td>Ethyn Robinson</td>
+                <td>Harvey Twisters WC</td>
+                <td>Central Chicago</td>
+                <td>2</td>
+                <td>3</td>
+                <td>8</td>
+                <td>93.09</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="North"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-3"},{"division":"Bantam","record":"2-3"}]'
+              >
+                <td>James Nesemeier</td>
+                <td>Polo Wrestling Club</td>
+                <td>North</td>
+                <td>2</td>
+                <td>3</td>
+                <td>8</td>
+                <td>93.52</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="South"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-3"},{"division":"Bantam","record":"2-3"}]'
+              >
+                <td>Jaxson Nordyke</td>
+                <td>Vandalia Jr Wrestling Club</td>
+                <td>South</td>
+                <td>2</td>
+                <td>3</td>
+                <td>7</td>
+                <td>86.10</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="false"
+                data-sectional="North"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-3"},{"division":"Bantam","record":"2-3"}]'
+              >
+                <td>Korbyn Williams</td>
+                <td>Xtreme Wrestling Club</td>
+                <td>North</td>
+                <td>2</td>
+                <td>3</td>
+                <td>7</td>
+                <td class="above-weight">96.02</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="North"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-3"},{"division":"Bantam","record":"2-3"}]'
+              >
+                <td>Kory Myerson</td>
+                <td>Harvard Wrestling Club</td>
+                <td>North</td>
+                <td>2</td>
+                <td>3</td>
+                <td>7</td>
+                <td>92.88</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="North Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-3"},{"division":"Bantam","record":"2-3"}]'
+              >
+                <td>Syncere Spivy</td>
+                <td>Toss Em Up Wrestling Academy</td>
+                <td>North Chicago</td>
+                <td>2</td>
+                <td>3</td>
+                <td>7</td>
+                <td>87.02</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="North Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"1-2"},{"division":"Bantam","record":"1-2"}]'
+              >
+                <td>Anthony Freeman</td>
+                <td>Headlock Wrestling Academy</td>
+                <td>North Chicago</td>
+                <td>1</td>
+                <td>2</td>
+                <td>8</td>
+                <td>88.40</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="Central"
+                data-win-loss-by-division='[{"division":"Overall","record":"1-2"},{"division":"Bantam","record":"1-2"}]'
+              >
+                <td>Beckham Hammers</td>
+                <td>RWC</td>
+                <td>Central</td>
+                <td>1</td>
+                <td>2</td>
+                <td>8</td>
+                <td>88.40</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="Central"
+                data-win-loss-by-division='[{"division":"Overall","record":"1-2"},{"division":"Bantam","record":"1-2"}]'
+              >
+                <td>Cam Schneider</td>
+                <td>El Paso Gridley Youth Wrestling Club</td>
+                <td>Central</td>
+                <td>1</td>
+                <td>2</td>
+                <td>8</td>
+                <td>90.50</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="Central"
+                data-win-loss-by-division='[{"division":"Overall","record":"1-2"},{"division":"Bantam","record":"1-2"}]'
+              >
+                <td>Knowledge Johnson</td>
+                <td>Rantoul Youth Wrestling</td>
+                <td>Central</td>
+                <td>1</td>
+                <td>2</td>
+                <td>7</td>
+                <td>86.30</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="false"
+                data-sectional="North Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"1-2"},{"division":"Bantam","record":"1-2"}]'
+              >
+                <td>Lincoln Gersch</td>
+                <td>Fox Lake Wrestling Club</td>
+                <td>North Chicago</td>
+                <td>1</td>
+                <td>2</td>
+                <td>7</td>
+                <td class="above-weight">98.80</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="Central"
+                data-win-loss-by-division='[{"division":"Overall","record":"1-2"},{"division":"Bantam","record":"1-2"}]'
+              >
+                <td>Raleigh Bolte</td>
+                <td>Dwight Wrestling Club</td>
+                <td>Central</td>
+                <td>1</td>
+                <td>2</td>
+                <td>7</td>
+                <td>84.10</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="West Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"1-2"},{"division":"Bantam","record":"1-2"}]'
+              >
+                <td>Weston Dyson</td>
+                <td>Naperville Wrestling Club</td>
+                <td>West Chicago</td>
+                <td>1</td>
+                <td>2</td>
+                <td>7</td>
+                <td>86.20</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="South"
+                data-win-loss-by-division='[{"division":"Overall","record":"1-4"},{"division":"Intermediate","record":"1-4"}]'
+              >
+                <td>Graeson Craig</td>
+                <td>AJ Jr. Wildcats Wrestling Club</td>
+                <td>South</td>
+                <td>1</td>
+                <td>4</td>
+                <td>8</td>
+                <td>88.72</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="false"
+                data-sectional="North Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"0-1"},{"division":"Bantam","record":"0-1"}]'
+              >
+                <td>Vincenzo Mendoza</td>
+                <td>Mat Rat Wrestling Club</td>
+                <td>North Chicago</td>
+                <td>0</td>
+                <td>1</td>
+                <td>8</td>
+                <td class="above-weight">96.90</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="false"
+                data-sectional="South"
+                data-win-loss-by-division='[{"division":"Overall","record":"3-5"},{"division":"Bantam","record":"3-5"}]'
+              >
+                <td>Olan Ballas</td>
+                <td>Belleville Little Devils Wrestling Club</td>
+                <td>South</td>
+                <td>3</td>
+                <td>5</td>
+                <td>8</td>
+                <td class="above-weight">95.80</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="North"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-4"},{"division":"Bantam","record":"2-4"}]'
+              >
+                <td>Evan Jessogne</td>
+                <td>Dundee Highlanders WC</td>
+                <td>North</td>
+                <td>2</td>
+                <td>4</td>
+                <td>8</td>
+                <td>90.34</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="South"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-4"},{"division":"Bantam","record":"2-4"}]'
+              >
+                <td>Lelan Harms</td>
+                <td>Carmi Bulldog WC</td>
+                <td>South</td>
+                <td>2</td>
+                <td>4</td>
+                <td>8</td>
+                <td>93.35</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="West Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"2-4"},{"division":"Bantam","record":"2-4"}]'
+              >
+                <td>Thomas Lytle</td>
+                <td>Glenbard East Jr Rams Wrestling Club</td>
+                <td>West Chicago</td>
+                <td>2</td>
+                <td>4</td>
+                <td>7</td>
+                <td>94.17</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="North Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"1-3"},{"division":"Bantam","record":"1-3"}]'
+              >
+                <td>Maxwell Stark</td>
+                <td>Fox Lake Wrestling Club</td>
+                <td>North Chicago</td>
+                <td>1</td>
+                <td>3</td>
+                <td>7</td>
+                <td>87.51</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="Central Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"1-3"},{"division":"Bantam","record":"1-3"}]'
+              >
+                <td>Zayden Murillo</td>
+                <td>Astro Wrestling Club</td>
+                <td>Central Chicago</td>
+                <td>1</td>
+                <td>3</td>
+                <td>7</td>
+                <td>85.22</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="West"
+                data-win-loss-by-division='[{"division":"Overall","record":"0-2"},{"division":"Bantam","record":"0-2"}]'
+              >
+                <td>Amias Salinas</td>
+                <td>Sauk Valley Wrestling Club</td>
+                <td>West</td>
+                <td>0</td>
+                <td>2</td>
+                <td class="below-division">6</td>
+                <td>88.10</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="false"
+                data-sectional="Central Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"0-2"},{"division":"Bantam","record":"0-2"}]'
+              >
+                <td>Axel Narvaez</td>
+                <td>Oak Forest Park District Warriors Wrestling</td>
+                <td>Central Chicago</td>
+                <td>0</td>
+                <td>2</td>
+                <td>8</td>
+                <td class="above-weight">99.70</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="North"
+                data-win-loss-by-division='[{"division":"Overall","record":"0-2"},{"division":"Bantam","record":"0-2"}]'
+              >
+                <td>Jackson Gilbert</td>
+                <td>Sycamore Wrestling Club</td>
+                <td>North</td>
+                <td>0</td>
+                <td>2</td>
+                <td>8</td>
+                <td>87.10</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="false"
+                data-sectional="North"
+                data-win-loss-by-division='[{"division":"Overall","record":"0-2"},{"division":"Bantam","record":"0-2"}]'
+              >
+                <td>John Jancik</td>
+                <td>Rockets Wrestling Club</td>
+                <td>North</td>
+                <td>0</td>
+                <td>2</td>
+                <td>8</td>
+                <td class="above-weight">97.80</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="Central Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"0-2"},{"division":"Bantam","record":"0-2"}]'
+              >
+                <td>Julian Toledo</td>
+                <td>Beat the Streets Chicago-Midway</td>
+                <td>Central Chicago</td>
+                <td>0</td>
+                <td>2</td>
+                <td>7</td>
+                <td>84.70</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="North"
+                data-win-loss-by-division='[{"division":"Overall","record":"0-2"},{"division":"Bantam","record":"0-2"}]'
+              >
+                <td>Lachlan Pierson</td>
+                <td>Stillman Valley Wrestling Club</td>
+                <td>North</td>
+                <td>0</td>
+                <td>2</td>
+                <td>7</td>
+                <td>86.80</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="South"
+                data-win-loss-by-division='[{"division":"Overall","record":"0-2"},{"division":"Bantam","record":"0-2"}]'
+              >
+                <td>Lukas Sapp</td>
+                <td>Roxana Wrestling Club</td>
+                <td>South</td>
+                <td>0</td>
+                <td>2</td>
+                <td>8</td>
+                <td>92.50</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="South"
+                data-win-loss-by-division='[{"division":"Overall","record":"0-2"},{"division":"Bantam","record":"0-2"}]'
+              >
+                <td>Mileena Gaylord</td>
+                <td>Murphysboro Wrestling</td>
+                <td>South</td>
+                <td>0</td>
+                <td>2</td>
+                <td>8</td>
+                <td>87.10</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="West Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"0-2"},{"division":"Bantam","record":"0-2"}]'
+              >
+                <td>Nicholas Thrun</td>
+                <td>Mission Wrestling</td>
+                <td>West Chicago</td>
+                <td>0</td>
+                <td>2</td>
+                <td>8</td>
+                <td>89.00</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="South"
+                data-win-loss-by-division='[{"division":"Overall","record":"0-2"},{"division":"Bantam","record":"0-2"}]'
+              >
+                <td>Samuel Clemens</td>
+                <td>Roxana Wrestling Club</td>
+                <td>South</td>
+                <td>0</td>
+                <td>2</td>
+                <td>8</td>
+                <td>93.60</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="West Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"0-2"},{"division":"Bantam","record":"0-2"}]'
+              >
+                <td>Theodore Kollereb</td>
+                <td>Fox Valley Wrestling Club</td>
+                <td>West Chicago</td>
+                <td>0</td>
+                <td>2</td>
+                <td>8</td>
+                <td>88.70</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="North Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"0-2"},{"division":"Bantam","record":"0-2"}]'
+              >
+                <td>Vincent Marabotti</td>
+                <td>Wheeling Wildcat WC</td>
+                <td>North Chicago</td>
+                <td>0</td>
+                <td>2</td>
+                <td>8</td>
+                <td>86.20</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="West"
+                data-win-loss-by-division='[{"division":"Overall","record":"0-2"},{"division":"Bantam","record":"0-2"}]'
+              >
+                <td>Weslee Gray</td>
+                <td>Ottawa Wolfpack Wrestling Club</td>
+                <td>West</td>
+                <td>0</td>
+                <td>2</td>
+                <td>8</td>
+                <td>88.20</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="Central"
+                data-win-loss-by-division='[{"division":"Overall","record":"0-2"},{"division":"Bantam","record":"0-2"}]'
+              >
+                <td>Wren Creamer</td>
+                <td>Meridian Hawks Youth Wrestling Club</td>
+                <td>Central</td>
+                <td>0</td>
+                <td>2</td>
+                <td>7</td>
+                <td>87.80</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="Central Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"1-3"},{"division":"Bantam","record":"0-2"},{"division":"Tot","record":"1-1"}]'
+              >
+                <td>John Lowell</td>
+                <td>Vittum Cats Wrestling Club</td>
+                <td>Central Chicago</td>
+                <td>1</td>
+                <td>3</td>
+                <td class="below-division">6</td>
+                <td>92.65</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="Central Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"1-4"},{"division":"Bantam","record":"1-4"}]'
+              >
+                <td>Onyx Groll</td>
+                <td>Junior Bulldog Wrestling Club</td>
+                <td>Central Chicago</td>
+                <td>1</td>
+                <td>4</td>
+                <td>8</td>
+                <td>88.20</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="North"
+                data-win-loss-by-division='[{"division":"Overall","record":"1-3"},{"division":"Bantam","record":"0-2"},{"division":"Tot","record":"1-1"}]'
+              >
+                <td>Quadir Kimbrough</td>
+                <td>Rockford Wrestling Club</td>
+                <td>North</td>
+                <td>1</td>
+                <td>3</td>
+                <td class="below-division">6</td>
+                <td>91.59</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="false"
+                data-sectional="North Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"0-3"},{"division":"Bantam","record":"0-3"}]'
+              >
+                <td>David Sharshenov</td>
+                <td>MadDog Wrestling Academy</td>
+                <td>North Chicago</td>
+                <td>0</td>
+                <td>3</td>
+                <td>7</td>
+                <td class="above-weight">96.70</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="South Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"0-3"},{"division":"Bantam","record":"0-3"}]'
+              >
+                <td>Dylan Bratsos</td>
+                <td>Force Elite Wrestling Club</td>
+                <td>South Chicago</td>
+                <td>0</td>
+                <td>3</td>
+                <td>7</td>
+                <td>89.00</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="false"
+                data-sectional="South Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"0-3"},{"division":"Bantam","record":"0-3"}]'
+              >
+                <td>Isaac Mcumber</td>
+                <td>Lil&#x27; Coalers Wrestling Club</td>
+                <td>South Chicago</td>
+                <td>0</td>
+                <td>3</td>
+                <td>8</td>
+                <td class="above-weight">97.60</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="West Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"0-3"},{"division":"Bantam","record":"0-3"}]'
+              >
+                <td>Jack Gossen</td>
+                <td>Villa Park Young Warriors Wrestling Club</td>
+                <td>West Chicago</td>
+                <td>0</td>
+                <td>3</td>
+                <td>8</td>
+                <td>89.70</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="South"
+                data-win-loss-by-division='[{"division":"Overall","record":"0-3"},{"division":"Bantam","record":"0-3"}]'
+              >
+                <td>Logan Conner</td>
+                <td>Panther Powerhouse Wrestling</td>
+                <td>South</td>
+                <td>0</td>
+                <td>3</td>
+                <td>7</td>
+                <td>84.20</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="Central"
+                data-win-loss-by-division='[{"division":"Overall","record":"0-3"},{"division":"Bantam","record":"0-3"}]'
+              >
+                <td>Maverick Allison</td>
+                <td>Bismarck-Henning Youth Wrestling Club</td>
+                <td>Central</td>
+                <td>0</td>
+                <td>3</td>
+                <td>7</td>
+                <td>84.90</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="West Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"0-3"},{"division":"Bantam","record":"0-3"}]'
+              >
+                <td>Miles Malone</td>
+                <td>Downers Grove Wrestling Club</td>
+                <td>West Chicago</td>
+                <td>0</td>
+                <td>3</td>
+                <td>8</td>
+                <td>85.00</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="false"
+                data-sectional="Central"
+                data-win-loss-by-division='[{"division":"Overall","record":"0-3"},{"division":"Bantam","record":"0-3"}]'
+              >
+                <td>Nytro Glover Jr.</td>
+                <td>Williamsville Wrestling Club</td>
+                <td>Central</td>
+                <td>0</td>
+                <td>3</td>
+                <td>8</td>
+                <td class="above-weight">97.90</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="West"
+                data-win-loss-by-division='[{"division":"Overall","record":"0-3"},{"division":"Bantam","record":"0-3"}]'
+              >
+                <td>Oakley Arrenholz</td>
+                <td>Pekin Boys &amp; Girls Club WC</td>
+                <td>West</td>
+                <td>0</td>
+                <td>3</td>
+                <td>8</td>
+                <td>88.10</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="South"
+                data-win-loss-by-division='[{"division":"Overall","record":"0-3"},{"division":"Bantam","record":"0-3"}]'
+              >
+                <td>Perrion Sykes</td>
+                <td>Jacksonville Area Wrestling</td>
+                <td>South</td>
+                <td>0</td>
+                <td>3</td>
+                <td>7</td>
+                <td>92.80</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="North"
+                data-win-loss-by-division='[{"division":"Overall","record":"0-3"},{"division":"Bantam","record":"0-3"}]'
+              >
+                <td>Ryker Struven</td>
+                <td>Xtreme Wrestling Club</td>
+                <td>North</td>
+                <td>0</td>
+                <td>3</td>
+                <td>8</td>
+                <td>87.20</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="North"
+                data-win-loss-by-division='[{"division":"Overall","record":"0-3"},{"division":"Bantam","record":"0-3"}]'
+              >
+                <td>Sophia Vorderer</td>
+                <td>Harvard Wrestling Club</td>
+                <td>North</td>
+                <td>0</td>
+                <td>3</td>
+                <td>7</td>
+                <td>86.60</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="Central"
+                data-win-loss-by-division='[{"division":"Overall","record":"1-4"},{"division":"Bantam","record":"0-3"},{"division":"Tot","record":"1-1"}]'
+              >
+                <td>Marshall Wilhoit</td>
+                <td>Marshall Red Rush Wrestling</td>
+                <td>Central</td>
+                <td>1</td>
+                <td>4</td>
+                <td class="below-division">6</td>
+                <td>84.44</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="false"
+                data-sectional="South Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"1-6"},{"division":"Bantam","record":"1-6"}]'
+              >
+                <td>Erik Farley</td>
+                <td>Peotone Little Devils Wrestling Club</td>
+                <td>South Chicago</td>
+                <td>1</td>
+                <td>6</td>
+                <td>7</td>
+                <td class="above-weight">98.84</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="South"
+                data-win-loss-by-division='[{"division":"Overall","record":"0-3"},{"division":"Tot","record":"0-3"}]'
+              >
+                <td>Kane Furlow</td>
+                <td>Bulls Wrestling Club</td>
+                <td>South</td>
+                <td>0</td>
+                <td>3</td>
+                <td class="below-division">6</td>
+                <td>90.80</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="West Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"0-5"},{"division":"Bantam","record":"0-5"}]'
+              >
+                <td>Connor Greenwald</td>
+                <td>St. Charles WC</td>
+                <td>West Chicago</td>
+                <td>0</td>
+                <td>5</td>
+                <td>8</td>
+                <td>94.07</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="North"
+                data-win-loss-by-division='[{"division":"Overall","record":"0-5"},{"division":"Bantam","record":"0-5"}]'
+              >
+                <td>Finnley Boan</td>
+                <td>Hononegah Wrestling Club</td>
+                <td>North</td>
+                <td>0</td>
+                <td>5</td>
+                <td>8</td>
+                <td>90.78</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="false"
+                data-sectional="North Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"0-5"},{"division":"Bantam","record":"0-5"}]'
+              >
+                <td>Logan Gieger</td>
+                <td>Trevian Wrestling Club</td>
+                <td>North Chicago</td>
+                <td>0</td>
+                <td>5</td>
+                <td>8</td>
+                <td class="above-weight">97.26</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="false"
+                data-sectional="North"
+                data-win-loss-by-division='[{"division":"Overall","record":"0-5"},{"division":"Bantam","record":"0-5"}]'
+              >
+                <td>Ryan Shultz</td>
+                <td>The Law Wrestling Club</td>
+                <td>North</td>
+                <td>0</td>
+                <td>5</td>
+                <td>8</td>
+                <td class="above-weight">99.11</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="West Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"0-5"},{"division":"Bantam","record":"0-5"}]'
+              >
+                <td>Thomas Clinkenbeard</td>
+                <td>Martinez Fox Valley Elite Wrestling Club</td>
+                <td>West Chicago</td>
+                <td>0</td>
+                <td>5</td>
+                <td>7</td>
+                <td>85.58</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="South"
+                data-win-loss-by-division='[{"division":"Overall","record":"1-8"},{"division":"Bantam","record":"1-8"}]'
+              >
+                <td>Marcellus Lucash</td>
+                <td>Belleville Little Devils Wrestling Club</td>
+                <td>South</td>
+                <td>1</td>
+                <td>8</td>
+                <td>8</td>
+                <td>89.17</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="Central Chicago"
+                data-win-loss-by-division='[{"division":"Overall","record":"0-6"},{"division":"Bantam","record":"0-6"}]'
+              >
+                <td>Cayden Murillo</td>
+                <td>Astro Wrestling Club</td>
+                <td>Central Chicago</td>
+                <td>0</td>
+                <td>6</td>
+                <td>7</td>
+                <td>88.91</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="South"
+                data-win-loss-by-division='[{"division":"Overall","record":"0-6"},{"division":"Bantam","record":"0-6"}]'
+              >
+                <td>Elyias Mangrum</td>
+                <td>Carbondale Wrestling Club</td>
+                <td>South</td>
+                <td>0</td>
+                <td>6</td>
+                <td>8</td>
+                <td>89.26</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="South"
+                data-win-loss-by-division='[{"division":"Overall","record":"0-6"},{"division":"Bantam","record":"0-6"}]'
+              >
+                <td>Titus Tapiaaguilar</td>
+                <td>Lawrence County Wrestling Club Inc.</td>
+                <td>South</td>
+                <td>0</td>
+                <td>6</td>
+                <td>8</td>
+                <td>89.06</td>
+                <td></td>
+              </tr>
+              <tr
+                data-primary="true"
+                data-sectional="South"
+                data-win-loss-by-division='[{"division":"Overall","record":"0-9"},{"division":"Bantam","record":"0-9"}]'
+              >
+                <td>Oakley Stone</td>
+                <td>O&#x27;Fallon Little Panthers WC</td>
+                <td>South</td>
+                <td>0</td>
+                <td>9</td>
+                <td>7</td>
+                <td>86.97</td>
+                <td></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <nav class="pagination" aria-label="Athlete table pages">
+          <button id="previous-page" type="button">&larr; Previous</button>
+          <span id="page-status" aria-live="polite"></span>
+          <button id="next-page" type="button">Next &rarr;</button>
+        </nav>
+      </section>
+
+      <footer class="footer">
+        <p>
+          An independent project preserving and exploring the history of
+          Illinois youth wrestling.
+        </p>
+        <p>
+          Created by Coach
+          <a href="/bios/danny-hermes/">Danny Hermes</a>
+        </p>
+      </footer>
+    </main>
   </body>
 </html>
