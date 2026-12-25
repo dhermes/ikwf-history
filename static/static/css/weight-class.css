@@ -249,11 +249,13 @@ select {
   font-variant-numeric: tabular-nums;
 }
 
+.athlete-table thead th:nth-child(4),
 .athlete-table tbody td:nth-child(4),
-.athlete-table tbody td:nth-child(5) {
-  text-align: center;
-}
-
+.athlete-table thead th:nth-child(5),
+.athlete-table tbody td:nth-child(5),
+.athlete-table thead th:nth-child(6),
+.athlete-table tbody td:nth-child(6),
+.athlete-table thead th:nth-child(7),
 .athlete-table tbody td:nth-child(7) {
   text-align: right;
 }
