@@ -196,7 +196,6 @@ select {
 /* Table */
 
 .table-wrap {
-  padding-top: 3rem;
   overflow-x: auto;
   background: var(--surface);
   border: 1px solid var(--border);
@@ -265,6 +264,62 @@ select {
   text-align: right;
 }
 
+/* Out-of-range indicators */
+
+.athlete-table td.above-weight {
+  color: #a42332;
+  background-color: #fff1f1;
+  font-weight: 600;
+}
+
+.athlete-table td.below-division,
+.athlete-table td.below-weight {
+  color: #245da8;
+  background-color: #f0f5ff;
+  font-weight: 600;
+}
+
+/* Shared tooltips */
+
+.athlete-tooltip {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  min-width: 210px;
+  max-width: 280px;
+  max-height: 60vh;
+  overflow-y: auto;
+  padding: 0.65rem 0.8rem;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  box-shadow: 0 4px 14px rgb(23 43 61 / 18%);
+  font-size: 0.82rem;
+  pointer-events: none;
+}
+
+.athlete-tooltip-entry {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.2rem 0;
+}
+
+.athlete-tooltip-entry + .athlete-tooltip-entry {
+  border-top: 1px solid var(--border-light);
+}
+
+.athlete-tooltip-key {
+  color: var(--muted);
+}
+
+.athlete-tooltip-value {
+  color: var(--navy);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
 /* Pagination */
 
 .pagination {
@@ -299,66 +354,6 @@ select {
 #page-status {
   color: var(--muted);
   font-size: 0.8rem;
-  font-variant-numeric: tabular-nums;
-}
-
-.athlete-table td.above-weight {
-  color: #a42332;
-  background-color: #fff1f1;
-  font-weight: 600;
-}
-
-.athlete-table td.below-division,
-.athlete-table td.below-weight {
-  color: #245da8;
-  background-color: #f0f5ff;
-  font-weight: 600;
-}
-
-.athlete-table td.has-tooltip {
-  position: relative;
-}
-
-.athlete-table .athlete-tooltip {
-  display: none;
-  position: absolute;
-  z-index: 20;
-  bottom: calc(100% + 0.5rem);
-  left: 50%;
-  transform: translateX(-50%);
-  min-width: 210px;
-  padding: 0.65rem 0.8rem;
-  color: #17212b;
-  background: #fff;
-  border: 1px solid #dedbd7;
-  border-radius: 8px;
-  box-shadow: 0 4px 14px rgb(23 43 61 / 14%);
-  font-size: 0.82rem;
-  pointer-events: none;
-}
-
-.athlete-table td.has-tooltip:hover .athlete-tooltip {
-  display: block;
-}
-
-.athlete-tooltip-entry {
-  display: flex;
-  justify-content: space-between;
-  gap: 1rem;
-  padding: 0.2rem 0;
-}
-
-.athlete-tooltip-entry + .athlete-tooltip-entry {
-  border-top: 1px solid #ebe8e4;
-}
-
-.athlete-tooltip-key {
-  color: #68727b;
-}
-
-.athlete-tooltip-value {
-  color: #172b3d;
-  font-weight: 600;
   font-variant-numeric: tabular-nums;
 }
 

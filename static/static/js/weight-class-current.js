@@ -14,6 +14,7 @@
   const DEFAULT_PAGE = 1;
   const DEFAULT_PAGE_SIZE = 20;
   const VALID_PAGE_SIZES = [10, 20, 50, 100, 200];
+
   const SECTIONALS = [
     "Central",
     "Central Chicago",
@@ -25,6 +26,62 @@
     "West Chicago",
   ];
 
+  // One shared tooltip, outside the table wrapper.
+  const sharedTooltip = document.createElement("div");
+  sharedTooltip.className = "athlete-tooltip";
+  document.body.append(sharedTooltip);
+
+  function hideTooltip() {
+    sharedTooltip.style.display = "none";
+  }
+
+  function showTooltip(cell, content) {
+    sharedTooltip.replaceChildren(...Array.from(content.childNodes));
+    sharedTooltip.style.display = "block";
+
+    const cellRect = cell.getBoundingClientRect();
+    const tooltipRect = sharedTooltip.getBoundingClientRect();
+
+    const padding = 12;
+    const gap = 8;
+
+    // Center horizontally over the cell, clamping to the viewport.
+    const maxLeft = window.innerWidth - tooltipRect.width - padding;
+    const left = Math.max(
+      padding,
+      Math.min(
+        cellRect.left + cellRect.width / 2 - tooltipRect.width / 2,
+        maxLeft,
+      ),
+    );
+
+    // Prefer above the cell, but move below when there isn't enough room.
+    let top;
+
+    if (cellRect.top >= tooltipRect.height + gap + padding) {
+      top = cellRect.top - tooltipRect.height - gap;
+    } else {
+      top = cellRect.bottom + gap;
+
+      // Keep the tooltip inside the viewport if below is tight too.
+      const maxTop = window.innerHeight - tooltipRect.height - padding;
+      top = Math.min(top, maxTop);
+      top = Math.max(padding, top);
+    }
+
+    sharedTooltip.style.left = `${left}px`;
+    sharedTooltip.style.top = `${top}px`;
+  }
+
+  function attachTooltip(cell, content) {
+    cell.addEventListener("mouseenter", () => {
+      showTooltip(cell, content);
+    });
+
+    cell.addEventListener("mouseleave", hideTooltip);
+  }
+
+  // Parse and render win/loss records.
   function parseRecordTooltip(tooltipJSON) {
     if (!tooltipJSON) {
       return null;
@@ -43,7 +100,6 @@
     }
 
     const tooltip = document.createElement("div");
-    tooltip.className = "athlete-tooltip";
 
     for (const item of items) {
       const entry = document.createElement("div");
@@ -64,6 +120,7 @@
     return tooltip;
   }
 
+  // Parse and render weigh-in history.
   function parseWeighInTooltip(tooltipJSON) {
     if (!tooltipJSON) {
       return null;
@@ -82,7 +139,6 @@
     }
 
     const tooltip = document.createElement("div");
-    tooltip.className = "athlete-tooltip";
 
     for (const item of items) {
       const entry = document.createElement("div");
@@ -103,7 +159,7 @@
     return tooltip;
   }
 
-  // Attach the raw data as tooltips.
+  // Attach tooltips to the appropriate cells.
   for (const row of rows) {
     const recordTooltipItems = parseRecordTooltip(
       row.dataset.winLossByDivision,
@@ -114,21 +170,19 @@
     const weighInTooltip = renderWeighInTooltip(weighInTooltipItems);
 
     if (recordTooltip !== null) {
-      const winCell = row.cells[3];
-      const lossCell = row.cells[4];
-
-      for (const cell of [winCell, lossCell]) {
-        cell.classList.add("has-tooltip");
-        cell.append(recordTooltip.cloneNode(true));
+      for (const cell of [row.cells[3], row.cells[4]]) {
+        attachTooltip(cell, recordTooltip);
       }
     }
 
     if (weighInTooltip !== null) {
-      const weightCell = row.cells[6];
-      weightCell.classList.add("has-tooltip");
-      weightCell.append(weighInTooltip);
+      attachTooltip(row.cells[6], weighInTooltip);
     }
   }
+
+  // Hide the tooltip if the page moves underneath it.
+  window.addEventListener("scroll", hideTooltip, true);
+  window.addEventListener("resize", hideTooltip);
 
   function readState() {
     const params = new URLSearchParams(window.location.search);
@@ -188,6 +242,8 @@
   }
 
   function render() {
+    hideTooltip();
+
     const state = readState();
 
     // Keep controls synchronized with the URL.
