@@ -1,3 +1,4 @@
+import datetime
 import decimal
 import pathlib
 
@@ -17,12 +18,18 @@ class DivisionWinLoss(_ForbidExtra):
     record: str
 
 
+class WeighIn(_ForbidExtra):
+    event_date: datetime.date
+    weight: decimal.Decimal | None
+
+
 class WeightClassEntry(_ForbidExtra):
     name: str
     club_name: str
     ikwf_age: int
     sectional: str
     projected_weight: decimal.Decimal
+    weigh_ins: list[WeighIn]
     primary: bool
     win: int
     loss: int
