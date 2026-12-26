@@ -33,6 +33,7 @@
 
   function hideTooltip() {
     sharedTooltip.style.display = "none";
+    delete sharedTooltip.dataset.target;
   }
 
   function showTooltip(cell, content) {
@@ -77,10 +78,36 @@
 
   function attachTooltip(cell, content) {
     cell.addEventListener("mouseenter", () => {
-      showTooltip(cell, content);
+      if (window.matchMedia("(hover: hover)").matches) {
+        showTooltip(cell, content);
+      }
     });
 
-    cell.addEventListener("mouseleave", hideTooltip);
+    cell.addEventListener("mouseleave", () => {
+      if (window.matchMedia("(hover: hover)").matches) {
+        hideTooltip();
+      }
+    });
+
+    cell.addEventListener("click", (event) => {
+      if (window.matchMedia("(hover: hover)").matches) {
+        return;
+      }
+
+      event.stopPropagation();
+
+      if (
+        sharedTooltip.dataset.target ===
+        String(rows.indexOf(cell.parentElement)) + ":" + cell.cellIndex
+      ) {
+        hideTooltip();
+        return;
+      }
+
+      sharedTooltip.dataset.target =
+        String(rows.indexOf(cell.parentElement)) + ":" + cell.cellIndex;
+      showTooltip(cell, content);
+    });
   }
 
   // Parse and render win/loss records.
@@ -185,6 +212,7 @@
   // Hide the tooltip if the page moves underneath it.
   window.addEventListener("scroll", hideTooltip, true);
   window.addEventListener("resize", hideTooltip);
+  document.addEventListener("click", hideTooltip);
 
   function readState() {
     const params = new URLSearchParams(window.location.search);

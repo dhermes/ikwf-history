@@ -20,7 +20,7 @@ _HTML_BEFORE = """\
 
     <link rel="stylesheet" href="/css/weight-class-current.816bf4a6.css" />
     <link rel="stylesheet" href="/css/footer.cb84bd19.min.css" />
-    <script src="/js/weight-class-current.2fe39855.min.js" defer></script>
+    <script src="/js/weight-class-current.5b2b22b9.min.js" defer></script>
   </head>
   <body>
     <main class="weight-page">
