@@ -106,7 +106,7 @@ _HTML_TR = """\
 <tr
   data-primary="{primary}"
   data-sectional="{sectional}"
-  data-win-loss-by-division={winloss_by_division}
+  data-win-loss-by-division="{winloss_by_division}"
 >
   <td>{name}</td>
   <td>{club_name}</td>
