@@ -36,7 +36,9 @@
   }
 
   function showTooltip(cell, content) {
-    sharedTooltip.replaceChildren(...Array.from(content.childNodes));
+    sharedTooltip.replaceChildren(
+      ...Array.from(content.cloneNode(true).childNodes),
+    );
     sharedTooltip.style.display = "block";
 
     const cellRect = cell.getBoundingClientRect();
