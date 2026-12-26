@@ -25,7 +25,7 @@
     "West Chicago",
   ];
 
-  function parseTooltip(tooltipJSON) {
+  function parseRecordTooltip(tooltipJSON) {
     if (!tooltipJSON) {
       return null;
     }
@@ -37,7 +37,7 @@
     }
   }
 
-  function renderTooltip(items) {
+  function renderRecordTooltip(items) {
     if (items === null || items.length === 0) {
       return null;
     }
@@ -50,11 +50,11 @@
       entry.className = "athlete-tooltip-entry";
 
       const division = document.createElement("span");
-      division.className = "athlete-tooltip-division";
+      division.className = "athlete-tooltip-key";
       division.textContent = item.division;
 
       const record = document.createElement("span");
-      record.className = "athlete-tooltip-record";
+      record.className = "athlete-tooltip-value";
       record.textContent = item.record;
 
       entry.append(division, record);
@@ -64,19 +64,69 @@
     return tooltip;
   }
 
-  // Attach the raw division record data as a native browser tooltip.
-  for (const row of rows) {
-    const tooltipItems = parseTooltip(row.dataset.winLossByDivision);
-    const tooltip = renderTooltip(tooltipItems);
+  function parseWeighInTooltip(tooltipJSON) {
+    if (!tooltipJSON) {
+      return null;
+    }
 
-    if (tooltip !== null) {
+    try {
+      return JSON.parse(tooltipJSON);
+    } catch {
+      return null;
+    }
+  }
+
+  function renderWeighInTooltip(items) {
+    if (items === null || items.length === 0) {
+      return null;
+    }
+
+    const tooltip = document.createElement("div");
+    tooltip.className = "athlete-tooltip";
+
+    for (const item of items) {
+      const entry = document.createElement("div");
+      entry.className = "athlete-tooltip-entry";
+
+      const eventDate = document.createElement("span");
+      eventDate.className = "athlete-tooltip-key";
+      eventDate.textContent = item.event_date;
+
+      const weight = document.createElement("span");
+      weight.className = "athlete-tooltip-value";
+      weight.textContent = item.weight === null ? "-" : item.weight;
+
+      entry.append(eventDate, weight);
+      tooltip.append(entry);
+    }
+
+    return tooltip;
+  }
+
+  // Attach the raw data as tooltips.
+  for (const row of rows) {
+    const recordTooltipItems = parseRecordTooltip(
+      row.dataset.winLossByDivision,
+    );
+    const recordTooltip = renderRecordTooltip(recordTooltipItems);
+
+    const weighInTooltipItems = parseWeighInTooltip(row.dataset.weighIns);
+    const weighInTooltip = renderWeighInTooltip(weighInTooltipItems);
+
+    if (recordTooltip !== null) {
       const winCell = row.cells[3];
       const lossCell = row.cells[4];
 
       for (const cell of [winCell, lossCell]) {
         cell.classList.add("has-tooltip");
-        cell.append(tooltip.cloneNode(true));
+        cell.append(recordTooltip.cloneNode(true));
       }
+    }
+
+    if (weighInTooltip !== null) {
+      const weightCell = row.cells[6];
+      weightCell.classList.add("has-tooltip");
+      weightCell.append(weighInTooltip);
     }
   }
 

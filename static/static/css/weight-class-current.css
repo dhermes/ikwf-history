@@ -352,11 +352,11 @@ select {
   border-top: 1px solid #ebe8e4;
 }
 
-.athlete-tooltip-division {
+.athlete-tooltip-key {
   color: #68727b;
 }
 
-.athlete-tooltip-record {
+.athlete-tooltip-value {
   color: #172b3d;
   font-weight: 600;
   font-variant-numeric: tabular-nums;

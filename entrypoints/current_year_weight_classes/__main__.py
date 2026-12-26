@@ -18,9 +18,9 @@ _HTML_BEFORE = """\
 
     <title>{division} {weight} &mdash; 2026-27 IKWF Season</title>
 
-    <link rel="stylesheet" href="/css/weight-class-current.cdb9f0b6.min.css" />
+    <link rel="stylesheet" href="/css/weight-class-current.css" />
     <link rel="stylesheet" href="/css/footer.cb84bd19.min.css" />
-    <script src="/js/weight-class-current.576473d4.min.js" defer></script>
+    <script src="/js/weight-class-current.js" defer></script>
   </head>
   <body>
     <main class="weight-page">
@@ -107,6 +107,7 @@ _HTML_TR = """\
   data-primary="{primary}"
   data-sectional="{sectional}"
   data-win-loss-by-division="{winloss_by_division}"
+  data-weigh-ins="{weigh_ins}"
 >
   <td>{name}</td>
   <td>{club_name}</td>
@@ -150,6 +151,10 @@ class _WinlossByDivision(pydantic.RootModel[list[current_year.DivisionWinLoss]])
     pass
 
 
+class _WeighIns(pydantic.RootModel[list[current_year.WeighIn]]):
+    pass
+
+
 def _write_html(
     division: str, division_slug: str, weight_class: current_year.WeightClass
 ) -> None:
@@ -168,6 +173,11 @@ def _write_html(
         as_root = _WinlossByDivision(root=entry.winloss_by_division)
         as_python = as_root.model_dump(mode="json")
         winloss_by_division_str = json.dumps(as_python, separators=(",", ":"))
+
+        as_root = _WeighIns(root=entry.weigh_ins)
+        as_python = as_root.model_dump(mode="json")
+        weigh_ins_str = json.dumps(as_python, separators=(",", ":"))
+
         ikwf_age_css_class = (
             ' class="below-division"' if entry.age_below_division else ""
         )
@@ -185,6 +195,7 @@ def _write_html(
                 primary=primary_str,
                 sectional=entry.sectional,
                 winloss_by_division=html.escape(winloss_by_division_str),
+                weigh_ins=html.escape(weigh_ins_str),
                 name=html.escape(entry.name),
                 club_name=html.escape(entry.club_name),
                 win=entry.win,
